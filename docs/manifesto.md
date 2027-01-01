@@ -1,14 +1,14 @@
 # The Arvelom Manifesto
 
-*Full edition · January 2027 · For people and their AI agents*
+*Full edition for people and their AI agents · January 2027*
+
+[The Monday test](#the-monday-test) · [The cost of independence](#three-ways-to-test-independence) · [Try the exercise](#a-test-for-the-next-buyer)
 
 There is a meeting we would like to see happen before anyone automates a decision. The person who owns the policy and the person who lives with it each bring an account of the last time the company made an exception. They write them down separately.
 
-Imagine doing that in a workshop that buys parts from a supplier.
-
 ## A precedent or an exception?
 
-To see how the workshop got here, go back to an earlier order. A buyer accepts a price increase without going back to the director. Ask her why.
+Imagine a workshop. A buyer accepts a supplier's price increase without going back to the director. Ask her why.
 
 *She told me I could. We did exactly this on the last order.*
 
@@ -20,7 +20,7 @@ Ask the director about the last order.
 
 Now give them a perfect record of that conversation. Their AI agents can retrieve every message and every attachment. The workshop still has to decide whether the buyer can do it again tomorrow.
 
-A person directing a dozen agents does a thirteenth job. She keeps track of what the answers mean together, which promises still bind and who can change them.
+The [short manifesto](../README.md) opens with a person directing a dozen agents. Her thirteenth job is keeping track of what the answers mean together, which promises still bind and who can change them.
 
 Once work crosses desks, a private instruction can acquire public consequences. The buyer tells her assistant to accept small increases. Production takes the resulting confirmation as permission to begin. By the time the director sees the invoice, everyone may have followed their instructions to the letter.
 
@@ -36,13 +36,13 @@ Follow the order all the way to the customer. What happened to delivery, rework,
 
 ## Who owns the means of production?
 
-The workshop could put every approval on one platform. Give it the rules, records and tools to handle exceptions and a new buyer can pick up where the last one left off. That can be an excellent bargain.
+The workshop could put every approval on one platform. Give it the rules and enough history to handle exceptions and a new buyer can pick up where the last one left off. That can be an excellent bargain.
 
-Now imagine the platform changes its terms. The workshop can export its history, but the rules that gave the records meaning run only on that platform. **A company can possess a complete history of its decisions and still have to buy back the ability to make the next one.**
+Now imagine the platform changes its terms. The workshop can export its history, but the rules behind those records run only on that platform. A company can possess a complete history of its decisions and still have to buy back the ability to make the next one.
 
 When software carries out the work of a business, control of the software confers economic power. We would start with the decisions that distinguish a company, bind it to someone else or expose it to losses it cannot undo. For each one, what would the company have to rebuild to change suppliers?
 
-We owe the workshop the same accounting. Arvelom is a compiler for business processes. The workshop could leave with its rules, application and tests. It would lose access to our compiler. Monday's two orders will help us examine the cost of that dependency.
+We owe the workshop the same accounting. Arvelom is a compiler for business processes. The workshop could leave with a working application. It would lose access to our compiler. We will come back to what that costs.
 
 ## Intelligence should become capital
 
@@ -53,9 +53,7 @@ Suppose the buyer and the director settle on an exact-price rule. They record th
 
 A system that blocks everything would pass the first test.
 
-There is another reason to put the predictions in the director's hands. A program and a test generated from the same mistaken specification can agree perfectly. The two cases express what the business expects independently of how an engineer expressed the rule.
-
-These two small cases tell a successor something a record of a thousand successful purchases might never reveal. They tell her where the company meant to draw the line.
+There is another reason to put the predictions in the director's hands. A program and a test generated from the same mistaken specification can agree perfectly. The director's predictions give the engineer an independent standard to test against.
 
 That is what we mean by capital. The company can buy intelligence by the minute and use it to create a capability that lasts for years. A rule people understand, an application that enforces it and evidence that it still works can survive the departure of the original buyer, engineer or model provider.
 
@@ -64,6 +62,18 @@ There is a trap here. Suppose a supplier begins making frequent small adjustment
 The new buyer needs the director's reason as much as she needs the test. Knowing the purpose was to protect the margin, the buyer can show that the rule now erodes it. She compares the cost of waiting with the cost of accepting each proposed increase.
 
 **An enterprise can automate a mistake for longer than anyone remembers making it.** The capacity to reconsider a decision is part of what the next generation should inherit.
+
+## What the seventeenth panel taught us
+
+In a [synthetic factory exercise](https://arvelom.com/watch/why-arvelom/?t=34), an agent had a simple job. Move two of sixteen panels, A and B, to the back of the cutting queue. The agent wrote *A/B*. The factory software treated that as the name of a new panel.
+
+The queue now contained seventeen panels. The two that had to wait were still first.
+
+Checking the count would have caught that mistake. So we tried a queue of sixteen with one panel doubled and another missing. The count passed. The panels were different widths.
+
+The useful rule was hiding in the verb *move*. The factory was free to change the sequence. Every panel on the order still had to appear exactly once.
+
+That rule is worth keeping even if the factory changes the model, the software reading its answer or the language people use on the shop floor. It is a small instance of what we mean by turning intelligence into capital.
 
 ## One compiler, two legitimate answers
 
@@ -76,6 +86,8 @@ Two manufacturers could agree on every fact in our opening story and choose diff
 | What should a test demonstrate? | Release at the signed price when all conditions hold. Stop at a different price. | A buyer can act within the limit and must stop above it. |
 
 These are illustrative policies. A compiler has no business choosing between them. The people who bear the consequences must make that choice.
+
+**A thousand independent enterprises should be able to use the same compiler and organize their businesses in a thousand different ways.**
 
 An engineering team can implement either rule in a shared library. The library can answer a question about any price it receives. It has no way to tell whether every order that needs a check ever reaches it.
 
@@ -93,7 +105,7 @@ Engineers still write the company's own calculations and connect its existing sy
 
 Return to the workshop. Its director has chosen the exact-price rule.
 
-**Before an order runs**, the compiler examines the branches in the model for routes that bypass required checks, including the route back from an exception. It also checks declared conditions at each stage, authority and numerical bounds. The compiler checks the declared contracts for custom steps. The guarantees stop at those boundaries. The team still has to test its calculations and integrations, including actions in an external purchasing system. A separately entered release outside the process specification lies beyond formal verification.
+**Before an order runs**, the compiler examines the branches in the process model for routes that bypass required checks. It also checks declared conditions at each stage, authority and numerical bounds. Its guarantees are limited to the modeled properties and assumptions. Engineers still have to test their calculations and integrations. A release entered separately in a purchasing system outside the specification is beyond the check.
 
 **When the price changes**, the workshop's integration brings in the supplier's email. An AI model proposes a price from the attachment. A perfectly well-formed number can come from the wrong line. Here the buyer checks the price and revision against the quote. If the buyer confirms the wrong price, the software will enforce a limit against the wrong fact.
 
@@ -187,4 +199,4 @@ We want the next buyer to be able to say, *I know why we stopped that order. I c
 
 ---
 
-[The short manifesto](../README.md) · [Explore Arvelom or talk to the founders](https://arvelom.com/)
+[Explore Arvelom or talk to the founders](https://arvelom.com/)
