@@ -2,7 +2,7 @@
 
 *Full edition · By the Arvelom founders · January 2027*
 
-[The Monday test](#the-monday-test) · [Three ways to test independence](#three-ways-to-test-independence) · [An exercise for you and your AI agent](#a-test-for-the-next-buyer)
+[The Monday test](#the-monday-test) · [Three ways to test independence](#three-ways-to-test-independence) · [A test for the next buyer](#a-test-for-the-next-buyer)
 
 ## Can the buyer do it again?
 
@@ -51,7 +51,7 @@ The buyer and director agree that the workshop needs an exact-price rule to prot
 
 A system that blocks everything would pass the first test.
 
-The next buyer inherits the benefit of a mistake she never had to make. **Intelligence becomes capital when the effort of solving a problem leaves the enterprise more capable of acting on its own.**
+The next buyer inherits the benefit of a mistake she never had to make. Intelligence becomes capital when that effort leaves the workshop more capable of acting on its own.
 
 Like other productive assets, a rule can lose value. Suppose suppliers start making frequent small adjustments. Production waits for a fresh signature every time. The new buyer adds up what those delays cost and finds that the rule designed to protect the margin is now eating it away.
 
@@ -59,9 +59,9 @@ The rule and its reason have parted company. A successor who inherits both can t
 
 ## Which work should disappear?
 
-Before assigning a manager's job to an agent, ask which parts of the job should still exist. A manager might spend an hour reconciling two copies of an order and a minute deciding whether to accept a lower margin to keep a customer promise. Give purchasing and production a shared revision and the hour can disappear. The minute is why we need the manager.
+We would judge a change by its effect on the whole company. A manager might spend an hour reconciling two copies of an order and a minute deciding whether to accept a lower margin to keep a customer promise. Give purchasing and production a shared revision and the hour can disappear. The minute is why we need the manager.
 
-Replacing every person on the organization chart with an agent would have preserved the hour.
+Replacing every person on the organization chart with an agent would have preserved the hour. The question for the director is how much of that remaining minute can be safely delegated.
 
 ## The Monday test
 
@@ -78,11 +78,11 @@ The director chooses new orders only. Before the engineer edits anything, the di
 | Opened on Friday | Total within the new ceiling | Hold for approval. The signature covered the earlier price. |
 | Opened on Monday after the change | Same revised total | The buyer may proceed under the new delegation. |
 
-A second workshop might give buyers that discretion immediately, including on open orders. The difference between these two policies is a business decision.
+A second workshop might keep the exact-price rule because its margins are thinner. A third might extend the new discretion to every open order. The difference between those policies is a business decision.
 
-In Arvelom the two compiled versions can run side by side. Each order finishes on the version it started under. That fits the first workshop. Applying the rule to open orders would require a separate plan. Both examples assume a ceiling per order. A shared budget would also need a rule for counting spend across versions.
+In Arvelom two compiled versions can run side by side. Each order finishes on the version it started under. That fits the first workshop. Applying the rule to open orders would require a separate plan. A shared budget would also need a rule for counting spend across versions.
 
-**A thousand independent enterprises should be able to use the same compiler and organize their businesses in a thousand different ways.**
+Our ambition is for a thousand independent enterprises to use the same compiler and organize their businesses in a thousand different ways.
 
 ## A limit on what intelligence may change
 
@@ -104,7 +104,7 @@ A good engineer can write a price check. Now imagine that a rejected order can b
 
 **The check is correct. The failure is the place where nobody thought to call it.**
 
-If the specification includes both routes and requires approval before release, Arvelom flags the resubmission path that can reach release without it. An informal route through another system that the company never described is invisible to the compiler.
+Suppose the specification includes both routes and requires approval of the current revision before release. Arvelom flags the resubmission path that can go straight to release. An informal route through another system that the company never described remains outside the check.
 
 An experienced team might give every order a single route to release. If that solves the problem, we would stop there.
 
@@ -120,19 +120,21 @@ A process owner and an engineer describe the work in a text specification they c
 
 The compiler deterministically generates coordination code, interfaces for each role, instructions and limits for AI steps, tests and the process map. Engineers still write specialized calculations and integrations. They have to test those against the systems they connect to.
 
-A mature workflow engine can also enforce approvals and preserve history. Our wager is that checking the routes up front and regenerating an application the company can run independently will justify the cost of compilation across repeated policy changes. If an internal team can meet both objectives more economically, it should.
+A self-hosted workflow engine with source code the company can maintain may give its engineers more control over the next change than Arvelom does. That is a serious reason to choose it.
+
+Our wager is narrower. We think there are businesses where checking routes before deployment and regenerating the application, tests and map together will save enough work over a succession of changes to justify depending on our compiler. The company gets to test that wager.
 
 ## Three ways to test independence
 
 The workshop should be able to replace its software without disturbing its agreements with the supplier. To know whether that worked, we need evidence from both sides.
 
-### Compare the two companies' records
+### Replace the buyer's software and compare records
 
 Ask the supplier which revision of each quote the workshop accepted, if any. Ask the workshop independently. If their answers differ, an impeccable internal audit trail is little comfort.
 
 We want independent enterprises to be able to exchange verifiable commitments while keeping their own operating rules private. The supplier needs to know the accepted price. It need never learn the buyer's spending ceiling. The workshop should be free to change that ceiling without forcing the supplier to change its software.
 
-Today a supplier can keep using email. The workshop builds the integration and checks which terms the two parties actually accepted.
+Today the supplier can keep using email. The workshop's engineers connect the systems and check the agreed revision. Now replace the buyer's software and compare the records again. If that change unsettles an agreement the supplier relied on, the two companies have yet to achieve the independence we want.
 
 ### Replace the AI model
 
@@ -146,21 +148,21 @@ Under our default pilot terms, confirmed in writing in advance, the company perm
 
 Now ask the engineer to change the limit on Tuesday.
 
-The company's engineer can edit the exported code and run the bundled tests directly. The team should keep its own examples with them so a successor can check the intended behavior after a manual change. Verifying a revised specification and generating a fresh application from it require our compiler. If we ceased operating during a pilot, the workshop would lose that way of making changes.
+The company's engineer can edit the exported code and run the bundled tests. The team should also preserve the director's own cases alongside them. Verifying a revised specification and generating a new application from it require our compiler. If we ceased operating during a pilot, the workshop would lose that way of making changes.
 
 Direct edits to generated code can leave the map out of date. Recompilation can overwrite those edits unless they go back into the specification. Separate business logic and integration adapters survive normal recompilation. Changes to their interfaces require updates and tests for the affected versions.
 
-We plan to license the compiler. That gives us economic power over Tuesday's change. A company that needs independent recompilation should decline the pilot.
+We plan to license the compiler. That gives us economic power over Tuesday's change. If the company needs independent recompilation, we would advise against a pilot.
 
 ## When to keep the existing system
 
-We would start with a recurring decision where mistakes cross teams and carry a real cost. The trade between a purchasing discount and a delivery date is one example. A rare exception that two people can settle in a short conversation may be cheaper left alone.
+We would start with a recurring decision where mistakes cross teams and carry a real cost. A discount that changes what a delivery team can afford to promise is one example. A rare exception two people can settle in a short conversation may be cheaper left alone.
 
 Compare a compiled process with the best realistic extension to the company's existing software. Make the same policy change on both, then reverse it. Include the cost of discovering the rules, building integrations, hosting, model calls, maintenance, missed errors and needless stops. Count freed staff time separately from cash saved.
 
 If the existing team can change and reverse the policy with equal confidence at lower total cost, keep the existing system.
 
-### Where Arvelom stands today
+## Where Arvelom stands today
 
 Individual compiled processes handle real work in select companies through closed, founder-led pilots. No company yet runs this way end to end. Commercial licensing has yet to open.
 
