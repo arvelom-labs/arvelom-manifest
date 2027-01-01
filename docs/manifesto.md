@@ -1,10 +1,10 @@
 # The Arvelom Manifesto
 
-*By the Arvelom founders · January 2027 · Full edition for people and their AI agents*
+*Full edition · By the Arvelom founders · January 2027*
 
-[The Monday test](#the-monday-test) · [Three ways to test independence](#three-ways-to-test-independence) · [Try the exercise](#a-test-for-the-next-buyer)
+[The Monday test](#the-monday-test) · [Three ways to test independence](#three-ways-to-test-independence) · [An exercise for you and your AI agent](#a-test-for-the-next-buyer)
 
-## A precedent or an exception?
+## Can the buyer do it again?
 
 Imagine asking a buyer why she accepted a supplier's price increase without going back to the workshop director.
 
@@ -14,193 +14,169 @@ Ask the director about the last order.
 
 *I let that one through. We were about to lose a customer.*
 
-**One remembers a precedent. The other remembers an exception.**
+One remembers a precedent. The other remembers an exception.
 
-Now give both a perfect record of the conversation. Their AI agents can retrieve every message and every attachment. The workshop still has to decide whether the buyer can do it again tomorrow.
+Give both of them a perfect record of the conversation. Their AI agents can retrieve every word. The workshop still has to decide whether the buyer can do it again.
 
-A person directing a dozen agents does a thirteenth job. She knows which answers belong together, which promises still bind and who can change them. Much of that work is invisible until it crosses desks.
+This is the part of working with agents that disappears from view when one capable person directs them all. The same person who knows what happened also decides what it means for tomorrow. Spread the work across a hundred people and those two responsibilities can land on different desks.
 
-The buyer tells an assistant to accept small increases. Production takes the assistant's confirmation as permission to begin. By the time the director sees the invoice, everyone may have followed their instructions to the letter.
+The buyer tells an assistant to accept small increases. Production treats the assistant's reply as permission to begin. By the time the director sees the invoice, everyone may have followed their instructions to the letter.
 
-We believe a business has to decide what constitutes a commitment before it delegates the work. In this workshop we would let an agent propose a purchase. Production would require an authorized release tied to the current quote. A private chat could never supply the missing signature within that process.
+The [short manifesto](../README.md) gives another example. Sales promises Friday delivery. Purchasing wins a discount for accepting parts the following Monday. Letting both agents read each other's messages might expose the conflict. It would still leave open who can renegotiate the promise.
 
-## The hour we can remove and the minute we need
-
-Suppose a manager spends an hour reconciling two copies of an order and a minute deciding whether to accept a lower margin to keep a promise. An agent could draft the emails and another could summarize the replies.
-
-Give purchasing and production a shared revision of the order and the hour can disappear. The minute is why we need her.
-
-Both tasks occupied the same box on an organization chart. Replacing each employee with an agent in the same box would preserve the work we should have questioned first.
-
-Follow the order to the customer. If purchasing clears its inbox twice as fast by passing unresolved exceptions to the factory, it has moved a queue. How did the change affect delivery, rework and margin?
+We believe that anyone should be able to propose a change. The authority to commit someone else has to be granted explicitly.
 
 ## Who owns the means of production?
 
-The workshop can put every approval on one platform. A new employee can pick up where the last one left off. That can be an excellent bargain.
+A reasonable first move is to put decisions on a shared platform. The workshop settles the price rule once. Buyers see the same limit, production knows when to start and a new employee can pick up where the last one left off.
 
-Now imagine the platform changes its terms. The workshop can export every order it ever placed. Can it take the rule that stops the next one?
+Ten years later, the platform changes its terms.
 
-A company can possess a complete history of its decisions and still have to buy back the ability to make the next one.
+The director can export every purchase the workshop ever made. Can the workshop also take the rule that would stop the next unauthorized purchase? Can a new engineer run it against the disputed order, explain what happened and change it under the director's authority?
 
-When software carries out the work, control of that software confers economic power. We believe the enterprise should be able to inspect its rules, run them and decide when to retire them.
+**A company can possess a complete history of its decisions and still have to buy back the ability to make the next one.**
 
-Arvelom is our attempt to give that conviction a practical form. We build a compiler that checks a formal description of how a company works and turns it into an application the company can keep. We retain the compiler. To judge the cost of that dependency, follow one rule through a change.
+A rule buried in a departing employee's chat and a rule locked inside a vendor's platform have something in common. The company depends on someone else's continued presence to exercise its own judgment.
 
-## What the next buyer inherits
+That is why we care about ownership. As software takes on more of the work of production, the power to change the terms on which it runs becomes economic power.
 
-The director and buyer settle on an exact-price rule to protect margins on fixed-price jobs. They record that reason and preserve a sanitized copy of the disputed order. The director writes two predictions.
+We build Arvelom, a compiler that turns a formal description of a business process into a standalone application. The company can take that application with it. We retain the compiler. Our own test of independence comes on the day the workshop wants to change a rule without us.
+
+## What a company ought to keep
+
+The buyer and director agree that the workshop needs an exact-price rule to protect the margin on fixed-price jobs. They write down the reason, preserve a sanitized version of the disputed order and give an engineer two examples.
 
 - Raise the price after approval. The order must stop.
 - Leave the approved price alone and satisfy the other conditions. The order must go through.
 
 A system that blocks everything would pass the first test.
 
-The next buyer inherits the benefit of a mistake she never had to make. That is what we mean when we say intelligence should become capital. An hour spent settling a question can leave behind a capability that lasts for years.
+The next buyer inherits the benefit of a mistake she never had to make. **Intelligence becomes capital when the effort of solving a problem leaves the enterprise more capable of acting on its own.**
 
-There is a trap here. Suppliers begin making frequent small adjustments. Each delay costs the workshop more than the increase. A perfectly enforced rule now destroys value with every order it holds.
+Like other productive assets, a rule can lose value. Suppose suppliers start making frequent small adjustments. Production waits for a fresh signature every time. The new buyer adds up what those delays cost and finds that the rule designed to protect the margin is now eating it away.
 
-**An enterprise can automate a mistake for longer than anyone remembers making it.** Knowing the rule was meant to protect the margin gives the next buyer grounds to challenge it.
-
-## One compiler, two legitimate answers
-
-Spending authority raises the same question. Two manufacturers could agree on every fact in the workshop's story and choose different rules.
-
-| Decision | A workshop buying to a fixed quote | A factory buying within a delegated limit |
-| --- | --- | --- |
-| What did the director authorize? | The exact quoted price | A maximum spend for this order |
-| What if the price rises but the total stays within the factory's limit? | A price increase requires a fresh signature. | The factory buyer can proceed if the other conditions still hold. |
-| What should a test demonstrate? | Release at the signed price when all conditions hold. Stop at a different price. | A buyer can act within the limit and must stop above it. |
-
-These are illustrative policies. The people who bear the consequences must make the choice.
-
-**A thousand independent enterprises should be able to use the same compiler and organize their businesses in a thousand different ways.**
-
-## Why compile a process?
-
-An engineering team can implement either rule in a shared library. The library can check any price it receives. It cannot tell whether every order reaches it.
-
-Suppose a rejected order can be corrected and resubmitted. The ordinary release route calls the library. The resubmission route goes straight to release.
-
-**The check is correct. The failure is the place where nobody thought to call it.**
-
-A strong team could make one release function the only way out. Put the check there. If that suffices, we would do it too.
-
-Now the buyer asks which orders will wait, the director wants to change who can sign, and the engineer needs evidence that the exception route still obeys both decisions. How many places must they remember to change together?
-
-That is the case for working from one specification. The company sets out its roles, reporting relationships, required evidence, delegated powers and routes for exceptions.
-
-From one revision Arvelom deterministically generates coordination code, role interfaces, instructions and limits for AI steps, tests and a read-only process map. A mature workflow engine can also enforce approvals and preserve case history. Our reason to compile is to check modeled routes before deployment and hand the company a standalone application it can run after leaving us.
-
-### What the specification can settle
-
-Arvelom checks the modeled branches for ways to bypass required approvals, along with declared conditions, authority and numerical bounds. The guarantees end at the boundaries of the specification. Engineers still have to implement and test business calculations and integrations. A release entered through an external system outside the modeled process lies beyond the check.
-
-An AI model reading a supplier's email can return a perfectly well-formed price from the wrong line. The buyer checks the proposed price and revision against the quote. If the buyer confirms the wrong figure, the software will enforce the rule against the wrong fact.
-
-Under the exact-price rule, a recorded price change invalidates the earlier authorization. A release attempt is blocked and logged. Yesterday's signature remains evidence of yesterday's decision.
-
-The process map shows the routes available in that version. The local case history shows the route taken, proposals, signing role and blocked attempts. Identifying the individual behind a signature also depends on access controls and host administrators. Outside conversations remain outside that history unless someone brings them in.
-
-An owner needs both views. A route can exist for years without anyone taking it.
-
-### What the seventeenth panel taught us
-
-The director's two predictions matter because code and tests generated from one mistaken specification can agree perfectly. We have seen how much work it takes to say what a correct answer looks like.
-
-In a [synthetic factory exercise](https://arvelom.com/watch/why-arvelom/?t=34), an agent was asked to move panels A and B to the back of a cutting queue. It wrote *A/B*. The factory software treated that as the name of a new panel.
-
-There were now seventeen panels. The two that had to wait were still first.
-
-A count would have caught that error. We also tried sixteen entries with one panel doubled and another missing. The count passed. The panels were different widths.
-
-Suppose the manager authorizes moving only A and B. Here is what we would check before accepting a proposed queue.
-
-- It contains exactly the sixteen panels on the original order, each once, with nothing added.
-- A and B occupy the final two positions, in either order.
-- The other fourteen retain their relative order.
-
-The last condition is a management decision. Giving an agent permission to postpone two panels is a surprisingly easy way to give it permission to reschedule an entire factory.
+Knowing the director's original purpose gives the buyer a powerful argument for changing the rule. The rule and its reason have parted company. A successor who inherits both can tell which one to keep.
 
 ## The Monday test
 
-On Friday the workshop's new buyer makes her case. The director gives buyers discretion up to a ceiling on the total spend for each order. The engineer asks when the change takes effect.
+On Friday the director agrees to delegate authority up to a ceiling on the total spend for each order. The engineer asks when it takes effect.
 
 *Monday.*
 
 *On orders we open on Monday, or on every order on my desk on Monday?*
 
-The director chooses new orders only and writes down two predictions before the engineer edits the specification. All other conditions are met.
+The director chooses new orders only. Before the engineer edits anything, the director writes two more predictions. The same price increase arrives on two otherwise identical orders. All other conditions are satisfied.
 
-| Order | Revised quote received Monday | Expected outcome |
+| Order | Revised quote received on Monday | Expected result |
 | --- | --- | --- |
-| Opened Friday | Revised total within the new ceiling | Stop for approval. The exact-price rule still applies. |
-| Opened Monday after the change | Same revised total | The buyer may proceed under the new delegation. |
+| Opened on Friday | Total within the new ceiling | Hold for approval. The signature covered the earlier price. |
+| Opened on Monday after the change | Same revised total | The buyer may proceed under the new delegation. |
 
-The team reviews the engineer's change to the text specification in Git alongside the code. During a pilot the team can replay sanitized cases in the compiler Arvelom operates.
+The company needs to settle that question before a customer or a supplier has to discover the answer.
 
-The director compares the updated map and the two outcomes with the original predictions. The route check also covers branches neither example took. After human approval the two versions run side by side, with each order pinned to the version it started under.
+In Arvelom the company can run two compiled versions side by side. Each open order finishes on the version it started under. Applying a new rule to existing work requires a separate plan. A budget shared across versions would also need an explicit rule for counting purchases against it.
 
-The ceiling here applies per order. A shared budget would need a rule for counting purchases across versions. Applying the change to open orders would require a separate plan.
+We would judge a change by the work it removes across the whole company. A manager might spend an hour reconciling two copies of an order and a minute deciding whether to accept a lower margin to keep a customer promise. Give both teams a shared revision and the hour can disappear. The minute is why we need the manager.
+
+Replacing every person on the organization chart with an agent would have preserved the hour.
+
+**A thousand independent enterprises should be able to use the same compiler and organize their businesses in a thousand different ways.**
+
+## Why compile a business process?
+
+A good engineer can write a price check. Now imagine that a rejected order can be corrected and resubmitted. The ordinary release route calls the check. The resubmission route goes straight to release.
+
+**The check is correct. The failure is the place where nobody thought to call it.**
+
+An experienced team might give every order a single route to release. If that solves the problem, we would stop there.
+
+In a business that changes often, the harder question is how many things must stay in agreement when the director revises a delegation. The buyer needs to see what she can approve. The director wants to inspect every route to production. The engineer needs to know whether an exception can bypass the new rule.
+
+A process owner and an engineer describe the work in a text specification they can review in Git. It names the steps, roles, reporting relationships, evidence, authority and exceptions. The same revision determines what we check and what we generate.
+
+| Question | Where to look | What can still go wrong |
+| --- | --- | --- |
+| Could an order bypass approval? | Before deployment, Arvelom checks modeled paths against declared conditions and authority limits. The director can trace the routes on a read-only process map. | A route through an external system may be missing from the specification. |
+| Does the application do what the director intended? | Run the director's two orders against the generated application. | A specification and the tests generated from it can agree on the same mistake. That is why the director supplies independent examples. |
+| What happened on this order? | The local case history records actions, proposals, signatures and blocked attempts inside the process. | A conversation outside the application needs to be brought into the record. Identifying an individual signer also depends on access controls and host administration. |
+
+The compiler deterministically generates coordination code, interfaces for each role, instructions and limits for AI steps, tests and the process map. Engineers still write specialized calculations and integrations. They have to test those against the systems they connect to.
+
+A mature workflow engine can also enforce approvals and preserve history. Our wager is that checking the routes up front and regenerating an application the company can run independently will justify the cost of compilation across repeated policy changes. The company can test that wager against its own best alternative.
+
+## A limit on what intelligence may change
+
+In a [synthetic factory exercise](https://arvelom.com/watch/why-arvelom/?t=34), an agent had to move panels A and B to the back of a cutting queue. It wrote *A/B*. The factory software treated that as the name of a new panel.
+
+There were now seventeen panels. The two that had to wait were still first.
+
+Checking the count would have caught that error. We also tried sixteen entries with one panel doubled and another missing. The count passed. The panels were different widths.
+
+Suppose the manager authorizes moving only A and B. An acceptable queue must contain exactly the original sixteen panels, each once, with nothing added. A and B must occupy the final two positions, in either order. The other fourteen must retain their relative order.
+
+The last condition is a management decision. Leave it out and the agent can reschedule the other fourteen panels while satisfying both of the first two conditions.
+
+The Monday test has the same shape. A director gave a buyer discretion on new orders. What protected the old ones was an explicit decision about **what had to stay unchanged**.
 
 ## Three ways to test independence
 
-The workshop should be able to honor a commitment to another company while changing its internal rules, its AI provider or the tools it uses to build software. Each claim deserves a separate test.
+An enterprise should be able to keep its promises while changing the tools it uses to make them. Here is how we would test that claim on Monday's two orders.
 
-### Ask the supplier to name the price
+### Compare the two companies' records
 
-Give the supplier the two order numbers. Ask which revision the workshop accepted for each. Have the workshop answer from its own records. If they disagree, a perfect internal history of Monday's decisions is little comfort.
+Ask the supplier which revision of each quote the workshop accepted, if any. Ask the workshop independently. If their answers differ, an impeccable internal audit trail is little comfort.
 
-The supplier can keep using email today. The workshop builds the integration and remains responsible for checking the correspondence against its orders. Our ambition is for independent production systems to exchange verifiable commitments. Each party should know the accepted price. Only the workshop needs to know the buyer's ceiling.
+We want independent enterprises to be able to exchange verifiable commitments while keeping their own operating rules private. The supplier needs to know the accepted price. Only the workshop needs to know the buyer's ceiling.
 
-### Give the same quotes to a different AI model
+Today a supplier can keep using email. The workshop builds the integration and checks which terms the two parties actually accepted.
 
-Keep the approval rules fixed. Run the task again with another local or cloud model. How often does it pick the wrong line, miss a qualification or refer an ordinary case to a person? A model that is cheaper per call can be expensive per completed order.
+### Replace the AI model
 
-Changing who reads a document should leave the power to commit the company's money exactly where the director put it.
+Keep the approval policy fixed. Give the same quotes to a different local or cloud model. How often does it pick the wrong line, overlook a condition or send an ordinary case to a person? A model that costs less per call can cost more per completed order.
+
+An AI model proposes a price. In this example the buyer checks it against the source. If the buyer confirms the wrong figure, code will enforce a limit against the wrong fact. Changing the model should leave the power to commit money exactly where the director put it.
 
 ### Disconnect the workshop from Arvelom
 
-Under our default pilot terms, confirmed in writing before the pilot, the company permanently keeps its specifications, records, applications and offline tests for its own business. It can finish Monday's orders, run its tests and maintain the exported code directly, with no proprietary Arvelom runtime or per-execution fee from us.
+Under our default pilot terms, confirmed in writing in advance, the company permanently keeps its specifications, records, compiled applications and offline tests for its own business. It can finish Monday's orders without a proprietary Arvelom runtime or a per-execution fee from us.
 
-Now ask the engineer to change the spending limit on Tuesday.
+Now ask the engineer to change the limit on Tuesday.
 
-We retain the compiler. If we ceased operating during a pilot, the company would lose the ability to verify a new specification and regenerate the application through Arvelom. Its engineers could still edit the code. They would take on the work of keeping the program, tests and process map in agreement.
+The engineer can edit the exported code and run the tests directly. Verifying a revised specification and generating a fresh application from it require our compiler. If we ceased operating during a pilot, the workshop would lose that way of making changes.
 
-Recompiling can overwrite hand edits to generated code unless they go back into the specification. Separate business logic and integration adapters survive normal recompilation. Interface changes still require updates and tests for every version serving open orders.
+Direct edits to generated code can leave the map out of date. Recompilation can overwrite those edits unless they go back into the specification. Separate business logic and integration adapters survive normal recompilation. Changes to their interfaces require updates and tests for the affected versions.
 
-We plan to license the technology that many companies can use in common. That gives us economic power over Tuesday's change. A company that needs to recompile independently should decline the pilot.
+We plan to license the compiler. That gives us economic power over Tuesday's change. A company that needs independent recompilation should decline the pilot.
 
-## When to keep your existing system
+## What would prove us wrong?
 
-Individual compiled processes handle real work in closed, founder-led pilots. No company yet runs this way end to end. Commercial licensing has yet to open. We have a hypothesis about the cost of changing a business and a way to test it.
+Arvelom is in closed, founder-led pilots. Individual compiled processes handle real work in select companies. No company yet runs this way end to end. Commercial licensing has yet to open.
 
-For a rare exception that two people can settle in a short conversation, a formal specification may cost more than the problem.
+We would start with a recurring decision where mistakes cross teams and carry a real cost. A discount that changes what a delivery team can afford to promise is another example. A rare exception that two people can settle in a short conversation may be cheaper left alone.
 
-We would test compilation where expensive commitments cross teams and the rules keep changing. Consider a sales team granting a discount that changes what delivery can afford to promise. Give the compiled system and the best realistic extension to the company's existing software the same policy change and acceptance cases. Then reverse the change. If the existing team can do both with equal confidence at lower total cost, keep the existing system.
+Compare a compiled process with the best realistic extension to the company's existing software. Make the same policy change on both, then reverse it. Include the cost of discovering the rules, building integrations, hosting, model calls, maintenance, missed errors and needless stops. Count freed staff time separately from cash saved.
 
-Here is what the company takes on in an Arvelom pilot.
+In our pilots the company supplies a process owner, an engineer and a host. The application uses readable Python and a local SQLite store on a single server for departmental work. We have yet to publish high-concurrency benchmarks.
 
-- The company supplies a process owner, an engineer and a host. The current application uses readable Python and a local SQLite store on a single server for departmental work. We have yet to publish high-concurrency benchmarks.
-- Arvelom runs the pilot compiler in an isolated environment. The specification, including approval logic, and synthetic or sanitized examples go through it. We confirm access and deletion terms upfront. Live records are stored on company servers. A cloud AI provider receives the inputs assigned to its steps.
+Arvelom runs the compiler in an isolated environment. The specification, including approval logic, and synthetic or sanitized cases go through it. We confirm access and deletion terms upfront. Live records are stored on company servers. A cloud AI provider receives the inputs assigned to its steps.
+
+If the existing team can change and reverse the policy with equal confidence at lower total cost, keep the existing system.
 
 ## A test for the next buyer
 
-Try this with a colleague and an AI agent before choosing any software. The aim is to find a question that better information alone cannot settle.
+Try this with a colleague and an AI agent before choosing any software. Take one decision where reasonable people disagreed about what they were allowed to do. Remove sensitive details and hide the outcome.
 
-Choose a costly decision. Give the agent and a colleague who was uninvolved the same sanitized policy and evidence available at the time. Hide the outcome. Ask each to say what was permitted and where the evidence runs out.
-
-Then ask the person with authority to explain the intended rule. Finally reveal what happened. A team can follow a bad rule precisely or get a good result by ignoring one.
-
-| Question | Evidence to look for |
+| Who answers | What each account can establish |
 | --- | --- |
-| Did coordination fail? | A message received after release could explain the loss even if everyone applied the rule correctly. |
-| Would the new rule help? | Pair the costly mistake with a legitimate order the stricter policy could delay. Count missed errors and needless stops. |
-| What would a pilot have to prove? | Run the [Monday test](#the-monday-test) on the existing and compiled systems. Count integration, maintenance, model use, operator time and errors. Separate freed staff time from cash saved. |
-| What survives a departure? | Give a successor the rules, reasons, application, tests and history. Record where outside help becomes necessary. |
+| A colleague who was uninvolved and an AI agent, working independently | What did the written policy permit, given the evidence available at the time? What was missing? |
+| The person who had authority to set the rule | What did you intend to allow? What would convince you to change it? |
+| The people who carried out the decision | What happened? What work did you have to do outside the official process? |
 
-Now let the original engineer sit out. Can a new buyer explain the two outcomes and challenge the limit with evidence? Can the director decide which orders the change should cover? Can another engineer make the change and show what stayed the same?
+A team can follow a bad rule precisely or get a good result by ignoring one. The useful part of this exercise is finding the place where those accounts diverge.
 
-If only the engineer who left can answer, the workshop has simply moved the thirteenth job from one person's head to another's.
+Then let the original author of the rule sit out. Can a successor explain why the order stopped? Can the director specify which other orders a change should affect? Can a different engineer show that the rest still behave as intended?
+
+If only the person who left can answer, the company has simply moved the thirteenth job from one person's head to another's.
 
 We want the next buyer to be able to say, *I know why we stopped that order. I can show you what would happen today. And I think it is time we changed the rule.*
 

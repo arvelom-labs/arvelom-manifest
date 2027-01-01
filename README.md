@@ -1,6 +1,6 @@
 # The Arvelom Manifesto
 
-*January 2027 · Short edition · [Full manifesto](docs/manifesto.md) · [Exercise for you and your AI agent](docs/manifesto.md#a-test-for-the-next-buyer)*
+*Short edition · January 2027 · [Full argument](docs/manifesto.md) · [Exercise for you and your AI agent](docs/manifesto.md#a-test-for-the-next-buyer)*
 
 Give one person a dozen AI agents and watch the person. There is a thirteenth job.
 
@@ -8,52 +8,48 @@ She knows which instruction has expired, what she promised yesterday and who can
 
 Now give a hundred people a dozen agents each. Where does that job go?
 
-## A prompt can become company policy
+## A promise crosses desks
 
-In a workshop, one AI agent finds yesterday's signed order. Another finds this morning's higher price. Both are right.
+Imagine a sales agent promising a customer delivery on Friday. A purchasing agent wins a discount by accepting a later shipment of the parts. Both do exactly what they were asked to do.
 
-**Has anyone approved the order now on the screen?**
+The parts arrive the following Monday.
 
-The director remembers approving an exact price. The buyer remembers being trusted with small increases. Leave that distinction to a prompt on the buyer's laptop and whoever wrote the prompt has quietly decided how much of the company's money the buyer can spend.
+If the rule for trading delivery time against cost lives in a private chat, whoever wrote the prompt may have quietly set the price at which the company will break its word.
 
-We believe the company should own the rules that bind it. Arvelom is a compiler that turns those rules into software the company can keep.
-
-## Intelligence should become capital
-
-Moving the rule off the laptop and onto a shared platform can solve the coordination problem. Ten years later, try leaving.
+Put both teams on a shared platform and they can follow the same rule. Ten years later, try leaving.
 
 You can export every order you ever placed. **Can you take the rule that stops the next one?**
 
-A company can buy intelligence by the minute. It becomes capital when the next buyer inherits a working rule, the reason behind it, a test she can run and the power to challenge it.
+## Intelligence should become capital
 
-## The Monday test
+A company can buy intelligence by the minute. What it learns should outlive the person, the model and the vendor.
 
-To protect its margins, the workshop requires a fresh signature for every price change. Years later, the next buyer shows that delays now cost more than small increases. The director grants limited discretion on new orders starting Monday.
+A bad rule can outlive them all, too.
 
-On Monday the supplier raises the price on two otherwise identical orders, one opened Friday and one opened that morning. Both totals fall within the new spending limit. Each order keeps the policy it started under. Friday's must stop for approval. Monday's can proceed.
+Suppose a director requires a fresh signature on every supplier price increase to protect a narrow margin. Years later, a buyer shows that the delays are eating that margin away. Knowing why the rule exists gives her grounds to challenge it.
 
-The director can write that test before an engineer writes a line of code.
+We believe the next buyer should inherit the rule, the reason for it, a test she can run and the power to get it changed.
 
-## Why compile?
+## The freedom to disagree
 
-A price check can be perfect. A corrected order can still slip through a second route that skips it. A single release function can fix that. The harder job is keeping every route, screen and test in agreement as the rules keep changing.
+One company may insist on an exact price. Another may give buyers discretion up to a ceiling. They can use the same AI to read the same quote and rightly make different decisions.
 
-A process owner and an engineer specify the steps and who can authorize them. Arvelom checks the modeled routes for missing approvals. It cannot check a route the company left out.
+We build Arvelom, a compiler for business processes. A process owner and an engineer describe the work together. The compiler checks the routes they specify for missing approvals. From that same description it generates code the company can run, tests and a process map.
 
-The compiler generates coordination code, tests and a process map from one specification. All three can agree on the same mistake. That is why we want the director's two orders.
+All three can agree on the same mistake. So we ask the director to name one order that must stop and one that must go through.
 
-Engineers connect the company's systems. An AI agent can misread a quote. Code will enforce the limit against whatever price the buyer confirms.
+That is where the thirteenth job goes. In a process that protects the Friday promise, an agent can propose the discount. Code holds the change for approval. People decide whether to renegotiate and who must agree.
 
-That is where the thirteenth job goes. The shared process remembers which promises bind us. People judge when the rules should change.
+## The freedom to leave us
 
-## What you can take with you
+Individual processes handle real work in closed, founder-led pilots. No company yet runs this way end to end.
 
-We focus on expensive decisions that cross teams and change often. Individual processes handle real work in closed, founder-led pilots. No company yet runs this way end to end.
+Under our default pilot terms, companies permanently keep their specifications, records, code and offline tests for their own business. The application runs without us.
 
-Under our default pilot terms, companies permanently keep their specifications, records, readable applications and offline tests for their own business. The software runs without us.
+We retain the compiler. Without us, your engineers can edit the code and run the tests. They lose the ability to verify a revised specification and regenerate the application through Arvelom.
 
-We retain the compiler and run it on the company's specification during the pilot. After leaving, the company's engineers can edit the code and run the tests. Verifying a revised specification and generating a fresh application from it still require our compiler.
+If your own tools let you make and check the same changes at lower total cost, keep them.
 
 **We should have to earn the next change. The last one should be yours to keep.**
 
-[Read the full argument](docs/manifesto.md) · [Explore Arvelom](https://arvelom.com/) · [Talk to the founders](mailto:founders@arvelom.com)
+[Read the full manifesto](docs/manifesto.md) · [Explore Arvelom](https://arvelom.com/) · [Talk to the founders](mailto:founders@arvelom.com)
