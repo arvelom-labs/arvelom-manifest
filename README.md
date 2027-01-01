@@ -10,58 +10,54 @@ Now give a hundred people a dozen agents each. Where does that job go?
 
 ## A prompt can become company policy
 
-Purchasing's agent finds yesterday's signed order. Production's agent finds this morning's higher price. Both are right. The factory is ready to start work.
+Purchasing's agent finds yesterday's signed order. Production's agent finds this morning's higher price. Both are right.
 
 **Has anyone approved the order now on the screen?**
 
-If the director approved an exact price, the order must stop. If the buyer has discretion up to a ceiling, the same increase may be permissible.
+The workshop director signed for an exact price. The buyer took it as permission to absorb small increases. Production treats the buyer's confirmation as permission to start.
 
 Leave that distinction to a prompt on the buyer's laptop and whoever wrote the prompt has quietly decided how much of the company's money the buyer can spend.
 
-We build Arvelom, a compiler for business processes, around a simple principle. Anyone's agent can propose a purchase. Production should wait for authority tied to the current terms.
+We build Arvelom, a compiler for business processes, around a simple principle. An agent can propose a purchase. Production should wait for approval tied to the current terms.
 
 ## Intelligence should become capital
 
-A shared platform can give everyone a single rule to follow. Ten years later, try leaving.
+A shared platform can give everyone one rule to follow. Ten years later, try leaving.
 
-Suppose you can export every order you ever placed. **Can you take the rule that stops the next one?**
+You can export every order you ever placed. **Can you take the rule that stops the next one?**
 
-A company can buy intelligence by the minute. What it learns should outlive the person, the model and the vendor.
-
-That is what we mean by capital. The next buyer inherits the rule, the reason behind it, a test she can run and the right to challenge it.
+A company can buy intelligence by the minute. It becomes capital when the next buyer inherits a working rule, the reason behind it, a test she can run and the power to challenge it.
 
 ## The Monday test
 
-On Friday the buyer shows that waiting for approvals now costs more than small price increases. The director grants limited discretion for orders opened from Monday onward.
+On Friday the new buyer shows that delays now cost more than small price increases. The director grants limited discretion on orders opened from Monday onward.
 
-On Monday two otherwise identical orders get the same increase, within the new limit. Each keeps the rules it started under. Friday's order must stop. Monday's can proceed.
+On Monday the supplier raises the price on two otherwise identical orders. Both totals fall within the new limit. Each order keeps the rules it started under. The one opened Friday must stop. The one opened Monday can proceed.
 
 The director can write that test before an engineer writes a line of code.
 
-## Why we build a compiler
+## Why compile?
 
-The price check can be perfect. A corrected order can still slip through a second route that skips it.
+A price check can be perfect. A corrected order can still slip through a route that skips it.
 
-Arvelom checks the routes in a company's formal process specification for ways to bypass required approvals. Its checks stop where the specification ends.
+Arvelom checks the routes in the company's specification for ways to bypass required approvals. It cannot check a route the company left out. The generated code, tests and process map can all agree on the same mistake. That is why we want the director's two orders.
 
-Our compiler turns that specification into coordination code the company can run on its own servers. The generated code, tests and process map can all agree on the same mistake. That is why we want the director's two orders.
+Engineers connect the company's systems. An AI model can misread a quote, so the buyer checks the price. Code enforces the limit.
 
-Engineers connect the application to the company's systems. An AI model can misread the quote, so the buyer checks the price. Code enforces the approved limit.
-
-That is where the thirteenth job goes. The shared process keeps track of who promised what. People judge when yesterday's rule has outlived its purpose.
+The thirteenth job now has a home. The shared process remembers which promise applies to which order. People judge when a rule has outlived its purpose.
 
 ## The freedom to leave us
 
-We build for costly decisions that cross teams and change often. If your system passes the same tests at lower cost, keep it.
-
 Individual processes handle real work in closed, founder-led pilots. No company yet runs this way end to end.
 
-Under our default pilot terms, the company permanently keeps its specifications, records, readable code and offline tests for its own business. It can run and maintain the application without us.
+Under our default pilot terms, companies permanently keep the specifications, records, readable code and offline tests for their own business. The application runs without us.
 
-We receive the approval rules when we run the pilot compiler. Companies need that compiler to verify a revised specification and regenerate the application. Engineers can edit the code directly, taking on the work of keeping it aligned with the tests and map.
+We retain the compiler. We receive the specification and sanitized examples to check and regenerate the application. Without compiler access, engineers can edit the code directly and take on the work of keeping the tests and map in agreement.
 
-We should have to earn the next change. The last one should be yours to keep.
+If your own system passes the same tests at lower cost, keep it.
+
+**We should have to earn the next change. The last one should be yours to keep.**
 
 ---
 
-[Read the full manifesto](docs/manifesto.md) · [Explore Arvelom or talk to the founders](https://arvelom.com/)
+[Read the full argument](docs/manifesto.md) · [Explore Arvelom or talk to the founders](https://arvelom.com/)
