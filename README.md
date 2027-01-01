@@ -1,92 +1,59 @@
 # The Arvelom Manifesto
 
-*Written for humans.*
+*First edition · January 2027 · A short read for humans*
 
-## Intelligence becomes infrastructure.
+Give one person a dozen AI agents and watch the person. There is a thirteenth job.
 
-Give a capable individual a dozen AI agents, and they can accomplish extraordinary things.
+She knows which instruction has expired, what she promised yesterday and who can change it today. She holds the operation together in her head.
 
-Now give a hundred capable individuals a dozen agents each.
+Now give a hundred people a dozen agents each. Where does that job go?
 
-Who coordinates them? Who defines their authority?
+## A prompt can become company policy
 
-One agent finds yesterday's signed order. Another finds this morning's higher price. Both have done their jobs. Who checks whether the signature covers the new price?
+Purchasing's agent finds yesterday's signed order. Production's agent finds this morning's higher price. Both are right.
 
-Intelligence is becoming abundant.
+**Has anyone approved the order now on the screen?**
 
-**The ability to organize intelligence is becoming scarce.**
+In a workshop where the director approved an exact price, the order must stop. In a factory where the buyer has discretion up to a ceiling, the same increase may be permissible.
 
-## Who will own the means of production?
+Leave that distinction to a prompt on the buyer's laptop and whoever wrote the prompt has quietly decided how much of the company's money the buyer can spend.
 
-One way to coordinate everyone is to put the work, the rules, and the decisions on a single platform.
+## Intelligence should become capital
 
-Suppose you leave ten years later. You can export every order you ever placed. Can you take the rule that stops the next one?
+The workshop puts its exact-price rule on one platform. Everyone finally follows the same rule. Ten years later, the workshop wants to leave.
 
-As intelligence becomes infrastructure, we face a fundamental choice.
+It can export every order it ever placed. **Can it take the rule that stops the next one?**
 
-An economy increasingly dependent on a handful of platforms that provide intelligence, infrastructure, and the operating logic of businesses.
+Intelligence becomes infrastructure when anyone can call on it. **It becomes capital when a company can keep what it learns.**
 
-Or an economy of independent enterprises that own their production systems and freely choose the intelligence they employ.
+The next buyer should inherit the rule, the reason for it, a working test and the power to challenge it. Suppose she shows the director that waiting for a fresh signature costs more than some of the increases they set out to prevent.
 
-**We believe in the second future.**
+## The right to change the rule
 
-A business that spends ten years developing its knowledge, processes, and capabilities should own the result of those ten years.
+The director gives her limited discretion starting Monday. An AI agent can misread a supplier's email, so the buyer checks the quote. Code enforces her limit. The director decides on exceptions.
 
-A buyer can turn one disputed order into a rule and a test that the next buyer inherits.
+A good engineer can write the new price check. A corrected order can still slip through a second route where nobody thought to call it.
 
-**Intelligence should become capital.**
+Arvelom is a compiler for processes like this. The workshop describes the process and who has authority at each step. The compiler checks the routes in that description, including resubmission, and generates the application, tests and process map together. A route left out of the description lies beyond its reach.
 
-## Rethink the enterprise.
-
-Why would we reproduce yesterday's organizations with tomorrow's intelligence?
-
-Why would we replace a hundred employees with a hundred agents before questioning the organization itself?
-
-Before we automate the handoff between two departments, we should ask why the work has to change hands at all.
-
-We have an opportunity to reconsider how work is organized, how responsibility is distributed, and how economic value is created. We should take it.
-
-## Engineer the enterprise.
-
-We believe organizations should be designed, modeled, verified, and continuously improved with the same engineering discipline we apply to complex technical systems.
-
-An enterprise should be able to formally describe how it operates.
-
-Its processes. Its roles. Its authority. Its obligations. Its constraints.
-
-A compiler can check that model against its declared rules and translate it into executable software, instructions for AI agents, and explicit points of human decision.
-
-People remain responsible for choosing sound rules and checking the facts they act on. Once a rule is settled, we should stop asking a model to rediscover it on every order.
+The director supplies an independent test. She names one order that must stop and one that must go through. A system that blocks everything would pass the first test.
 
 **A thousand independent enterprises should be able to use the same compiler and organize their businesses in a thousand different ways.**
 
-## Own your future.
+## The freedom to leave us
 
-We believe every enterprise should be able to:
+Under our default pilot terms, the workshop keeps the specification, records, readable code and offline tests permanently for its own business. Its engineers can run and maintain the application without us.
 
-- Own its production systems.
-- Understand how they operate.
-- Verify the rules that govern them.
-- Choose and replace the intelligence it employs.
-- Adapt its organization as the world changes.
-- Retain ultimate human authority and accountability.
+We retain the compiler. Verifying a revised specification and regenerating the application still require access to it. Leaving means taking on that engineering work directly.
 
-We believe these capabilities should be accessible to businesses of every size.
+Individual processes handle real work in closed, founder-led pilots. No company yet runs this way end to end.
 
-**This is why we are building Arvelom.**
+We should have to earn the next change. The last one should be yours to keep.
 
-Our own work has to meet the same test. Under our pilot terms, companies keep their specifications, records, and applications. They can run and maintain the code without us. We retain the compiler needed to verify a revised specification and regenerate the application.
-
-Today, individual processes handle real work in closed, founder-led pilots. No entire company has made the transition yet.
-
-The buyer and the supplier should be able to agree on a single order while each decides how to authorize it.
-
-**Independent enterprises. Interoperable production systems.**
+**And the thirteenth job?** Software can enforce what the director decided. It took the next buyer to notice when that decision stopped making sense.
 
 ---
 
-*Bring one decision your business cannot afford to get wrong. Read the full argument with your AI agent and challenge our assumptions together.*
+[The full manifesto · A 12-minute read and a test to try with your AI agent](docs/manifesto.md)
 
-**[→ The Arvelom Manifesto for AI Agents](docs/manifesto-for-agents.md)**
-
-[arvelom.com](https://arvelom.com/)
+[Explore Arvelom or talk to the founders](https://arvelom.com/)
