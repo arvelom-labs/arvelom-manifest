@@ -2,7 +2,9 @@
 
 *Full edition · January 2027 · For people and their AI agents*
 
-On Monday morning the same supplier raises the price by the same amount on two otherwise identical orders. The buyer must stop one and may release the other. The difference is a decision the workshop director made on Friday.
+There is a meeting we would like to see happen before anyone automates a decision. The person who owns the policy and the person who lives with it each bring an account of the last time the company made an exception. They write them down separately.
+
+Imagine doing that in a workshop that buys parts from a supplier.
 
 ## A precedent or an exception?
 
@@ -14,7 +16,7 @@ Ask the director about the last order.
 
 *I let that one through. We were about to lose a customer.*
 
-One remembers a precedent. The other remembers an exception.
+**One remembers a precedent. The other remembers an exception.**
 
 Now give them a perfect record of that conversation. Their AI agents can retrieve every message and every attachment. The workshop still has to decide whether the buyer can do it again tomorrow.
 
@@ -59,7 +61,7 @@ That is what we mean by capital. The company can buy intelligence by the minute 
 
 There is a trap here. Suppose a supplier begins making frequent small adjustments. Each delay costs the workshop more than the increase. A perfectly enforced rule now destroys value with every order it holds.
 
-The successor needs the director's reason as much as she needs the test. Knowing the rule was meant to protect the margin, she can show that it now erodes it. She brings the director the cost of waiting alongside the cost of each proposed increase.
+The new buyer needs the director's reason as much as she needs the test. Knowing the purpose was to protect the margin, the buyer can show that the rule now erodes it. She compares the cost of waiting with the cost of accepting each proposed increase.
 
 **An enterprise can automate a mistake for longer than anyone remembers making it.** The capacity to reconsider a decision is part of what the next generation should inherit.
 
@@ -75,7 +77,7 @@ Two manufacturers could agree on every fact in our opening story and choose diff
 
 These are illustrative policies. A compiler has no business choosing between them. The people who bear the consequences must make that choice.
 
-An engineering team can implement either rule in a shared library.
+An engineering team can implement either rule in a shared library. The library can answer a question about any price it receives. It has no way to tell whether every order that needs a check ever reaches it.
 
 Suppose a rejected order can be corrected and resubmitted. The ordinary release route calls the library. The resubmission route goes straight to release.
 
@@ -85,13 +87,13 @@ That is the case for working from a description of the whole process. The compan
 
 Arvelom checks the formal process specification. From one revision the compiler deterministically generates the coordination code, role interfaces, instructions and limits for AI steps, automated tests and a read-only process map. The director can trace the exception route. An engineer can check the behavior of the running application against the disputed order.
 
-The company still needs engineers for its own calculations and for connections to existing systems. Matching an irregular supplier PDF to the right order or discovering whether a purchasing system received an instruction can take substantial work.
+Engineers still write the company's own calculations and connect its existing systems. Matching an irregular supplier PDF to the right order or discovering whether a purchasing system received an instruction can take substantial work.
 
 ## What a formal model can settle
 
 Return to the workshop. Its director has chosen the exact-price rule.
 
-**Before an order runs**, the compiler examines the branches in the model for routes that bypass required checks, including the route back from an exception. It also checks declared conditions at each stage, authority and numerical bounds. This argument covers the modeled process under its stated assumptions. It cannot cover a release entered separately in a purchasing system outside the model. The generated program still needs tests against the director's examples.
+**Before an order runs**, the compiler examines the branches in the model for routes that bypass required checks, including the route back from an exception. It also checks declared conditions at each stage, authority and numerical bounds. The compiler checks the declared contracts for custom steps. The guarantees stop at those boundaries. The team still has to test its calculations and integrations, including actions in an external purchasing system. A separately entered release outside the process specification lies beyond formal verification.
 
 **When the price changes**, the workshop's integration brings in the supplier's email. An AI model proposes a price from the attachment. A perfectly well-formed number can come from the wrong line. Here the buyer checks the price and revision against the quote. If the buyer confirms the wrong price, the software will enforce a limit against the wrong fact.
 
@@ -120,39 +122,45 @@ The engineer edits a readable text specification. The team can review the change
 
 The director can inspect the updated map and check the outcome against her predictions. People approve the rollout. With the two versions running side by side, each order stays on the version it started under. The director can now see her decision reflected in the two outcomes. The separate route check covers branches neither example took.
 
-Had the director meant every open order, the team would need a separate plan to apply the change to existing work.
+If the director meant every open order, the team would need a separate plan. These limits apply per order. A budget shared across old and new orders raises another policy question. Which purchases count against it during the transition?
 
-## Three dependencies, three tests
+## Three ways to test independence
 
-We believe enterprises should be able to cooperate without surrendering control of their internal rules. The workshop depends on a parts supplier, an AI provider and a compiler vendor. Each relationship puts a different part of that belief to the test.
+The workshop depends on a parts supplier, an AI provider and a compiler vendor. Each relationship gives us a way to test where the workshop's authority ends.
 
-**The parts supplier.** The workshop needs to establish which price the supplier offered on each order. The supplier needs to know which revision the workshop authorized. Neither needs to know the other's margins. Internal records alone cannot establish agreement across that boundary.
+### Ask the supplier to name the price
 
-We want independent enterprises to be able to exchange verifiable commitments. A starting point today is a supplier who keeps using email. The workshop builds the integration and checks the revision each party accepted. If the two companies name different prices from their own records, there is still work to do.
+Give the supplier the two order numbers. Ask which revision the workshop accepted for each. Have the workshop answer from its own records. If they disagree, a perfect internal history of Monday's decisions is little comfort.
 
-**The AI provider.** Keep the two orders and the same approval policy. Try a different local or cloud AI model on the quotes. How often does it pick the wrong line, miss a qualification or send an ordinary case to a person? A model that is cheaper per call can be expensive per completed order. The company chooses whether the improvement justifies a switch. The director's delegation stands either way.
+The supplier can keep using email today. The workshop builds the integration and remains responsible for checking the correspondence against its orders. Our ambition is for independent production systems to exchange verifiable commitments. Each party should know the accepted price. Only the workshop needs to know the buyer's ceiling.
 
-**The compiler vendor.** That is us. Ask the workshop to finish Monday's orders without Arvelom. Then ask it to change the limit on Tuesday.
+### Give the same quotes to a different AI model
 
-Under our default pilot terms, confirmed in writing before the pilot, the company permanently keeps its specifications, records, applications and offline tests for its own business. It runs readable Python with a local SQLite store on its own server, without an Arvelom runtime or a per-execution fee from us. It still maintains its integrations and pays for the models it uses.
+Keep the approval rules fixed. Run the task again with another local or cloud model. How often does it pick the wrong line, miss a qualification or refer an ordinary case to a person? A model that is cheaper per call can be expensive per completed order.
 
-The workshop can finish the orders. Tuesday is harder.
+The company can replace the intelligence it uses to interpret a document without renegotiating who can commit the company's money.
 
-## What it costs to leave us
+### Disconnect the workshop from Arvelom
 
-We retain the compiler because our business is improving and licensing the part many companies can use in common. This gives us economic power over the cost of the next change.
+Under our default pilot terms, confirmed in writing before the pilot, the company permanently keeps its specifications, records, applications and offline tests for its own business. It can finish Monday's orders, run its tests and maintain the exported code directly, with no proprietary Arvelom runtime or per-execution fee from us.
 
-If we ceased operating during a pilot, the workshop could maintain the exported code directly and run its offline tests. It would lose the ability to verify a revised specification and regenerate the application through Arvelom. If independent recompilation is essential, our current pilot cannot meet that requirement.
+Now ask the engineer to change the spending limit on Tuesday.
 
-Editing generated code directly can leave the original map and checks describing yesterday's process. Recompilation can overwrite those edits unless the change goes back into the specification. Designated custom code and integration adapters survive normal recompilation. When an interface changes, the team must update and retest its adapter, including any version still serving open orders.
+We retain the compiler. If we ceased operating during a pilot, the company would lose the ability to verify a new specification and regenerate the application through Arvelom. Its engineers could still edit the code. They would take on the work of keeping the program, tests and process map in agreement.
 
-The boundary matters before a company joins a pilot, too. Arvelom runs the compiler in an isolated environment. It receives the specification, including approval logic, and synthetic or sanitized cases for replay. We confirm access and deletion terms with the company in advance. Live records stay on company servers. Any cloud AI provider receives the input assigned to it.
+Direct changes to generated code can disappear on a later compilation unless reflected in the specification. Separately maintained business logic and integration adapters survive normal recompilation. A changed interface calls for updating and retesting the adapter, including any version serving open orders.
 
-The current single-host application is designed for departmental workflows. We have yet to publish high-concurrency benchmarks. The company should test its own workload before it takes on a new dependency.
+We plan to earn our living licensing the technology that many companies can use in common. That gives us economic power over Tuesday's change. If the company cannot live with the cost of taking over the code, or needs to recompile independently, it should decline the pilot.
+
+## What a pilot asks of a company
+
+The company supplies a process owner and engineering capacity. Arvelom runs the compiler in an isolated environment. It receives the specification, including approval logic, and synthetic or sanitized cases for replay. We confirm access and deletion terms before the pilot.
+
+The exported application runs as readable Python with a local SQLite store on a single company host. Live records stay on company servers. If the company assigns a step to a cloud AI model, the provider receives that step's input. We designed this for departmental workflows and have yet to publish high-concurrency benchmarks.
 
 ## Where the argument could fail
 
-Our wager is strongest when several roles commit the business to expensive decisions and the rules keep changing. One such process may be enough. For a small team that handles a rare exception in a short conversation, maintaining a formal model could cost more than the problem.
+Our wager is strongest when several roles commit the business to expensive decisions and the rules keep changing. That could mean approving a discount, releasing a revised drawing to a factory or accepting new supplier terms. One such process may be enough. For a small team that handles a rare exception in a short conversation, maintaining a formal model could cost more than the problem.
 
 The strongest alternative may be a modest extension to software the company already owns. Give both approaches the Monday change and the same acceptance cases. Then reverse the policy. Count how many people have to get involved, how much they have to touch and what it costs to demonstrate that the old and new orders still obey the right rules.
 

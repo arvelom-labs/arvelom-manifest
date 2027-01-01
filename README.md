@@ -1,6 +1,6 @@
 # The Arvelom Manifesto
 
-*Short edition · January 2027*
+*Short edition for humans · January 2027 · [Full manifesto and exercise for you and your AI agent](docs/manifesto.md)*
 
 Give one person a dozen AI agents and watch the person. There is a thirteenth job.
 
@@ -10,54 +10,56 @@ Now give a hundred people a dozen agents each. Where does that job go?
 
 ## A prompt can become company policy
 
-Purchasing's agent finds yesterday's signed order. Production's agent finds this morning's higher price. Both are right.
+Purchasing's agent finds yesterday's signed order. Production's agent finds this morning's higher price. Both are right. The factory is ready to start work.
 
 **Has anyone approved the order now on the screen?**
 
-At one workshop the director approved an exact price. The order must stop. At a neighboring factory the buyer can spend up to a ceiling. The same increase may be permissible.
+In one company the director approved an exact price. The order must stop. In another the buyer has discretion up to a ceiling. The same increase may be permissible.
 
 Leave that distinction to a prompt on the buyer's laptop and whoever wrote the prompt has quietly decided how much of the company's money the buyer can spend.
 
-We build Arvelom, a compiler that turns a company's rules into software it owns.
+Arvelom is a compiler that turns a company's operating rules into software it can keep and run. We believe the workshop and the factory should be free to choose different rules and share the technology that enforces them.
 
 ## Intelligence should become capital
 
-Put every approval on one platform and everyone can follow the same rule. Ten years later, the workshop wants to leave.
+A shared platform can put the same rule to work across the company. Ten years later, try leaving.
 
-It can export every order it ever placed. **Can it take the rule that stops the next one?**
+Suppose you can export every order you ever placed. Can you take the rule that stops the next one?
 
-A company can buy intelligence by the minute. What it learns should belong to it for good.
+A company can buy intelligence by the minute. What it learns should belong to it for good. The next buyer should inherit the rule, the reason for it, a working test and the power to challenge it.
 
-The next buyer should inherit the rule, the reason behind it and a working test. She should also have the power to challenge it. When she shows that waiting for approvals now costs more than the price increases, the director gives buyers limited discretion.
+## The Monday test
 
-## A rule has to survive a change
+On Friday the buyer shows the director that delays now cost more than small price increases. The director grants limited discretion on orders opened from Monday onward.
 
-An AI agent can misread a quote, so the buyer checks the price. A good engineer can write the code that enforces the limit. A corrected order can still slip through a second route where nobody thought to call it.
+On Monday the supplier raises the price on two otherwise identical orders. Both totals fall within the new limit. The order opened Friday must stop. The order opened Monday may proceed.
 
-Arvelom checks the routes in the workshop's formal specification for a way to release an order without approval. It cannot check a route the workshop left out.
+That pair of orders is a test the director can write before an engineer writes a line of code.
 
-The compiler generates the application, tests and process map together. All three can agree on the same mistake. So the director independently names one order that must stop and one that must go through.
+## Why we build a compiler
 
-The workshop and the factory draw the line in different places. **A thousand independent enterprises should be able to use the same compiler and organize their businesses in a thousand different ways.**
+A good engineer can write the price check. A corrected order can still slip through a second route that skips it.
+
+Arvelom checks the routes in a formal process description for missing approvals. A route the company left out lies beyond its reach.
+
+From the same description it generates the application, tests and process map. All three can agree on the same mistake. That is why we want the director's two orders.
+
+An AI model can read the wrong line. The buyer checks the price against the quote. Code enforces the limit. People decide when to change it.
+
+**A thousand independent enterprises should be able to use the same compiler and organize their businesses in a thousand different ways.**
 
 ## The freedom to leave us
 
 We work in closed, founder-led pilots. Individual processes handle real work. No company yet runs this way end to end.
 
-Under our default pilot terms, the workshop permanently keeps its specifications, records, readable code and offline tests for its own business. It can run and maintain the application without an Arvelom runtime.
+Our isolated pilot compiler receives the specification and sanitized examples. Live records stay on company servers. Under our default pilot terms the company keeps its specifications, records, readable code and offline tests permanently for its own business.
 
-We retain the compiler. Checking a revised specification and generating a new application still require access to it. Without us, the workshop's engineers would maintain the code directly.
+Its engineers can run and edit the application without us. Verifying a changed specification and regenerating the application still require our compiler.
+
+And the thirteenth job? The shared process remembers which promise applies to which order. It took the buyer to notice that keeping yesterday's rule was costing the company money.
 
 We should have to earn the next change. The last one should be yours to keep.
 
-## Who does the thirteenth job?
-
-The shared process keeps track of promises, terms and authority. People decide when the rules have outlived their purpose.
-
-On Friday, the buyer can put two orders in front of the director and ask, *Which of these should I release on Monday?*
-
 ---
 
-[Read the full manifesto · The Monday test and an exercise to try with your AI agent](docs/manifesto.md)
-
-[Explore Arvelom or talk to the founders](https://arvelom.com/)
+[Read the full argument](docs/manifesto.md) · [Explore Arvelom or talk to the founders](https://arvelom.com/)
