@@ -1,6 +1,6 @@
 # The Arvelom Manifesto
 
-*Full edition for people and their AI agents · January 2027*
+*By the Arvelom founders · January 2027 · Full edition for people and their AI agents*
 
 [The Monday test](#the-monday-test) · [Three ways to test independence](#three-ways-to-test-independence) · [Try the exercise](#a-test-for-the-next-buyer)
 
@@ -65,6 +65,8 @@ The new buyer needs the director's reason as much as the test. Knowing the purpo
 
 ## What the seventeenth panel taught us
 
+The same discipline applies when the company delegates a task to an AI agent. The people who accept the result must decide what the agent is allowed to change.
+
 In a [synthetic factory exercise](https://arvelom.com/watch/why-arvelom/?t=34), an agent had a simple job. Move two of sixteen panels, A and B, to the back of the cutting queue. The agent wrote *A/B*. The factory software treated that as the name of a new panel.
 
 The queue now contained seventeen panels. The two that had to wait were still first.
@@ -74,13 +76,14 @@ Checking the count would have caught that mistake. So we tried a queue of sixtee
 The rule was hiding in the verb *move*. Here is what we would require at the step that accepts a proposed cutting queue.
 
 - The queue must contain exactly the sixteen panels on the order, each once, with nothing added. That rules out both the invented panel and the duplicate.
-- A and B must occupy the last two positions, in either order. That rules out leaving the queue untouched.
+- A and B must occupy the last two positions. That rules out leaving the queue untouched.
+- The other fourteen must keep their relative order. The agent has permission to postpone two panels. Who gave it permission to reschedule the rest?
 
-This lesson still holds when the factory switches AI providers.
+The factory can check those conditions in ordinary code no matter which AI model proposes the sequence. If the manager wants the agent to reschedule all sixteen panels, that is a new grant of authority.
 
 ## One compiler, two legitimate answers
 
-Spending authority brings us back to a question the compiler cannot settle. Two manufacturers could agree on every fact in the workshop's story and choose different rules.
+Spending authority raises the same question. Two manufacturers could agree on every fact in the workshop's story and choose different rules.
 
 | Decision | A workshop buying to a fixed quote | A factory buying within a delegated limit |
 | --- | --- | --- |
@@ -94,17 +97,21 @@ These are illustrative policies. The people who bear the consequences must make 
 
 ## Why compile a process?
 
-An engineering team can implement either rule in a shared library. The library can answer a question about any price it receives. It has no way to tell whether every order that needs a check ever reaches it.
+An engineering team can implement either rule in a shared library. The library can check any price it receives. It cannot tell whether every order reaches it.
 
 Suppose a rejected order can be corrected and resubmitted. The ordinary release route calls the library. The resubmission route goes straight to release.
 
 **The check is correct. The failure is the place where nobody thought to call it.**
 
-That is the case for working from a description of the whole process. The company specifies roles, reporting relationships, decisions, required evidence, delegated powers and routes for exceptions. The director can ask whether there is *any* modeled way to release an order without the required approval.
+A strong team might make one release function the only place an order can leave. Put the check there. If the problem ends there, we would do that too.
 
-Arvelom checks the formal process specification. From one revision the compiler deterministically generates the coordination code, role interfaces, instructions and limits for AI steps, automated tests and a read-only process map. The director can trace the exception route. An engineer can check the behavior of the running application against the disputed order.
+Now the buyer asks which orders will wait, the director wants to change who can sign, and the engineer needs evidence that the exception route still obeys both decisions. How many places must they remember to change together?
 
-A mature workflow engine can also start from a process description, enforce approvals and preserve a case history. If a company already runs one well, we would test that option first. What we want from compilation is the combination of checking modeled routes before deployment and handing the company a standalone application it can run after leaving us.
+That is the case for describing the process as a whole. The specification sets out the roles, reporting relationships, decisions, required evidence and exceptions. The company can ask whether any modeled route can reach release without the required approval.
+
+From one revision of the specification, Arvelom deterministically generates coordination code, role interfaces, instructions and limits for AI steps, automated tests and a read-only process map. The director can trace the exception route. An engineer can check the behavior of the running application against the disputed order.
+
+Mature workflow engines also support executable processes and case histories. Our reason to compile is to check the modeled routes before deployment and hand the company a standalone application that runs without our platform.
 
 Engineers still write the company's own calculations and connect its existing systems. Matching an irregular supplier PDF to the right order or discovering whether a purchasing system received an instruction can take substantial work.
 
@@ -120,7 +127,7 @@ Once the revised price is recorded, the old signature remains evidence of yester
 
 **Afterward**, the process map shows which routes were available in that compiled version. The local case history shows the route taken, the proposals, the signing role and the failed attempt. Identifying the individual behind a signature also depends on the company's access controls and who administers the host. A conversation outside the application remains outside that history unless someone brings it in.
 
-An owner needs both views. A route can exist for years without anyone taking it. An excellent record of yesterday's orders can tell us very little about whether that route is open tomorrow.
+An owner needs both views. An unsafe route can exist for years without anyone taking it. An excellent record of yesterday's orders can tell us very little about whether that route is open tomorrow.
 
 ## The Monday test
 
@@ -141,7 +148,7 @@ The engineer edits a readable text specification that the team can review in Git
 
 The director compares the updated map and the two outcomes with the original predictions. The route check also covers branches neither example took. After human approval the two versions run side by side, with each order pinned to the version it started under.
 
-An immediate change to every open order would require a separate plan. These limits apply per order. A budget shared across old and new orders raises another policy question. Which purchases count against it during the transition?
+This test assumes a limit per order. A budget shared across versions would also require a rule for which purchases count against it. Applying the change to orders already open would require a separate plan.
 
 ## Three ways to test independence
 
@@ -169,21 +176,21 @@ We retain the compiler. If we ceased operating during a pilot, the company would
 
 Recompiling can overwrite hand edits to generated code unless they go back into the specification. Separate business logic and integration adapters survive normal recompilation. Interface changes still require updates and tests for every version serving open orders.
 
-We plan to earn our living licensing the technology that many companies can use in common. That gives us economic power over Tuesday's change. If the company cannot live with the cost of taking over the code, or needs to recompile independently, it should decline the pilot.
+We plan to license the technology that many companies can use in common. That gives us economic power over Tuesday's change. A company that needs to recompile independently should decline the pilot.
 
 ## What a pilot asks of a company
 
-The company supplies a process owner and an engineer. They need to know what the pilot asks them to entrust to us.
+The company supplies a process owner and an engineer. New companies are welcome to [discuss a process with the founders](mailto:founders@arvelom.com).
 
-- **What leaves our servers?** Arvelom receives the specification, including approval logic, and synthetic or sanitized cases for replay. We confirm access and deletion terms before the pilot. Live records are stored on company servers. A cloud AI provider receives the inputs to any step assigned to it.
-- **What do we host?** A readable Python application with a local SQLite store. The single-host design serves departmental workflows. We have yet to publish high-concurrency benchmarks.
+- **What reaches Arvelom?** Arvelom receives the specification, including approval logic, and synthetic or sanitized cases for replay. We confirm access and deletion terms before the pilot. Live records are stored on company servers. A cloud AI provider receives the inputs to any step assigned to it.
+- **What does the company host?** A readable Python application with a local SQLite store. The single-host design serves departmental workflows. We have yet to publish high-concurrency benchmarks.
 - **What works today?** Individual compiled processes handle real work in closed, founder-led pilots. No company yet runs this way end to end. Commercial licensing has yet to open.
 
 ## When to keep the existing system
 
 Our case is strongest when several roles commit the business to expensive decisions under changing rules. A single process can qualify. Think of a sales team granting discounts that change what delivery can afford to promise. For a rare exception that two people can settle in a short conversation, a formal model may cost more than the problem.
 
-Give the best realistic extension to the existing system and the compiled application the same policy change and acceptance cases. Then reverse the policy. If the existing team can do that with equal confidence at lower total cost, we would keep the existing system.
+Give the best realistic extension to the existing system and the compiled application the same policy change and acceptance cases. Then reverse the policy. If the existing team can do both with equal confidence at lower total cost, keep the existing system.
 
 ## A test for the next buyer
 
@@ -191,7 +198,7 @@ In [the Monday test](#the-monday-test), a policy change lets a workshop release 
 
 Choose a costly decision. Give an uninvolved colleague and an AI agent the same sanitized policy and the evidence available at the time. Keep the outcome hidden. Ask each to say what was permitted and where the evidence runs out.
 
-Then ask the person with authority to explain the intended rule. Finally reveal what happened. Keep those three answers separate. A team can follow a bad rule precisely or get a good result by ignoring one.
+Then ask the person with authority to explain the intended rule. Finally reveal what happened. Keep the interpretations, the intended rule and the actual outcome separate. A team can follow a bad rule precisely or get a good result by ignoring one.
 
 | Question | Evidence that could change the answer |
 | --- | --- |
@@ -202,7 +209,7 @@ Then ask the person with authority to explain the intended rule. Finally reveal 
 
 Now try the Monday test without the original team. Can a new buyer explain the two outcomes and challenge the limit with evidence? Can the director decide which orders a change should cover? Can another engineer make the change and demonstrate what stayed the same?
 
-If the only person who can answer is the engineer who left, the workshop has moved the original problem from one person's head to another's.
+If only the engineer who left can answer, the workshop has simply moved the thirteenth job from one person's head to another's.
 
 We want the next buyer to be able to say, *I know why we stopped that order. I can show you what would happen today. And I think it is time we changed the rule.*
 
