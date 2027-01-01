@@ -10,17 +10,17 @@ Now give a hundred people a dozen agents each. Where does that job go?
 
 ## A prompt can become company policy
 
-Purchasing's agent finds yesterday's signed order. Production's agent finds this morning's higher price. Both are right.
+In a workshop, one AI agent finds yesterday's signed order. Another finds this morning's higher price. Both are right.
 
 **Has anyone approved the order now on the screen?**
 
 The director remembers approving an exact price. The buyer remembers being trusted with small increases. Leave that distinction to a prompt on the buyer's laptop and whoever wrote the prompt has quietly decided how much of the company's money the buyer can spend.
 
-We believe a company should own the rules that bind it. We build Arvelom, a compiler that turns those rules into software the company can keep.
+We believe the company should own the rules that bind it. Arvelom is a compiler that turns those rules into software the company can keep.
 
 ## Intelligence should become capital
 
-A shared platform can give everyone the same rule. Ten years later, try leaving.
+Moving the rule off the laptop and onto a shared platform can solve the coordination problem. Ten years later, try leaving.
 
 You can export every order you ever placed. **Can you take the rule that stops the next one?**
 
@@ -28,29 +28,31 @@ A company can buy intelligence by the minute. It becomes capital when the next b
 
 ## The Monday test
 
-The workshop settles on exact prices. Years later, the next buyer shows that delays now cost more than small increases. The director grants limited discretion for new orders starting Monday.
+To protect its margins, the workshop requires a fresh signature for every price change. Years later, the next buyer shows that delays now cost more than small increases. The director grants limited discretion on new orders starting Monday.
 
-On Monday the supplier raises the price on two otherwise identical orders. Both totals fall within the new ceiling. Each order keeps the policy it started under. Friday's must stop for approval. Monday's can proceed.
+On Monday the supplier raises the price on two otherwise identical orders, one opened Friday and one opened that morning. Both totals fall within the new spending limit. Each order keeps the policy it started under. Friday's must stop for approval. Monday's can proceed.
 
 The director can write that test before an engineer writes a line of code.
 
 ## Why compile?
 
-A price check can be perfect. A corrected order can still slip through a second route that skips it.
+A price check can be perfect. A corrected order can still slip through a second route that skips it. A single release function can fix that. The harder job is keeping every route, screen and test in agreement as the rules keep changing.
 
-The process owner and an engineer describe the routes and who can authorize each step. Arvelom checks the specified routes for missing approvals and generates the coordination code, tests and process map together. All three can agree on the same mistake. That is why we want the director's two orders.
+A process owner and an engineer specify the steps and who can authorize them. Arvelom checks the modeled routes for missing approvals. It cannot check a route the company left out.
 
-The engineer connects the company's systems. An AI agent can misread a quote, so the buyer checks the price it proposes. Code enforces the limit.
+The compiler generates coordination code, tests and a process map from one specification. All three can agree on the same mistake. That is why we want the director's two orders.
+
+Engineers connect the company's systems. An AI agent can misread a quote. Code will enforce the limit against whatever price the buyer confirms.
 
 That is where the thirteenth job goes. The shared process remembers which promises bind us. People judge when the rules should change.
 
-## The freedom to leave us
+## What you can take with you
 
 We focus on expensive decisions that cross teams and change often. Individual processes handle real work in closed, founder-led pilots. No company yet runs this way end to end.
 
 Under our default pilot terms, companies permanently keep their specifications, records, readable applications and offline tests for their own business. The software runs without us.
 
-We retain the compiler. Without access to it, engineers can edit the application directly but lose the ability to verify a revised specification and regenerate the application from it.
+We retain the compiler and run it on the company's specification during the pilot. After leaving, the company's engineers can edit the code and run the tests. Verifying a revised specification and generating a fresh application from it still require our compiler.
 
 **We should have to earn the next change. The last one should be yours to keep.**
 

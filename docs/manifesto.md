@@ -24,7 +24,7 @@ The buyer tells an assistant to accept small increases. Production takes the ass
 
 We believe a business has to decide what constitutes a commitment before it delegates the work. In this workshop we would let an agent propose a purchase. Production would require an authorized release tied to the current quote. A private chat could never supply the missing signature within that process.
 
-## The hour and the minute
+## The hour we can remove and the minute we need
 
 Suppose a manager spends an hour reconciling two copies of an order and a minute deciding whether to accept a lower margin to keep a promise. An agent could draft the emails and another could summarize the replies.
 
@@ -105,7 +105,7 @@ An owner needs both views. A route can exist for years without anyone taking it.
 
 ### What the seventeenth panel taught us
 
-The director's two orders matter because code and tests generated from one mistaken specification can agree perfectly. We have seen how much work it takes to say what a correct answer looks like.
+The director's two predictions matter because code and tests generated from one mistaken specification can agree perfectly. We have seen how much work it takes to say what a correct answer looks like.
 
 In a [synthetic factory exercise](https://arvelom.com/watch/why-arvelom/?t=34), an agent was asked to move panels A and B to the back of a cutting queue. It wrote *A/B*. The factory software treated that as the name of a new panel.
 
@@ -123,7 +123,7 @@ The last condition is a management decision. Giving an agent permission to postp
 
 ## The Monday test
 
-On Friday the workshop's new buyer makes her case. The director agrees to give buyers the same discretion as the factory. The engineer asks when the change takes effect.
+On Friday the workshop's new buyer makes her case. The director gives buyers discretion up to a ceiling on the total spend for each order. The engineer asks when the change takes effect.
 
 *Monday.*
 
@@ -133,8 +133,8 @@ The director chooses new orders only and writes down two predictions before the 
 
 | Order | Revised quote received Monday | Expected outcome |
 | --- | --- | --- |
-| Opened Friday | Increase within the new ceiling | Stop for approval. The exact-price rule still applies. |
-| Opened Monday after the change | Identical increase | The buyer may proceed under the new delegation. |
+| Opened Friday | Revised total within the new ceiling | Stop for approval. The exact-price rule still applies. |
+| Opened Monday after the change | Same revised total | The buyer may proceed under the new delegation. |
 
 The team reviews the engineer's change to the text specification in Git alongside the code. During a pilot the team can replay sanitized cases in the compiler Arvelom operates.
 
@@ -143,6 +143,8 @@ The director compares the updated map and the two outcomes with the original pre
 The ceiling here applies per order. A shared budget would need a rule for counting purchases across versions. Applying the change to open orders would require a separate plan.
 
 ## Three ways to test independence
+
+The workshop should be able to honor a commitment to another company while changing its internal rules, its AI provider or the tools it uses to build software. Each claim deserves a separate test.
 
 ### Ask the supplier to name the price
 
@@ -168,7 +170,7 @@ Recompiling can overwrite hand edits to generated code unless they go back into 
 
 We plan to license the technology that many companies can use in common. That gives us economic power over Tuesday's change. A company that needs to recompile independently should decline the pilot.
 
-## Where our argument could fail
+## When to keep your existing system
 
 Individual compiled processes handle real work in closed, founder-led pilots. No company yet runs this way end to end. Commercial licensing has yet to open. We have a hypothesis about the cost of changing a business and a way to test it.
 
@@ -176,16 +178,16 @@ For a rare exception that two people can settle in a short conversation, a forma
 
 We would test compilation where expensive commitments cross teams and the rules keep changing. Consider a sales team granting a discount that changes what delivery can afford to promise. Give the compiled system and the best realistic extension to the company's existing software the same policy change and acceptance cases. Then reverse the change. If the existing team can do both with equal confidence at lower total cost, keep the existing system.
 
-For that comparison to mean anything, count the work and the dependencies on both sides.
+Here is what the company takes on in an Arvelom pilot.
 
 - The company supplies a process owner, an engineer and a host. The current application uses readable Python and a local SQLite store on a single server for departmental work. We have yet to publish high-concurrency benchmarks.
 - Arvelom runs the pilot compiler in an isolated environment. The specification, including approval logic, and synthetic or sanitized examples go through it. We confirm access and deletion terms upfront. Live records are stored on company servers. A cloud AI provider receives the inputs assigned to its steps.
 
 ## A test for the next buyer
 
-Try the first two questions with a colleague and an AI agent. You can start with the records you already have.
+Try this with a colleague and an AI agent before choosing any software. The aim is to find a question that better information alone cannot settle.
 
-Choose a costly decision. Give someone uninvolved and the agent the same sanitized policy and evidence available at the time. Hide the outcome. Ask each to say what was permitted and where the evidence runs out.
+Choose a costly decision. Give the agent and a colleague who was uninvolved the same sanitized policy and evidence available at the time. Hide the outcome. Ask each to say what was permitted and where the evidence runs out.
 
 Then ask the person with authority to explain the intended rule. Finally reveal what happened. A team can follow a bad rule precisely or get a good result by ignoring one.
 
