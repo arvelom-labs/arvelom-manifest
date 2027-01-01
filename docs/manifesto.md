@@ -2,13 +2,11 @@
 
 *Full edition for people and their AI agents · January 2027*
 
-[The Monday test](#the-monday-test) · [The cost of independence](#three-ways-to-test-independence) · [Try the exercise](#a-test-for-the-next-buyer)
-
-There is a meeting we would like to see happen before anyone automates a decision. The person who owns the policy and the person who lives with it each bring an account of the last time the company made an exception. They write them down separately.
+[The Monday test](#the-monday-test) · [Three ways to test independence](#three-ways-to-test-independence) · [Try the exercise](#a-test-for-the-next-buyer)
 
 ## A precedent or an exception?
 
-Imagine a workshop. A buyer accepts a supplier's price increase without going back to the director. Ask her why.
+Ask a buyer why she accepted a supplier's price increase without going back to the workshop director.
 
 *She told me I could. We did exactly this on the last order.*
 
@@ -18,11 +16,13 @@ Ask the director about the last order.
 
 **One remembers a precedent. The other remembers an exception.**
 
-Now give them a perfect record of that conversation. Their AI agents can retrieve every message and every attachment. The workshop still has to decide whether the buyer can do it again tomorrow.
+Imagine both have a perfect record of the conversation. Their AI agents can retrieve every message and every attachment. The workshop still has to decide whether the buyer can do it again tomorrow.
 
 The [short manifesto](../README.md) opens with a person directing a dozen agents. Her thirteenth job is keeping track of what the answers mean together, which promises still bind and who can change them.
 
-Once work crosses desks, a private instruction can acquire public consequences. The buyer tells her assistant to accept small increases. Production takes the resulting confirmation as permission to begin. By the time the director sees the invoice, everyone may have followed their instructions to the letter.
+When work crosses desks, a private instruction can acquire public consequences. The buyer tells an assistant to accept small increases. Production takes the assistant's reply as permission to begin. By the time the director sees the invoice, everyone may have followed their instructions to the letter.
+
+There is a practical difference between giving an agent a better prompt and changing the organization. In the workshop we want to see, production requires a release tied to the current quote. A chat reply can propose a purchase. It cannot supply the missing authority.
 
 ## The hour and the minute
 
@@ -42,7 +42,7 @@ Now imagine the platform changes its terms. The workshop can export its history,
 
 When software carries out the work of a business, control of the software confers economic power. We would start with the decisions that distinguish a company, bind it to someone else or expose it to losses it cannot undo. For each one, what would the company have to rebuild to change suppliers?
 
-We owe the workshop the same accounting. Arvelom is a compiler for business processes. The workshop could leave with a working application. It would lose access to our compiler. We will come back to what that costs.
+We owe the workshop the same accounting. Arvelom checks the routes through a formal specification of the work and compiles it into an application the workshop can take away. It would lose access to our compiler. We will come back to what that costs.
 
 ## Intelligence should become capital
 
@@ -62,18 +62,6 @@ There is a trap here. Suppose a supplier begins making frequent small adjustment
 The new buyer needs the director's reason as much as she needs the test. Knowing the purpose was to protect the margin, the buyer can show that the rule now erodes it. She compares the cost of waiting with the cost of accepting each proposed increase.
 
 **An enterprise can automate a mistake for longer than anyone remembers making it.** The capacity to reconsider a decision is part of what the next generation should inherit.
-
-## What the seventeenth panel taught us
-
-In a [synthetic factory exercise](https://arvelom.com/watch/why-arvelom/?t=34), an agent had a simple job. Move two of sixteen panels, A and B, to the back of the cutting queue. The agent wrote *A/B*. The factory software treated that as the name of a new panel.
-
-The queue now contained seventeen panels. The two that had to wait were still first.
-
-Checking the count would have caught that mistake. So we tried a queue of sixteen with one panel doubled and another missing. The count passed. The panels were different widths.
-
-The useful rule was hiding in the verb *move*. The factory was free to change the sequence. Every panel on the order still had to appear exactly once.
-
-That rule is worth keeping even if the factory changes the model, the software reading its answer or the language people use on the shop floor. It is a small instance of what we mean by turning intelligence into capital.
 
 ## One compiler, two legitimate answers
 
@@ -107,13 +95,25 @@ Return to the workshop. Its director has chosen the exact-price rule.
 
 **Before an order runs**, the compiler examines the branches in the process model for routes that bypass required checks. It also checks declared conditions at each stage, authority and numerical bounds. Its guarantees are limited to the modeled properties and assumptions. Engineers still have to test their calculations and integrations. A release entered separately in a purchasing system outside the specification is beyond the check.
 
-**When the price changes**, the workshop's integration brings in the supplier's email. An AI model proposes a price from the attachment. A perfectly well-formed number can come from the wrong line. Here the buyer checks the price and revision against the quote. If the buyer confirms the wrong price, the software will enforce a limit against the wrong fact.
+**When the price changes**, the workshop's integration brings in the supplier's email. An AI model proposes a price from the attachment. A perfectly well-formed number can come from the wrong line. Here the buyer checks the price and revision against the quote. If the buyer confirms the wrong figure, the software will compare the approved price with the wrong fact.
 
 Once the revised price is recorded, the old signature remains evidence of yesterday's decision. Under the workshop's rule it can no longer authorize release. An attempt to proceed is blocked and recorded. The director can decide whether to sign the new terms.
 
 **Afterward**, the process map shows which routes were available in that compiled version. The local case history shows the route taken, the proposals, the signing role and the failed attempt. Identifying the individual behind a signature also depends on the company's access controls and who administers the host. A conversation outside the application remains outside that history unless someone brings it in.
 
 An owner needs both views. A route can exist for years without anyone taking it. An excellent record of yesterday's orders can tell us very little about whether that route is open tomorrow.
+
+## What the seventeenth panel taught us
+
+In a [synthetic factory exercise](https://arvelom.com/watch/why-arvelom/?t=34), an agent had a simple job. Move two of sixteen panels, A and B, to the back of the cutting queue. The agent wrote *A/B*. The factory software treated that as the name of a new panel.
+
+The queue now contained seventeen panels. The two that had to wait were still first.
+
+Checking the count would have caught that mistake. So we tried a queue of sixteen with one panel doubled and another missing. The count passed. The panels were different widths.
+
+The useful rule was hiding in the verb *move*. Every panel on the original order must appear exactly once, and A and B must end up behind the others. The first condition rejects both bad queues. The second rejects a particularly easy way to satisfy the first one, leaving the queue untouched.
+
+That rule is worth keeping even if the factory changes the model, the software reading its answer or the language people use on the shop floor. It is a small instance of what we mean by turning intelligence into capital.
 
 ## The Monday test
 
@@ -123,14 +123,14 @@ On Friday the workshop's new buyer makes her case. The director agrees to give b
 
 *On orders we open on Monday, or on every order on my desk on Monday?*
 
-The answer changes the software. The director chooses new orders only. Before anyone edits the specification she makes a fresh pair of predictions. All other conditions are met.
+The director chooses new orders only and writes down two predictions before the engineer edits the specification. All other conditions are met.
 
 | Order | Revised quote received Monday | Expected outcome |
 | --- | --- | --- |
 | Opened Friday | Increase within the new ceiling | Stop for approval. The exact-price rule still applies. |
 | Opened Monday after the change | Identical increase | The buyer may proceed under the new delegation. |
 
-The engineer edits a readable text specification. The team can review the change in Git alongside the code and replay sanitized cases in the compiler.
+The engineer edits a readable text specification. The team can review the change in Git alongside the code. During a pilot, Arvelom runs the compiler in an isolated environment where the team can replay sanitized cases.
 
 The director can inspect the updated map and check the outcome against her predictions. People approve the rollout. With the two versions running side by side, each order stays on the version it started under. The director can now see her decision reflected in the two outcomes. The separate route check covers branches neither example took.
 
@@ -166,9 +166,11 @@ We plan to earn our living licensing the technology that many companies can use 
 
 ## What a pilot asks of a company
 
-The company supplies a process owner and engineering capacity. Arvelom runs the compiler in an isolated environment. It receives the specification, including approval logic, and synthetic or sanitized cases for replay. We confirm access and deletion terms before the pilot.
+The company supplies a process owner and engineering capacity. Three practical questions determine whether a pilot fits.
 
-The exported application runs as readable Python with a local SQLite store on a single company host. Live records stay on company servers. If the company assigns a step to a cloud AI model, the provider receives that step's input. We designed this for departmental workflows and have yet to publish high-concurrency benchmarks.
+- **What leaves our servers?** Arvelom receives the specification, including approval logic, and synthetic or sanitized cases for replay. We confirm access and deletion terms before the pilot. Live records are stored on company servers. A cloud AI provider receives the inputs to any step assigned to it.
+- **What do we host?** A readable Python application with a local SQLite store. The single-host design serves departmental workflows. We have yet to publish high-concurrency benchmarks.
+- **What works today?** Individual compiled processes handle real work in closed, founder-led pilots. No company yet runs this way end to end. Commercial licensing has yet to open.
 
 ## Where the argument could fail
 
@@ -178,11 +180,11 @@ The strongest alternative may be a modest extension to software the company alre
 
 If the existing team can do that with equal confidence at lower total cost, we would keep the existing system.
 
-Arvelom is in closed, founder-led pilots. Individual compiled processes handle real work in select companies. No company yet runs this way end to end. Commercial licensing has yet to open. The savings from repeated changes are a hypothesis to measure in each business.
-
 ## A test for the next buyer
 
-Here is an exercise for an owner and an AI agent. Pick a costly decision. Reconstruct a sanitized version with the outcome hidden. Give the agent only the policy and the evidence available at the time. Have the process owner and the agent predict the permitted action separately, then reveal what happened. A disagreement is a place to look for missing information or contested authority.
+Choose a costly decision. Give an uninvolved colleague and an AI agent the same sanitized policy and the evidence available at the time. Keep the outcome hidden. Ask each to say what was permitted and where the evidence runs out.
+
+Then ask the person with authority to explain the intended rule. Finally reveal what happened. Keep those three answers separate. A team can follow a bad rule precisely or get a good result by ignoring one.
 
 | Question | Evidence that could change the answer |
 | --- | --- |
@@ -191,7 +193,7 @@ Here is an exercise for an owner and an AI agent. Pick a costly decision. Recons
 | Is compilation worth the dependency? | Put the same sequence of policy changes through both approaches. Include integration, maintenance, operator time, model use and the cost of mistakes. Track freed staff time separately from cash saved. |
 | What did the company keep? | Give a successor the specification, reasons behind the rules, application, tests and case history. Have the original engineer sit out. Record the first point at which the successor needs help or access to a vendor. |
 
-Then give that successor the two orders on either side of the policy change. Can she explain why one stopped and the other went through? Can she change the limit, demonstrate which cases should now behave differently and check that the rest still work?
+Now try the Monday test without the original team. Can a new buyer explain the two outcomes and challenge the limit with evidence? Can the director decide which orders a change should cover? Can another engineer make the change and demonstrate what stayed the same?
 
 If the only person who can answer is the engineer who left, the workshop has moved the original problem from one person's head to another's.
 

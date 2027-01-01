@@ -18,15 +18,17 @@ If the director approved an exact price, the order must stop. If the buyer has d
 
 Leave that distinction to a prompt on the buyer's laptop and whoever wrote the prompt has quietly decided how much of the company's money the buyer can spend.
 
+We build Arvelom, a compiler for business processes, around a simple principle. Anyone's agent can propose a purchase. Production should wait for authority tied to the current terms.
+
 ## Intelligence should become capital
 
-The buyer and the director can agree on a rule and put every approval on one platform. Ten years later, try leaving.
+A shared platform can give everyone a single rule to follow. Ten years later, try leaving.
 
 Suppose you can export every order you ever placed. **Can you take the rule that stops the next one?**
 
-At Arvelom we believe a company should own what it learns. Intelligence becomes capital when a lesson outlives the person who learned it, the AI model that helped and the vendor that supplied the software.
+A company can buy intelligence by the minute. What it learns should outlive the person, the model and the vendor.
 
-The next buyer inherits a rule, the reasons behind it and a test she can run. She also inherits the right to challenge it.
+That is what we mean by capital. The next buyer inherits the rule, the reason behind it, a test she can run and the right to challenge it.
 
 ## The Monday test
 
@@ -38,9 +40,11 @@ The director can write that test before an engineer writes a line of code.
 
 ## Why we build a compiler
 
-A good engineer can write the price check. A corrected order can still slip through a second route that skips it.
+The price check can be perfect. A corrected order can still slip through a second route that skips it.
 
-Arvelom is a compiler. It checks the routes in a formal process description for missing approvals. It cannot check a route the company left out. It generates the coordination code, tests and process map together. They can all agree on the same mistake. That is why we want the director's two orders.
+Arvelom checks the routes in a company's formal process specification for ways to bypass required approvals. Its checks stop where the specification ends.
+
+Our compiler turns that specification into coordination code the company can run on its own servers. The generated code, tests and process map can all agree on the same mistake. That is why we want the director's two orders.
 
 Engineers connect the application to the company's systems. An AI model can misread the quote, so the buyer checks the price. Code enforces the approved limit.
 
@@ -48,11 +52,13 @@ That is where the thirteenth job goes. The shared process keeps track of who pro
 
 ## The freedom to leave us
 
-We work in closed, founder-led pilots on individual processes where costly decisions cross teams and rules keep changing. No company yet runs this way end to end.
+We build for costly decisions that cross teams and change often. If your system passes the same tests at lower cost, keep it.
+
+Individual processes handle real work in closed, founder-led pilots. No company yet runs this way end to end.
 
 Under our default pilot terms, the company permanently keeps its specifications, records, readable code and offline tests for its own business. It can run and maintain the application without us.
 
-Verifying a revised specification and regenerating the application still require our compiler. An engineer who edits the code directly takes on the work of keeping the rules, tests and map in agreement.
+We receive the approval rules when we run the pilot compiler. Companies need that compiler to verify a revised specification and regenerate the application. Engineers can edit the code directly, taking on the work of keeping it aligned with the tests and map.
 
 We should have to earn the next change. The last one should be yours to keep.
 
