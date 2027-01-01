@@ -1,6 +1,6 @@
 # The Arvelom Manifesto
 
-*Short edition · January 2027 · [Full argument](docs/manifesto.md) · [Exercise for you and your AI agent](docs/manifesto.md#a-test-for-the-next-buyer)*
+*Short edition · January 2027 · [Full manifesto](docs/manifesto.md) · [Exercise for you and your AI agent](docs/manifesto.md#a-test-for-the-next-buyer)*
 
 Give one person a dozen AI agents and watch the person. There is a thirteenth job.
 
@@ -8,17 +8,23 @@ She knows which instruction has expired, what she promised yesterday and who can
 
 Now give a hundred people a dozen agents each. Where does that job go?
 
-## A promise crosses desks
+## A prompt can become company policy
 
-Imagine a sales agent promising a customer delivery on Friday. A purchasing agent wins a discount by accepting a later shipment of the parts. Both do exactly what they were asked to do.
+Imagine a sales agent promising a customer delivery on Friday. A purchasing agent wins a discount by accepting a later shipment of the parts needed for that order.
 
 The parts arrive the following Monday.
 
-If the rule for trading delivery time against cost lives in a private chat, whoever wrote the prompt may have quietly set the price at which the company will break its word.
+If the rule for trading delivery time against cost lives in a private prompt, whoever wrote it may have quietly set the price at which the company will break its word.
 
-Put both teams on a shared platform and they can follow the same rule. Ten years later, try leaving.
+An AI agent can propose a discount. The authority to change a promise must be explicit.
 
-You can export every order you ever placed. **Can you take the rule that stops the next one?**
+## Who owns the next decision?
+
+A shared platform can stop a purchase that threatens a promised date and send the decision to someone authorized to make it. That can be a good reason to sign up. Ten years later, try leaving.
+
+Suppose you can export every order you ever placed. **Can you take the rule that stops the next one?**
+
+A private prompt and a platform you cannot leave create the same dependency. The company can exercise its own judgment only as long as someone else stays.
 
 ## Intelligence should become capital
 
@@ -26,30 +32,32 @@ A company can buy intelligence by the minute. What it learns should outlive the 
 
 A bad rule can outlive them all, too.
 
-Suppose a director requires a fresh signature on every supplier price increase to protect a narrow margin. Years later, a buyer shows that the delays are eating that margin away. Knowing why the rule exists gives her grounds to challenge it.
+Suppose a director requires a signature on every price increase to protect a narrow margin. Years later, a buyer shows that the delays are eating that margin away.
 
-We believe the next buyer should inherit the rule, the reason for it, a test she can run and the power to get it changed.
+**Intelligence becomes capital when the next buyer inherits the rule, the reason behind it, a test she can run and the power to challenge it.**
 
-## The freedom to disagree
+## Why Arvelom is a compiler
 
-One company may insist on an exact price. Another may give buyers discretion up to a ceiling. They can use the same AI to read the same quote and rightly make different decisions.
+A good engineer can write a perfect check on delivery dates. A revised order can still take a route that never calls it.
 
-We build Arvelom, a compiler for business processes. A process owner and an engineer describe the work together. The compiler checks the routes they specify for missing approvals. From that same description it generates code the company can run, tests and a process map.
+A process owner and an engineer describe the work together. Arvelom checks whether any route they specify can bypass a required approval. It generates tests, a process map and code the company can run on its own servers.
 
-All three can agree on the same mistake. So we ask the director to name one order that must stop and one that must go through.
+All three can agree on the same mistake. The people who made the promise supply their own test. Accept the discount if the parts arrive in time and all other terms hold. Stop for a decision if Friday is at risk.
 
-That is where the thirteenth job goes. In a process that protects the Friday promise, an agent can propose the discount. Code holds the change for approval. People decide whether to renegotiate and who must agree.
+That is how we divide the thirteenth job. Software keeps track of the promises. People keep the authority to renegotiate them.
 
-## The freedom to leave us
+**It should be easier for a company to change its AI supplier than to break its word to a customer.**
 
-Individual processes handle real work in closed, founder-led pilots. No company yet runs this way end to end.
+## What you can take with you
 
-Under our default pilot terms, companies permanently keep their specifications, records, code and offline tests for their own business. The application runs without us.
+We work on recurring decisions that cross teams and carry real costs. Individual processes handle real work in our closed, founder-led pilots. No company yet runs this way end to end.
 
-We retain the compiler. Without us, your engineers can edit the code and run the tests. They lose the ability to verify a revised specification and regenerate the application through Arvelom.
+Under our default pilot terms, companies permanently keep their specifications, records, code and offline tests for their own business. Their engineers can run, test and edit the application without us.
+
+We retain the compiler. Companies still need it to verify a revised specification and regenerate the application. Without it, their engineers take on the work of keeping code, tests and map in agreement.
 
 If your own tools let you make and check the same changes at lower total cost, keep them.
 
 **We should have to earn the next change. The last one should be yours to keep.**
 
-[Read the full manifesto](docs/manifesto.md) · [Explore Arvelom](https://arvelom.com/) · [Talk to the founders](mailto:founders@arvelom.com)
+[Read the full argument](docs/manifesto.md) · [Explore Arvelom](https://arvelom.com/) · [Talk to the founders](mailto:founders@arvelom.com)
