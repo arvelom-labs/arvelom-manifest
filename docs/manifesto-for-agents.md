@@ -67,7 +67,7 @@ Two manufacturers could agree on every fact in our opening story and choose diff
 | Decision | A workshop buying to a fixed quote | A factory buying within a delegated limit |
 | --- | --- | --- |
 | What did the director authorize? | The exact quoted price | A maximum spend for this order |
-| The revised total stays within the factory's limit. | A price increase requires a fresh signature. | The factory buyer can proceed if the other conditions still hold. |
+| What if the price rises but the total stays within the factory's limit? | A price increase requires a fresh signature. | The factory buyer can proceed if the other conditions still hold. |
 | What should a test demonstrate? | An old signature cannot release a revised price. | A buyer can act within the limit and must stop above it. |
 
 These are illustrative policies. A compiler has no business choosing between them. The people who bear the consequences must make that choice.
@@ -86,7 +86,7 @@ Engineers write the calculations peculiar to the business and connect the applic
 
 Return to the workshop. Its director has chosen the exact-price rule.
 
-**Before an order runs**, the question is whether any modeled route can reach release without the required approval. This includes the route back from an exception. Arvelom checks modeled paths, the conditions attached to each stage, and declared authority and numerical limits. The generated software is tested separately. Formal checks reach only as far as the properties and assumptions in the model.
+**Before an order runs**, the question is whether any modeled route can reach release without the required approval. This includes the route back from an exception. Arvelom checks modeled paths, the conditions attached to each stage, and declared authority and numerical limits. These checks reach only as far as the properties and assumptions in the model. We test the generated software separately because checking a specification alone cannot establish that the program follows it.
 
 **When the price changes**, the workshop needs a way to learn about it. A supplier can keep using email. The workshop's own integration brings the message into the process. A model can propose a price from the attachment. A perfectly well-formed number can still be the price from the wrong line. Where that risk matters, the process needs an independent check against the source.
 
@@ -104,7 +104,7 @@ The director wants to delegate limited discretion to buyers. Which orders will t
 
 A good internal engineering team can implement either policy. The case for compilation rests on what happens over a succession of changes. How much work does it take to keep the rules people read, the options they see, the tests engineers run and the behavior of the application in agreement?
 
-In Arvelom, the team edits the specification, checks the revised rules and inspects the updated map. The compiler can replay sanitized cases before deployment. People approve the rollout. With versions running side by side, an open order finishes under the version it started on. New orders use the new version. A new policy that must also apply to open orders requires a separate plan.
+In a pilot, the company works with us to edit its specification. We run the compiler in an isolated environment where the team can check the revised rules, inspect the updated map and replay sanitized cases before deployment. People approve the rollout. With versions running side by side, an open order finishes under the version it started on. New orders use the new version. A new policy that must also apply to open orders requires a separate plan.
 
 Changing an AI model is a different decision. A company can try another local or cloud model on the same task while retaining its approval rules. The replacement still has to earn the job. How often does it read the wrong line, miss a qualification or refer an ordinary case to a person? A model that is cheaper per call can be expensive per completed order.
 
@@ -112,7 +112,7 @@ Changing an AI model is a different decision. A company can try another local or
 
 Our argument about platform dependence applies to Arvelom.
 
-Under our standard terms, the company keeps its own specifications, operational records, compiled applications and offline tests for its own business, including pilot builds. The application is readable Python with a local SQLite store. It runs on company infrastructure without a proprietary Arvelom runtime or a fee to Arvelom for each execution.
+Under our default pilot terms, confirmed in writing before the pilot begins, the company keeps its specifications, operational records, compiled applications and offline tests permanently for its own business. The application is readable Python with a local SQLite store. It runs on company infrastructure without a proprietary Arvelom runtime or a fee to Arvelom for each execution.
 
 **Arvelom retains the compiler.** Verifying an edited specification and generating a new application from it require compiler access. An engineer can maintain the exported code directly after leaving. Once that code diverges from the specification, the old map and checks describe the earlier version. A later regeneration can overwrite changes that were never carried back into the specification.
 
