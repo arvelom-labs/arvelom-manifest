@@ -46,9 +46,9 @@ That is why we care about ownership. As software takes on more of the work of pr
 
 **A company should be able to change its rules without replacing its AI, and replace its AI without rewriting its rules.**
 
-We start with one formal, hierarchical model of the organization. It connects goals to processes, names the data each decision requires and defines what people and AI agents may do at each step.
+We describe the organization in one formal, hierarchical model. Follow a goal down to a decision. Keeping a delivery promise constrains purchasing. At the step where a buyer accepts a quote, the model specifies which dates to compare and what the buyer and the agent may each do.
 
-A price check may work perfectly on a new order. Can a revised order bypass it? Arvelom formally verifies the routes in the model against the limits of authority it declares. From that same revision the compiler deterministically generates process code, agent prompts and automated tests.
+Can a revised order bypass approval? Arvelom formally verifies the routes in the model against declared limits of authority. From that same model the compiler deterministically generates process code, agent prompts and automated tests. Those tests check the resulting software.
 
 ![A formal model compiles into code, agent prompts and tests. People review past cases before rollout. The process keeps its rules when AI models change. Its local history informs the next revision.](../assets/operating-model.svg)
 
@@ -100,7 +100,7 @@ The director chooses new orders only. Before the engineer edits anything, the di
 
 A second workshop might keep the exact-price rule because its margins are thinner. A third might extend the new discretion to every open order. The difference between those policies is a business decision.
 
-In Arvelom two compiled versions can run side by side. Each order finishes on the version it started under. That fits the first workshop. Applying the rule to open orders would require a separate plan. A shared budget would also need a rule for counting spend across versions.
+In Arvelom two compiled versions can run side by side. Each order finishes on the version it started under. That fits the first workshop. Applying the rule to open orders would require a separate plan. If both versions draw on one budget, the workshop’s accounting system or another external service must enforce the shared limit.
 
 Our ambition is for a thousand independent enterprises to use the same compiler and organize their businesses in a thousand different ways.
 
@@ -186,7 +186,9 @@ If the existing team can change and reverse the policy with equal confidence at 
 
 Individual compiled processes handle real work in select companies through closed, founder-led pilots. No company yet runs this way end to end. Commercial licensing has yet to open.
 
-In our pilots the company supplies a process owner, an engineer and a host. The application uses readable Python and a local SQLite store on a single server for departmental work. We have yet to publish high-concurrency benchmarks.
+The company appoints the person accountable for the process. Its own engineers can run the pilot, or it can work with Arvelom or an agreed technical partner.
+
+The application uses readable Python and a local SQLite store on a single server for departmental work. We have yet to publish high-concurrency benchmarks.
 
 Arvelom runs the compiler in an isolated environment. The specification, including approval logic, and synthetic or sanitized cases go through it. We confirm access and deletion terms upfront. Live records are stored on company servers. A cloud AI provider receives the inputs assigned to its steps.
 

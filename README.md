@@ -22,7 +22,7 @@ A purchasing agent can recommend the offer. Authority to accept it must be expli
 
 ## Who owns the next decision?
 
-A shared platform can hold any purchase that threatens a promised date. Ten years later, try leaving.
+Put everyone on one platform and it can pause a purchase whenever a promised date is at risk. Ten years later, try leaving it.
 
 Suppose you can export every order you ever placed. **Can you take the rule that stops the next one?**
 
@@ -30,7 +30,7 @@ A private prompt and a platform you cannot leave have something in common. The c
 
 ## Compile the way the company works
 
-**The company should own the rule.** We describe the company in one formal model linking its goals, processes and data to the people and AI agents allowed to act. Arvelom checks whether a required approval can be skipped on any specified route, then compiles the model into code, agent prompts and tests. Switch AI models and the approval rule stays in force. Change the rule and you can replay past orders to see which ones it would stop.
+**The company should own the rule.** One formal model links its goals, processes and data to the people and AI agents allowed to act. Arvelom’s compiler checks the specified routes for missing approvals and turns that model into code, agent prompts and tests. Switch AI models and the approval rule stays in force. Change the rule and the compiler can replay sanitized past orders to show which ones it would stop.
 
 ![A formal model compiles into code, agent prompts and tests. People review past cases before rollout. The process keeps its rules when AI models change. Its local history informs the next revision.](assets/operating-model.svg)
 
@@ -38,7 +38,7 @@ A private prompt and a platform you cannot leave have something in common. The c
 
 Here is how we would divide the thirteenth job. Sales records the promised date on the order. An agent reads the supplier’s quote. Suppose it misses “delivery Monday” in a footnote. The buyer spots the footnote and enters Monday as the supplier’s date. The code holds the order. People decide whether to renegotiate.
 
-The buyer could correct the agent in her private chat. Or the team could revise the prompt, put the delivery clause in front of every buyer and keep that quote as a test for the next model.
+The buyer could correct the agent in her private chat. Or the team could use the order’s history to revise the prompt, put the delivery clause in front of every buyer and keep that quote as a test for the next model.
 
 **Intelligence becomes capital when the next buyer inherits the rule, the reason behind it, a test she can run and the power to challenge it.**
 
