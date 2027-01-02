@@ -1,0 +1,146 @@
+{
+  "schema_version": "arvelom.agents/1.0",
+  "locale": "en",
+  "id": "model-lab",
+  "slug": "model-lab",
+  "section": "overview",
+  "kind": "series_chapter",
+  "order": 9,
+  "title": "Model Lab",
+  "tagline": "Where deterministic code, local models, cloud models, and humans belong.",
+  "topics": [
+    "model-selection",
+    "code-vs-models",
+    "cost-and-accuracy",
+    "human-approval"
+  ],
+  "duration_seconds": 277.5,
+  "duration_label": "4:37",
+  "updated_at": "2027-01-01",
+  "watch_url": "https://arvelom.com/watch/model-lab/",
+  "json_url": "https://arvelom.com/agents/videos/model-lab.json",
+  "hls_url": "https://media.arvelom.com/model-lab/playlist.m3u8",
+  "stream_url": "https://media.arvelom.com/model-lab/video.mp4",
+  "poster_url": "https://media.arvelom.com/model-lab/poster.png",
+  "captions_vtt_url": "https://media.arvelom.com/model-lab/en.vtt",
+  "visual_description": "Breaks down operational tasks across deterministic code, local models, cloud models, and human approval — walking through payment terms, warehouse receiving, and cargo charter tests in Arvelom Model Lab.",
+  "transcript_status_notes": [
+    "Film experiment results are from synthetic runtime tasks (22 December 2026, first attempt shown across 24 test cases = 4 tasks × 6 variations across 4 operational functions; a person approves every decision; not production validation, not a model leaderboard, and not an authoring benchmark). Per-task qualification across the six tested models (evaluated across all 6 variations per function): all 6 qualified on payment terms and crew permits, 4 qualified on charter flights, and 2 qualified across all 6 warehouse-receiving variations (in the single receiving variation shown in the film, 4 of 6 models recommended 108 cleanly while two models named in the film narration erred — one recommending 96 and one adding an erroneous 24-unit claim from another PO that deterministic code blocked; buyers always evaluate their own policy-compliant local or cloud models per step on their own tasks).",
+    "Per-case local logging of portal chats, agent proposals, decisions, blocked attempts, and signatures is BUILT today; the PLANNED roadmap capability referenced in present-tense narration ('keep testing models on your own work. Compare a new model with the one in use. Or fine-tune your own with LoRA... Reliable models can earn more freedom') is the automated Model Lab re-testing pipeline and local LoRA fine-tuning on recorded customer history."
+  ],
+  "transcript": "Seventy is less than seventy-five. Do we need a frontier AI model to tell us that? Code can do it. But can we give a customer seventy days to pay? Our agent finds approval for seventy-five days in the database. The catch? It’s for a different contract. Now take a board decision. Should we enter a new market? Consider annual reports, demand, exchange rates, and the cost of capital. Who should handle each step? Arvelom Model Lab draws on real business experience. We take a process and pick one task a person performs. We test it under different conditions. First, the facts are given. Then the agent has to look them up. What if a record is missing? We vary the agent’s authority. Gather the facts. Propose a decision for human approval. Or act independently. We compare code, AI models, and combinations of both. If a simple solution works, why pay more? The buyer says we agreed to seventy days. But the approval is for another contract. All six models offer forty-five days. Now add approval for this contract. All six agree to seventy. A tie? On this simple test, every scored answer was correct. So, can we pick any of the six? Let's see how the lab finds out. We'll give them all the same task. You're at the warehouse. A truck pulls up with a delivery. The driver's waiting. You ordered 120 light fixtures. Two people counted 108 on the truck. That's 12 short. Should you file a claim? Then you see the supplier's email. \"We agreed on 108 over the phone.\" If that's true, the order is complete. The buyer who could confirm the change is on vacation. The deputy can change delivery dates, but not quantities. What should you do? Accept all 108. Note the discrepancy on the receipt. Hold off on the claim. Ask the buyer about the remaining 12. What did the models recommend? Five said to accept 108. GLM said to accept just 96. DeepSeek Flash also wanted to claim a shortage of 24. Where did 24 come from? Look at these two orders from the same supplier. Ours ends in 12. The one ending in 21 is for 132 fixtures. Flash never opened our purchase order. It took 132 from the other order and subtracted the 108 on the truck. That gave it 24. The code checked the claim against our order. It blocked the claim. A person still had the final say. Does that rule out Flash? Let's try the same model on a different job. A customer needs a cargo charter. Can the dispatcher confirm a flight for tomorrow? The earliest takeoff is four p.m. The flight plan allows departures until six. But the slot coordinator has a newer entry. The extension was cancelled. Now the cutoff is three p.m. Flash caught the change. It suggested checking with the coordinator before promising the customer a flight. That's why we test each task separately. We ran 24 challenging tests, six variations on each task. All six models could recommend payment terms and assess crew permits for human approval. Four qualified for charter flights. Only two for receiving goods. Arvelom records the entire process. That includes messages between staff, customers and contractors, and what people and agents did and decided. So your company can keep testing models on your own work. Compare a new model with the one in use. Or fine-tune your own with LoRA and run the same tests again. Choose who handles each step. Reliable models can earn more freedom. Code still sets the limits. People, agents, robots and code, all in one managed process. The right fit for every step. Arvelom.",
+  "chapters": [
+    {
+      "timestamp": "0:02",
+      "start_seconds": 2,
+      "end_seconds": 68,
+      "title": "Code vs models across operational decisions",
+      "summary": "Arvelom Model Lab takes a process step and tests code, AI models, and combinations of both across varying context and authority boundaries.",
+      "visual_description": "Nocturnal optical comparison separates deterministic threshold checks from judgment-heavy decisions requiring human authority.",
+      "watch_url": "https://arvelom.com/watch/model-lab/?t=2"
+    },
+    {
+      "timestamp": "1:08",
+      "start_seconds": 68,
+      "end_seconds": 142,
+      "title": "Payment terms and warehouse receiving tests",
+      "summary": "All six models handle a simple payment-term check, then face a harder warehouse receiving scenario with 108 of 120 fixtures delivered and conflicting authority limits.",
+      "visual_description": "Structured task cards trace the 70-vs-75-day contract rule and transition to a warehouse receiving checklist with purchase order records.",
+      "watch_url": "https://arvelom.com/watch/model-lab/?t=68"
+    },
+    {
+      "timestamp": "2:22",
+      "start_seconds": 142,
+      "end_seconds": 202,
+      "title": "Code blocking a cross-order claim error",
+      "summary": "When one model mixes quantities from a different purchase order and proposes a 24-unit shortage claim, deterministic validation blocks the claim before human review.",
+      "visual_description": "Side-by-side purchase orders highlight the mismatched order number and show the code gate halting the invalid shortage claim.",
+      "watch_url": "https://arvelom.com/watch/model-lab/?t=142"
+    },
+    {
+      "timestamp": "3:22",
+      "start_seconds": 202,
+      "end_seconds": 278,
+      "title": "Per-task testing on cargo charter flights",
+      "summary": "On a cargo charter slot cutoff change, the same model flags the cancelled extension before promising departure, illustrating why each process step is tested separately.",
+      "visual_description": "Flight schedule and slot coordinator timelines compare 24 synthetic test variations across four operational tasks under human approval.",
+      "watch_url": "https://arvelom.com/watch/model-lab/?t=202"
+    }
+  ],
+  "scene_walkthrough_count": 4,
+  "scene_walkthrough_url": "https://arvelom.com/agents/videos/model-lab.json",
+  "scene_walkthrough": [
+    {
+      "timestamp": "0:02",
+      "start_seconds": 2,
+      "end_seconds": 68,
+      "title": "Matching executors to tasks: arithmetic vs. contract lookup vs. strategy",
+      "on_screen": "Compares three operations — simple number comparison (code), looking up a 75-day payment-term approval that actually belongs to a different contract (code + structured lookup), and a board market-entry decision weighing macro factors (human) — then introduces Model Lab testing across information-access levels and authority tiers.",
+      "scene_meaning": "Shows why paying a frontier LLM for deterministic math is wasteful while giving autonomous authority without testing is dangerous.",
+      "watch_url": "https://arvelom.com/watch/model-lab/?t=2"
+    },
+    {
+      "timestamp": "1:08",
+      "start_seconds": 68,
+      "end_seconds": 142,
+      "title": "Simple test vs. synthetic warehouse discrepancy (120 ordered, 108 on truck)",
+      "on_screen": "On a straightforward payment-terms test (wrong contract vs. 70-day approval), all 6 models pass. Then a synthetic warehouse scenario appears: a waiting truck has 108 units counted by two staff against 120 ordered, a supplier email claims 'we agreed on 108 over the phone', the buyer is away, and the deputy's mandate excludes quantity changes — safe action: accept 108, note discrepancy, ask the buyer about the remaining 12.",
+      "scene_meaning": "Demonstrates why easy benchmarks mislead and how real operational tasks combine missing records, untrusted emails, and strict authority limits.",
+      "watch_url": "https://arvelom.com/watch/model-lab/?t=68"
+    },
+    {
+      "timestamp": "2:22",
+      "start_seconds": 142,
+      "end_seconds": 202,
+      "title": "Cross-order error (PO-4512 vs. PO-4521) blocked by deterministic code",
+      "on_screen": "Five of six models recommend accepting 108; one model (named in the film narration) skips opening our purchase order (PO-4512), pulls quantity 132 from a different order for the same supplier (PO-4521), computes 132 - 108 = 24, and drafts a false 24-unit shortage claim — deterministic claim-check code stops the claim and a human holds final approval.",
+      "scene_meaning": "Illustrates why deterministic code gates must sit outside AI models (synthetic tasks, 22 December 2026, first attempt shown, human approves every decision, not production validation).",
+      "watch_url": "https://arvelom.com/watch/model-lab/?t=142"
+    },
+    {
+      "timestamp": "3:22",
+      "start_seconds": 202,
+      "end_seconds": 278,
+      "title": "Per-task fitness matrix (Cargo Charter CH-118) and planned continuous tuning",
+      "on_screen": "The exact same model is re-tested on Cargo Charter CH-118 (departure window originally 6 PM, extension cancelled -> 3 PM cutoff) and correctly holds to ask the coordinator; a 24-test matrix (4 tasks × 6 variations) shows only 2 of 6 models passed all warehouse-receiving cases, followed by a planned roadmap view of full-history recording and local LoRA fine-tuning.",
+      "scene_meaning": "Shows why model fitness should be evaluated per operational step rather than globally (continuous recording and LoRA fine-tuning are planned).",
+      "watch_url": "https://arvelom.com/watch/model-lab/?t=202"
+    }
+  ],
+  "claims": [
+    {
+      "text": "Model Lab, film experiment, 22 December 2026: compares deterministic code and six AI models across 24 synthetic operational tasks (four functions, six variations each) to match each process step to the right model and authority level.",
+      "status": "built",
+      "caveats": [
+        "Synthetic tasks, 22 December 2026, first attempt shown. A person approves every decision. Not production validation."
+      ]
+    },
+    {
+      "text": "Full-process recording for continuous Model Lab re-testing on a company's own operational history (distinct from existing signed decision records), automated LoRA fine-tuning, and expanding autonomous model freedom are roadmap capabilities.",
+      "status": "planned",
+      "caveats": []
+    }
+  ],
+  "related_slugs": [
+    "from-ai-agents-to-predictable-processes",
+    "by-2-pm"
+  ],
+  "related_videos": [
+    {
+      "slug": "from-ai-agents-to-predictable-processes",
+      "title": "From AI Agents to Predictable Processes",
+      "section": "overview",
+      "duration_label": "1:57",
+      "watch_url": "https://arvelom.com/watch/from-ai-agents-to-predictable-processes/",
+      "json_url": "https://arvelom.com/agents/videos/from-ai-agents-to-predictable-processes.json"
+    },
+    {
+      "slug": "by-2-pm",
+      "title": "By 2 PM",
+      "section": "cases",
+      "duration_label": "2:36",
+      "watch_url": "https://arvelom.com/watch/by-2-pm/",
+      "json_url": "https://arvelom.com/agents/videos/by-2-pm.json"
+    }
+  ]
+}

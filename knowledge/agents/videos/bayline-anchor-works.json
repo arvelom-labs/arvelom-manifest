@@ -1,0 +1,170 @@
+{
+  "schema_version": "arvelom.agents/1.0",
+  "locale": "en",
+  "id": "bayline-anchor-works",
+  "slug": "bayline-anchor-works",
+  "section": "cases",
+  "kind": "case_story",
+  "order": 1,
+  "title": "Bayline Anchor Works",
+  "tagline": "New drawing. New price?",
+  "topics": [
+    "illustrative-scenario",
+    "manufacturing",
+    "drawing-revision",
+    "engineering-check",
+    "freight-margin",
+    "audit-trail"
+  ],
+  "duration_seconds": 215,
+  "duration_label": "3:35",
+  "updated_at": "2027-01-01",
+  "watch_url": "https://arvelom.com/watch/bayline-anchor-works/",
+  "json_url": "https://arvelom.com/agents/videos/bayline-anchor-works.json",
+  "hls_url": "https://media.arvelom.com/bayline-anchor-works/playlist.m3u8",
+  "stream_url": "https://media.arvelom.com/bayline-anchor-works/video.mp4",
+  "poster_url": "https://media.arvelom.com/bayline-anchor-works/poster.png",
+  "captions_vtt_url": "https://media.arvelom.com/bayline-anchor-works/en.vtt",
+  "visual_description": "Set at a fictional Texas anchor rod manufacturer (Bayline Anchor Works), a buyer requests a quote for 24 anchor rods to Corpus Christi and later sends a Rev B drawing change after payment — showing private server drawing checks, machine-log verification, engineering strength calculation, freight recalculation, sales-manager approval, and full director auditability.",
+  "transcript_status_notes": [
+    "Illustrative fictional manufacturing scenario, not a live customer deployment.",
+    "A buyer's external consumer AI assistant (such as Gemini in this story) operates outside the company's private server; data shared through a counterparty's own assistant depends on that external provider."
+  ],
+  "transcript": "The order’s already paid for. What happens to the price if the drawing changes? [Buyer] Gemini, ask Bayline for a quote on twenty-four anchor rods. Delivery to Corpus Christi by May fifteenth. Gemini sends the request to Bayline’s agent. Upload your drawing through Bayline’s portal. Done. The drawing stays on Bayline’s server. Local AI checks it against the request. Gemini has a follow-up question. Include nuts and couplers? [Buyer] Yes, the full set. How much with delivery? Bayline’s agent sees only the data it needs. It prices the parts and compares shipping options. [Gemini] A dedicated truck would put you over budget. Too much. Can we stay under budget and still make the date? [Gemini] Yes. We can combine it with other shipments. The order goes from the plant to a Houston freight terminal. Then on a shared truck to Corpus Christi. [Buyer] By May fifteenth? [Gemini] Yes. Bayline confirmed the date. [Gemini] Delivery's included. [Buyer] Great. Send me the quote. Both sides sign the contract. Accounting pays the invoice. Gemini, we’ve revised the drawing. [Buyer] Two rods need a new diameter. The rest stay the same. Gemini sends the new drawing to Bayline’s agent. The file reaches the plant server. I see rods seven and eight. The production agent checks the schedule against the machine log. Both rods are still in the queue. Machining hasn’t started. An engineering agent runs a script in the analysis software. It checks rod strength and calculates weight. The shaft diameter increases from thirty-six to forty millimeters. Under the same load, peak stress drops by almost a quarter. The engineer reviews the calculations and approves the design. I’ve checked both rods. I’m signing off on Rev B. The agent checks steel use. Same stock as before. The set costs the same. Together, the two rods now weigh nearly seven pounds more. The agent recalculates shipping by weight. Freight went up by two dollars and forty-three cents. That’s within the allowed margin. What about timing? Even with setup, the rods will make the same truck. The agent sends the figures to the manager and suggests keeping the price. She agrees. Same price and delivery date. Do you approve Rev B? Go ahead with Rev B. Only now does the shop get Rev B. Every message, every check, every approval stays with the order. Are we still on track for Corpus? [Director’s AI Agent] Yes. Same price, same delivery date. [Director] Freight went up. Why didn’t the invoice change? [Director’s AI Agent] The sales manager made that call. Here’s her voice message. [Sales manager] We’ll make pickup. Cover the difference and keep the original price.",
+  "chapters": [
+    {
+      "timestamp": "0:01",
+      "start_seconds": 1,
+      "end_seconds": 77,
+      "title": "Quote, shared freight, and signed contract",
+      "summary": "A buyer asks for 24 anchor rods delivered to Corpus Christi by May 15; the drawing stays on Bayline's server, Bayline's agent combines shipping through a Houston freight terminal to stay under budget, both sides sign the contract, and accounting pays the invoice.",
+      "visual_description": "The buyer uploads drawings to Bayline's private portal while agents price parts, combine shared freight via Houston to stay under budget, and finalize the signed contract.",
+      "watch_url": "https://arvelom.com/watch/bayline-anchor-works/?t=1"
+    },
+    {
+      "timestamp": "1:17",
+      "start_seconds": 77,
+      "end_seconds": 133,
+      "title": "Rev B drawing change and engineering check",
+      "summary": "After payment, the buyer revises two rods (7 and 8) from 36 mm to 40 mm diameter; the production agent confirms machining has not started in the machine log, an engineering agent runs strength and weight scripts showing peak stress drops by almost a quarter, and the engineer signs off on Rev B.",
+      "visual_description": "A post-payment Rev B drawing reaches Bayline's plant server, where machine logs confirm machining hasn't started and an engineering agent verifies stress and weight before engineer sign-off.",
+      "watch_url": "https://arvelom.com/watch/bayline-anchor-works/?t=77"
+    },
+    {
+      "timestamp": "2:13",
+      "start_seconds": 133,
+      "end_seconds": 188,
+      "title": "Weight, freight margin, and shop release",
+      "summary": "The agent verifies steel stock costs the same while the two heavier rods add $2.43 in freight within allowed margin and still make the same truck; the sales manager agrees to keep the original price, the buyer approves Rev B, and only then does the shop receive Rev B.",
+      "visual_description": "Agents recalculate steel usage, freight margin ($2.43), and truck timing; only after manager and buyer approvals does Rev B release to the shop floor.",
+      "watch_url": "https://arvelom.com/watch/bayline-anchor-works/?t=133"
+    },
+    {
+      "timestamp": "3:08",
+      "start_seconds": 188,
+      "end_seconds": 215,
+      "title": "Order history and director audit trail",
+      "summary": "Every message, check, and approval stays attached to the order — when the director asks why the invoice did not change after freight rose, the director's agent surfaces the sales manager's exact voice approval covering the difference.",
+      "visual_description": "The company director queries the order status and traces the unchanged invoice directly back to the sales manager's recorded approval.",
+      "watch_url": "https://arvelom.com/watch/bayline-anchor-works/?t=188"
+    }
+  ],
+  "scene_walkthrough_count": 4,
+  "scene_walkthrough_url": "https://arvelom.com/agents/videos/bayline-anchor-works.json",
+  "scene_walkthrough": [
+    {
+      "timestamp": "0:01",
+      "start_seconds": 1,
+      "end_seconds": 77,
+      "title": "Initial quote, shared freight ($249.56), total $8,540.08, and paid order BAW-024",
+      "on_screen": "Illustrative fictional scenario: buyer asks Gemini for a quote on 24 anchor rods delivered to Corpus Christi by May 15; drawing uploads to Bayline's local server and local AI checks it; dedicated truck exceeds budget, so Sales AI proposes shared Houston-to-Corpus-Christi freight ($249.56 freight, $8,540.08 total including nuts and couplers); manager approves, both sides sign, and accounting pays.",
+      "scene_meaning": "Shows agent-assisted quoting under strict data boundaries (drawings stay on supplier's server) with human commercial approval.",
+      "watch_url": "https://arvelom.com/watch/bayline-anchor-works/?t=1"
+    },
+    {
+      "timestamp": "1:17",
+      "start_seconds": 77,
+      "end_seconds": 133,
+      "title": "Rev B change on rods T-07 & T-08 and engineering calculation",
+      "on_screen": "After payment, buyer submits Rev B changing diameter on rods T-07 and T-08 from 36 mm to 40 mm while the other 22 keep machining. Production AI checks the actual start log (T-07/T-08 not started yet); Engineering AI runs the CAD/stress script showing peak stress drops 22.5%; the human engineer verifies on tablet and signs off on Rev B with unchanged steel stock cost.",
+      "scene_meaning": "Demonstrates tying post-payment drawing revisions to live shop start logs, deterministic engineering scripts, and human engineering sign-off.",
+      "watch_url": "https://arvelom.com/watch/bayline-anchor-works/?t=77"
+    },
+    {
+      "timestamp": "2:13",
+      "start_seconds": 133,
+      "end_seconds": 188,
+      "title": "Weight (+7 lb), freight increase (+$2.43), and gated shop release",
+      "on_screen": "Pallet weight rises from 662 lb to 669 lb; carrier freight recalculates from $249.56 to $251.99 (+$2.43, within margin); Production AI confirms 45 minutes to spare including setup; sales manager approves keeping the original price; buyer approves Rev B via Gemini; only then does Rev B appear on the lathe operator display.",
+      "scene_meaning": "Shows end-to-end change-control governance where shop-floor release is blocked until engineering, margin, schedule, and customer approvals all complete.",
+      "watch_url": "https://arvelom.com/watch/bayline-anchor-works/?t=133"
+    },
+    {
+      "timestamp": "3:08",
+      "start_seconds": 188,
+      "end_seconds": 215,
+      "title": "Director order-history audit and original voice decision replay",
+      "on_screen": "Director queries BAW-024 status and asks why the invoice didn't rise despite higher freight; Director's AI opens the linked case history and plays back the sales manager's original approval message ('Cover the difference and keep the original price') as the freight truck departs.",
+      "scene_meaning": "Illustrates direct owner traceability from any financial anomaly straight to the exact human decision and authority record.",
+      "watch_url": "https://arvelom.com/watch/bayline-anchor-works/?t=188"
+    }
+  ],
+  "claims": [
+    {
+      "text": "Illustrative manufacturing scenario set at a fictional Texas supplier (Bayline Anchor Works), demonstrating private drawing checks, machine-log verification, engineering analysis, margin-bounded repricing, controlled shop release, and director audit traceability in Arvelom.",
+      "status": "illustrative",
+      "caveats": [
+        "Illustrative fictional manufacturing scenario rather than a named live customer deployment."
+      ]
+    }
+  ],
+  "related_slugs": [
+    "reengineering-work",
+    "orchid-quay-dental",
+    "by-2-pm",
+    "fashion-house",
+    "smart-contracts"
+  ],
+  "related_videos": [
+    {
+      "slug": "reengineering-work",
+      "title": "Bayline · One order, one specification",
+      "section": "flows",
+      "duration_label": "4:46",
+      "watch_url": "https://arvelom.com/watch/reengineering-work/",
+      "json_url": "https://arvelom.com/agents/videos/reengineering-work.json"
+    },
+    {
+      "slug": "orchid-quay-dental",
+      "title": "Orchid Quay Dental",
+      "section": "cases",
+      "duration_label": "2:31",
+      "watch_url": "https://arvelom.com/watch/orchid-quay-dental/",
+      "json_url": "https://arvelom.com/agents/videos/orchid-quay-dental.json"
+    },
+    {
+      "slug": "by-2-pm",
+      "title": "By 2 PM",
+      "section": "cases",
+      "duration_label": "2:36",
+      "watch_url": "https://arvelom.com/watch/by-2-pm/",
+      "json_url": "https://arvelom.com/agents/videos/by-2-pm.json"
+    },
+    {
+      "slug": "fashion-house",
+      "title": "Fashion",
+      "section": "cases",
+      "duration_label": "2:35",
+      "watch_url": "https://arvelom.com/watch/fashion-house/",
+      "json_url": "https://arvelom.com/agents/videos/fashion-house.json"
+    },
+    {
+      "slug": "smart-contracts",
+      "title": "Smart Contracts",
+      "section": "overview",
+      "duration_label": "1:17",
+      "watch_url": "https://arvelom.com/watch/smart-contracts/",
+      "json_url": "https://arvelom.com/agents/videos/smart-contracts.json"
+    }
+  ]
+}

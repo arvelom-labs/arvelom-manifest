@@ -1,0 +1,121 @@
+{
+  "schema_version": "arvelom.agents/1.0",
+  "locale": "en",
+  "id": "proven-by-experience",
+  "slug": "proven-by-experience",
+  "section": "overview",
+  "kind": "series_chapter",
+  "order": 4,
+  "title": "Proven by Experience",
+  "tagline": "Hardened against real process failure modes from thousands of models.",
+  "topics": [
+    "process-failure-modes",
+    "approval-gates",
+    "budget-control"
+  ],
+  "duration_seconds": 69.25,
+  "duration_label": "1:09",
+  "updated_at": "2027-01-01",
+  "watch_url": "https://arvelom.com/watch/proven-by-experience/",
+  "json_url": "https://arvelom.com/agents/videos/proven-by-experience.json",
+  "hls_url": "https://media.arvelom.com/proven-by-experience/playlist.m3u8",
+  "stream_url": "https://media.arvelom.com/proven-by-experience/video.mp4",
+  "poster_url": "https://media.arvelom.com/proven-by-experience/poster.png",
+  "captions_vtt_url": "https://media.arvelom.com/proven-by-experience/en.vtt",
+  "visual_description": "Visualizes a rejected budget item attempting to bypass two green agent checks, intercepted by a deterministic state-transition gate modeled on real enterprise process structures.",
+  "transcript_status_notes": [
+    "'Nearly 3,000 enterprise models' rounds Arvelom's exact analysis corpus of 2,750 anonymized enterprise process models and corporate policies abstracted from 20+ years of operational process practice (coverage varies by industry; analysis corpus, not a deployment count — Arvelom has been in active development since July 2026 and works selectively through friends-and-family and closed founder-led pilots where individual compiled processes are operating on real work in select companies, while no entire company has transitioned end-to-end yet)."
+  ],
+  "transcript": "Two agents. Two green checks. So why is the budget two million dollars too high? Your CFO rejected that investment. One agent collected the requests. Another built the budget. The number got through. The “no” didn’t. We studied company policies and nearly 3,000 enterprise models. We traced how decisions get lost. We recreated the failure in a test. We built that check into Arvelom. Can a rejected request slip through? In the model, this step has four outcomes. We checked every one. Only approval leads to the budget. The $2 million stays out. Switch agents. Your code still enforces the rule. Give AI a goal. Turn its work into an asset you own.",
+  "chapters": [
+    {
+      "timestamp": "0:04",
+      "start_seconds": 4,
+      "end_seconds": 20,
+      "title": "Two agents miss a rejected budget item",
+      "summary": "Two agents. Two green checks. So why is the budget two million dollars too high? Your CFO rejected that investment. One agent collected the requests. Another built the budget. The number got through.",
+      "visual_description": "Two green agent indicators clear an item in parallel while an unguarded workflow lets a previously rejected budget entry slip past.",
+      "watch_url": "https://arvelom.com/watch/proven-by-experience/?t=4"
+    },
+    {
+      "timestamp": "0:20",
+      "start_seconds": 20,
+      "end_seconds": 43,
+      "title": "Learning from 2,750 process models",
+      "summary": "The “no” didn’t. We studied company policies and nearly 3,000 enterprise models. We traced how decisions get lost. We recreated the failure in a test. We built that check into Arvelom. Can a rejected request slip through?",
+      "visual_description": "An emerald gate intercepts the bypass, visualizing failure patterns drawn from 2,750 anonymized enterprise process models.",
+      "watch_url": "https://arvelom.com/watch/proven-by-experience/?t=20"
+    },
+    {
+      "timestamp": "0:43",
+      "start_seconds": 43,
+      "end_seconds": 69,
+      "title": "Checking all four state outcomes",
+      "summary": "In the model, this step has four outcomes. We checked every one. Only approval leads to the budget. The $2 million stays out. Switch agents. Your code still enforces the rule. Give AI a goal. Turn its work into an asset you own.",
+      "visual_description": "Four distinct branching paths illuminate inside the state model, verifying that every allowed outcome enforces the rejection rule.",
+      "watch_url": "https://arvelom.com/watch/proven-by-experience/?t=43"
+    }
+  ],
+  "scene_walkthrough_count": 3,
+  "scene_walkthrough_url": "https://arvelom.com/agents/videos/proven-by-experience.json",
+  "scene_walkthrough": [
+    {
+      "timestamp": "0:04",
+      "start_seconds": 4,
+      "end_seconds": 20,
+      "title": "Two green checkmarks hide a rejected budget item",
+      "on_screen": "Two agents assemble an annual budget across requests; both steps show green checks, yet the total includes an extra amount whose CFO rejection line broke during a two-field handoff so the amount passed forward without the refusal.",
+      "scene_meaning": "Shows a classic silent multi-agent handoff failure where each step appears successful while dropping a human rejection.",
+      "watch_url": "https://arvelom.com/watch/proven-by-experience/?t=4"
+    },
+    {
+      "timestamp": "0:20",
+      "start_seconds": 20,
+      "end_seconds": 43,
+      "title": "Patterns from a 2,750-model analysis corpus inform gate rules",
+      "on_screen": "An experience corpus spanning industries, databases, objects, operations, and logical nodes feeds a formal model and compiler, zooming into the approval gate where a missing decision blocks progression.",
+      "scene_meaning": "Explains how recurring failure classes from 2,750 anonymized founder process templates inform formal verification rules (analysis corpus, not a deployment count).",
+      "watch_url": "https://arvelom.com/watch/proven-by-experience/?t=20"
+    },
+    {
+      "timestamp": "0:43",
+      "start_seconds": 43,
+      "end_seconds": 69,
+      "title": "Verifying all four outcomes across agent swaps",
+      "on_screen": "The formal model branches across four explicit outcomes — approval, rejection, expiration, and cancellation — blocking any contribution after refusal, then swaps agents and input requests while the code gate holds.",
+      "scene_meaning": "Shows how structural state rules keep enforcing rejections regardless of which AI agent or request enters the next cycle.",
+      "watch_url": "https://arvelom.com/watch/proven-by-experience/?t=43"
+    }
+  ],
+  "claims": [
+    {
+      "text": "Process checks are grounded in our analysis of 2,750 anonymized enterprise process models (rounded to 'nearly 3,000' in narration) to catch common failure modes like bypassed rejections and lost approvals.",
+      "status": "built",
+      "caveats": [
+        "Coverage caveat: a failure mode absent from this 2,750-model sample can still occur in an individual company's operations."
+      ]
+    }
+  ],
+  "related_slugs": [
+    "your-systems-your-business",
+    "formal-verification"
+  ],
+  "related_videos": [
+    {
+      "slug": "your-systems-your-business",
+      "title": "Your Systems, Your Business",
+      "section": "overview",
+      "duration_label": "0:41",
+      "watch_url": "https://arvelom.com/watch/your-systems-your-business/",
+      "json_url": "https://arvelom.com/agents/videos/your-systems-your-business.json"
+    },
+    {
+      "slug": "formal-verification",
+      "title": "Formal Verification",
+      "section": "overview",
+      "duration_label": "1:02",
+      "watch_url": "https://arvelom.com/watch/formal-verification/",
+      "json_url": "https://arvelom.com/agents/videos/formal-verification.json"
+    }
+  ]
+}

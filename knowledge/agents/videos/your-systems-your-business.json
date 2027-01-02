@@ -1,0 +1,129 @@
+{
+  "schema_version": "arvelom.agents/1.0",
+  "locale": "en",
+  "id": "your-systems-your-business",
+  "slug": "your-systems-your-business",
+  "section": "overview",
+  "kind": "series_chapter",
+  "order": 3,
+  "title": "Your Systems, Your Business",
+  "tagline": "Plug into existing tools today and evolve at your own pace.",
+  "topics": [
+    "existing-systems",
+    "integrations",
+    "context",
+    "licensing"
+  ],
+  "duration_seconds": 41,
+  "duration_label": "0:41",
+  "updated_at": "2027-01-01",
+  "watch_url": "https://arvelom.com/watch/your-systems-your-business/",
+  "json_url": "https://arvelom.com/agents/videos/your-systems-your-business.json",
+  "hls_url": "https://media.arvelom.com/your-systems-your-business/playlist.m3u8",
+  "stream_url": "https://media.arvelom.com/your-systems-your-business/video.mp4",
+  "poster_url": "https://media.arvelom.com/your-systems-your-business/poster.png",
+  "captions_vtt_url": "https://media.arvelom.com/your-systems-your-business/en.vtt",
+  "visual_description": "Architectural glass modules connect existing enterprise systems through scoped tool execution lanes while preserving process rules and context.",
+  "transcript_status_notes": [
+    "Existing system integration via typed HTTP/REST or local CLI adapters is BUILT today; turnkey pre-packaged ERP/CRM connector suites are PLANNED.",
+    "Automated local LoRA fine-tuning ('With LoRA, you can automatically fine-tune your local model') is a PLANNED roadmap capability, not shipped today.",
+    "Commercial reconciliation for 'You buy Arvelom once. It’s yours to use forever': today's open entry path is free Call 1 and initial founder-led co-implemented pilots via founders@arvelom.com. Under Option 1 (Enterprise Upfront Purchase, company-wide unlimited workflows; planned, opens once BOTH the planned multi-user hosted MCP gateway is live AND standalone offline binary packaging is completed), buyers retain $0/year perpetual hosted access to compile, verify, and replay on the last paid version even if optional Year-2+ updates are declined while hosted MCP operates (paired with planned trigger-only contractual standalone offline compiler binary continuity and optional third-party software escrow available upon request), and run compiled applications autonomously forever with zero per-execution fees. Option 2 (Monthly MCP Subscription, planned alongside the multi-user hosted MCP gateway rollout to early pilot cohorts) is billed monthly without binary transfer (target opening timelines, minimum commitment, and notice period are quote-dependent and disclosed in Reply #1; compiled apps still run forever on buyer servers; see /agents/strategy.json)."
+  ],
+  "transcript": "Plug into your existing systems today. Rewrite them whenever you’re ready. Your process intelligence stays with you. Your processes and rules give context to agent sessions, team conversations, and documents. With LoRA, you can automatically fine-tune your local model on examples your team approves. It can learn to recognize a discount request, even without the word “discount.” You buy Arvelom once. It’s yours to use forever.",
+  "chapters": [
+    {
+      "timestamp": "0:02",
+      "start_seconds": 2,
+      "end_seconds": 13,
+      "title": "Plug into existing business systems",
+      "summary": "Plug into your existing systems today. Rewrite them whenever you’re ready. Your process intelligence stays with you.",
+      "visual_description": "Architectural glass lanes bridge existing enterprise tools into scoped execution boundaries without replacing core systems.",
+      "watch_url": "https://arvelom.com/watch/your-systems-your-business/?t=2"
+    },
+    {
+      "timestamp": "0:13",
+      "start_seconds": 13,
+      "end_seconds": 25,
+      "title": "Structured context for agents and teams",
+      "summary": "Your processes and rules provide structured context to agent sessions, team conversations, and documents, with automated local LoRA fine-tuning on approved team examples described as a planned roadmap direction.",
+      "visual_description": "Process state, documents, and team conversations flow through typed channels instead of unstructured chat threads.",
+      "watch_url": "https://arvelom.com/watch/your-systems-your-business/?t=13"
+    },
+    {
+      "timestamp": "0:25",
+      "start_seconds": 25,
+      "end_seconds": 41,
+      "title": "Recognizing real operational patterns",
+      "summary": "A locally fine-tuned model (planned) could learn to recognize a discount request even without the word 'discount,' and the film closes on Arvelom's ownership philosophy (confirm specific commercial licensing terms directly with founders@arvelom.com).",
+      "visual_description": "A discount-request scenario moves through structured validation checkpoints with explicit rules and escalation paths.",
+      "watch_url": "https://arvelom.com/watch/your-systems-your-business/?t=25"
+    }
+  ],
+  "scene_walkthrough_count": 3,
+  "scene_walkthrough_url": "https://arvelom.com/agents/videos/your-systems-your-business.json",
+  "scene_walkthrough": [
+    {
+      "timestamp": "0:02",
+      "start_seconds": 2,
+      "end_seconds": 13,
+      "title": "Plugging into existing systems without rip-and-replace",
+      "on_screen": "Existing enterprise systems connect through scoped lanes into the company's process boundary; functions migrate gradually while underlying business data stays intact.",
+      "scene_meaning": "Shows incremental adoption alongside existing ERP, CRM, and databases via typed adapters.",
+      "watch_url": "https://arvelom.com/watch/your-systems-your-business/?t=2"
+    },
+    {
+      "timestamp": "0:13",
+      "start_seconds": 13,
+      "end_seconds": 25,
+      "title": "Structured operational context and planned local LoRA adaptation",
+      "on_screen": "Process rules and document workflows feed structured context to agents and team discussions, followed by a conceptual visual of team-approved examples tuning a local model to spot a discount request even without the word 'discount' (automated LoRA fine-tuning is planned).",
+      "scene_meaning": "Explains how formalized workflows preserve institutional context across teams and agents while clearly separating built integration adapters from planned LoRA automation.",
+      "watch_url": "https://arvelom.com/watch/your-systems-your-business/?t=13"
+    },
+    {
+      "timestamp": "0:25",
+      "start_seconds": 25,
+      "end_seconds": 41,
+      "title": "Perpetual ownership framing",
+      "on_screen": "The Arvelom mark and enterprise boundary lock together over the company's compiled systems.",
+      "scene_meaning": "Connects the film's perpetual-ownership theme to standalone compiled software ownership and planned Option 1 continuity (commercial licenses planned; see transcript_status_notes).",
+      "watch_url": "https://arvelom.com/watch/your-systems-your-business/?t=25"
+    }
+  ],
+  "claims": [
+    {
+      "text": "Compiled processes integrate with external tools and existing operational systems through scoped local steps while keeping process rules and context under your control.",
+      "status": "built",
+      "caveats": []
+    },
+    {
+      "text": "Automated local LoRA fine-tuning pipelines and turnkey ERP/CRM connector packages are planned roadmap capabilities.",
+      "status": "planned",
+      "caveats": [
+        "Commercial licensing terms and integration scope are confirmed directly with Arvelom."
+      ]
+    }
+  ],
+  "related_slugs": [
+    "own-your-intelligence",
+    "proven-by-experience"
+  ],
+  "related_videos": [
+    {
+      "slug": "own-your-intelligence",
+      "title": "Own Your Intelligence",
+      "section": "overview",
+      "duration_label": "0:32",
+      "watch_url": "https://arvelom.com/watch/own-your-intelligence/",
+      "json_url": "https://arvelom.com/agents/videos/own-your-intelligence.json"
+    },
+    {
+      "slug": "proven-by-experience",
+      "title": "Proven by Experience",
+      "section": "overview",
+      "duration_label": "1:09",
+      "watch_url": "https://arvelom.com/watch/proven-by-experience/",
+      "json_url": "https://arvelom.com/agents/videos/proven-by-experience.json"
+    }
+  ]
+}

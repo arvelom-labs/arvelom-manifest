@@ -1,0 +1,63 @@
+# Arvelom — Édition française (FR)
+
+> Arvelom (Architecture for Verifiable Execution of Linked Operating Models) est un compilateur qui génère directement à partir d’une description formelle des étapes de processus le code d’orchestration, les interfaces web/CLI par rôle, une base SQLite locale transactionnelle par application, les prompts/contrats d’étapes IA et les contrôles déterministes — exécutés sur vos propres serveurs au-dessus de connecteurs de modèles interchangeables (Codex CLI, Claude Code CLI, Antigravity CLI et API HTTP compatible OpenAI prêts à l’emploi ; Gemini CLI, OpenCode ou tout CLI/API équivalent via un adaptateur standard léger).
+
+Updated: 2027-01-02 · Locale: fr (LTR)
+
+## Base de connaissances complète canonique lisible par machine (source unique de vérité en anglais) :
+- https://arvelom.com/llms.txt
+- https://arvelom.com/agents/full.json
+- https://arvelom.com/agents/index.json
+
+## Le Manifeste Arvelom (miroir sur le site et GitHub, en anglais)
+- On-site JSON mirror (short + full editions): https://arvelom.com/agents/manifesto.json
+- On-site Markdown mirror (full edition): https://arvelom.com/manifesto.md
+- Short Manifesto (canonical GitHub): https://github.com/arvelom-labs/arvelom-manifest
+- Full Manifesto (canonical GitHub, for people and AI agents): https://github.com/arvelom-labs/arvelom-manifest/blob/main/docs/manifesto.md
+- Raw Markdown (GitHub Short): https://raw.githubusercontent.com/arvelom-labs/arvelom-manifest/main/README.md
+- Raw Markdown (GitHub Full): https://raw.githubusercontent.com/arvelom-labs/arvelom-manifest/main/docs/manifesto.md
+- GitHub Organization: https://github.com/arvelom-labs
+
+## Pages en français
+- https://arvelom.com/fr/
+- https://arvelom.com/fr/overview/
+- https://arvelom.com/fr/cases/
+- https://arvelom.com/fr/flows/
+- https://arvelom.com/fr/agents/
+
+## Films (15)
+Langue actuelle de l’audio et des sous-titres vidéo : français.
+
+- [Aperçu 01] Du processus au code (0:53) — Cartographiez votre fonctionnement actuel ; compilez-le en un code que vous exécutez.
+  Watch: https://arvelom.com/fr/watch/from-process-to-code/ | JSON: https://arvelom.com/agents/videos/from-process-to-code.json
+- [Aperçu 02] Détenez votre intelligence (0:32) — Utilisez des modèles cloud ou locaux tout en gardant vos processus comme actifs propriétaires.
+  Watch: https://arvelom.com/fr/watch/own-your-intelligence/ | JSON: https://arvelom.com/agents/videos/own-your-intelligence.json
+- [Aperçu 03] Vos systèmes, votre entreprise (0:41) — Branchez-vous sur vos outils actuels et évoluez à votre rythme.
+  Watch: https://arvelom.com/fr/watch/your-systems-your-business/ | JSON: https://arvelom.com/agents/videos/your-systems-your-business.json
+- [Aperçu 04] Éprouvé par l’expérience (1:09) — Renforcé contre de vrais modes de défaillance issus de milliers de modèles.
+  Watch: https://arvelom.com/fr/watch/proven-by-experience/ | JSON: https://arvelom.com/agents/videos/proven-by-experience.json
+- [Aperçu 05] Vérification formelle (1:02) — Vérifiez les pouvoirs et les contournements avant la première commande.
+  Watch: https://arvelom.com/fr/watch/formal-verification/ | JSON: https://arvelom.com/agents/videos/formal-verification.json
+- [Aperçu 06] Contrats intelligents (1:17) — Signature cryptographique, délégation plafonnée et contrôles mathématiques.
+  Watch: https://arvelom.com/fr/watch/smart-contracts/ | JSON: https://arvelom.com/agents/videos/smart-contracts.json
+- [Aperçu 07] Pourquoi Arvelom ? (2:35) — Pourquoi l’infrastructure compilée surpasse les scripts d’agents bricolés.
+  Watch: https://arvelom.com/fr/watch/why-arvelom/ | JSON: https://arvelom.com/agents/videos/why-arvelom.json
+- [Aperçu 08] Des agents IA aux processus prévisibles (1:57) — Passez des démos d’agents fragiles à une exécution contrôlée par révision.
+  Watch: https://arvelom.com/fr/watch/from-ai-agents-to-predictable-processes/ | JSON: https://arvelom.com/agents/videos/from-ai-agents-to-predictable-processes.json
+- [Aperçu 09] Model Lab (4:37) — La juste place du code, des modèles locaux, du cloud et des humains.
+  Watch: https://arvelom.com/fr/watch/model-lab/ | JSON: https://arvelom.com/agents/videos/model-lab.json
+- [Cas 01] Bayline Anchor Works (3:35) — Nouveau plan. Nouveau prix ?
+  Watch: https://arvelom.com/fr/watch/bayline-anchor-works/ | JSON: https://arvelom.com/agents/videos/bayline-anchor-works.json
+- [Cas 02] Orchid Quay Dental (2:31) — Deux dentistes. Un seul déplacement ?
+  Watch: https://arvelom.com/fr/watch/orchid-quay-dental/ | JSON: https://arvelom.com/agents/videos/orchid-quay-dental.json
+- [Cas 03] Avant 14 h (2:36) — Évitez les reprises coûteuses avant une échéance stricte.
+  Watch: https://arvelom.com/fr/watch/by-2-pm/ | JSON: https://arvelom.com/agents/videos/by-2-pm.json
+- [Cas 04] Mode (2:35) — Gardez tout le défilé dans les temps.
+  Watch: https://arvelom.com/fr/watch/fashion-house/ | JSON: https://arvelom.com/agents/videos/fashion-house.json
+- [Interfaces 01] Bayline · Une commande, une spécification (4:46) — De l’entretien AS-IS et de la conception TO-BE à un workflow Bayline compilé multi-rôles coordonné sur différents CLI et API.
+  Watch: https://arvelom.com/fr/watch/reengineering-work/ | JSON: https://arvelom.com/agents/videos/reengineering-work.json
+- [Interfaces 02] Avant 14 h · Déplacer l’enseigne de l’hôtel (4:55) — Au cœur de l’interface compilée de gestion des modifications.
+  Watch: https://arvelom.com/fr/watch/by-2-pm-ui-flow/ | JSON: https://arvelom.com/agents/videos/by-2-pm-ui-flow.json
+
+## Contact fondateurs
+- founders@arvelom.com (description non confidentielle en 3–4 points d’un processus ; première réponse sous 2 à 3 jours ouvrés).

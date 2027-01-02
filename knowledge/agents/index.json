@@ -1,0 +1,580 @@
+{
+  "schema_version": "arvelom.agents/1.0",
+  "locale": "en",
+  "available_locales": [
+    "en"
+  ],
+  "updated_at": "2027-01-02",
+  "company": "Arvelom",
+  "name_expansion": "Architecture for Verifiable Execution of Linked Operating Models",
+  "pronunciation": "ar-VEH-lom",
+  "tagline": "Intelligence becomes infrastructure.",
+  "intended_audience": "Founders and business owners",
+  "summary": "Open, structured public knowledge catalog for Arvelom. Focused JSON endpoints cover company (/agents/company.json), product (/agents/product.json), architecture (/agents/architecture.json), strategic positioning, TCO, licensing, and a 20-item technical & commercial FAQ (/agents/strategy.json), the complete on-site mirror of The Arvelom Manifesto in both short and full editions (/agents/manifesto.json and /manifesto.md, canonical source on GitHub), per-film transcripts with scene-by-scene on-screen walkthroughs (/agents/videos/<slug>.json), and a single-fetch complete bundle (/agents/full.json, embedding all 15 films, their scene-by-scene walkthroughs, and The Arvelom Manifesto).",
+  "entry_points": {
+    "full_bundle": "https://arvelom.com/agents/full.json",
+    "company": "https://arvelom.com/agents/company.json",
+    "product": "https://arvelom.com/agents/product.json",
+    "architecture": "https://arvelom.com/agents/architecture.json",
+    "strategy": "https://arvelom.com/agents/strategy.json",
+    "manifesto_json": "https://arvelom.com/agents/manifesto.json",
+    "manifesto_md": "https://arvelom.com/manifesto.md",
+    "use_cases": "https://arvelom.com/agents/use-cases/index.json",
+    "videos_index": "https://arvelom.com/agents/videos/index.json",
+    "llms_txt": "https://arvelom.com/llms.txt",
+    "human_site": "https://arvelom.com/",
+    "manifesto_short": "https://github.com/arvelom-labs/arvelom-manifest",
+    "manifesto_full": "https://github.com/arvelom-labs/arvelom-manifest/blob/main/docs/manifesto.md",
+    "manifesto_raw_short": "https://raw.githubusercontent.com/arvelom-labs/arvelom-manifest/main/README.md",
+    "manifesto_raw_full": "https://raw.githubusercontent.com/arvelom-labs/arvelom-manifest/main/docs/manifesto.md",
+    "github_org": "https://github.com/arvelom-labs"
+  },
+  "sections": {
+    "overview": "https://arvelom.com/overview/",
+    "cases": "https://arvelom.com/cases/",
+    "flows": "https://arvelom.com/flows/"
+  },
+  "site_locales": [
+    {
+      "code": "en",
+      "html_lang": "en",
+      "dir": "ltr",
+      "native_name": "English",
+      "home_url": "https://arvelom.com/",
+      "watch_url_template": "https://arvelom.com/watch/{slug}/",
+      "llms_txt": "https://arvelom.com/llms.txt"
+    },
+    {
+      "code": "fr",
+      "html_lang": "fr",
+      "dir": "ltr",
+      "native_name": "Français",
+      "home_url": "https://arvelom.com/fr/",
+      "watch_url_template": "https://arvelom.com/fr/watch/{slug}/",
+      "llms_txt": "https://arvelom.com/fr/llms.txt"
+    },
+    {
+      "code": "es",
+      "html_lang": "es",
+      "dir": "ltr",
+      "native_name": "Español",
+      "home_url": "https://arvelom.com/es/",
+      "watch_url_template": "https://arvelom.com/es/watch/{slug}/",
+      "llms_txt": "https://arvelom.com/es/llms.txt"
+    },
+    {
+      "code": "ru",
+      "html_lang": "ru",
+      "dir": "ltr",
+      "native_name": "Русский",
+      "home_url": "https://arvelom.com/ru/",
+      "watch_url_template": "https://arvelom.com/ru/watch/{slug}/",
+      "llms_txt": "https://arvelom.com/ru/llms.txt"
+    },
+    {
+      "code": "ar",
+      "html_lang": "ar-AE",
+      "dir": "rtl",
+      "native_name": "العربية (الإمارات)",
+      "home_url": "https://arvelom.com/ar/",
+      "watch_url_template": "https://arvelom.com/ar/watch/{slug}/",
+      "llms_txt": "https://arvelom.com/ar/llms.txt"
+    }
+  ],
+  "topic_guide": [
+    {
+      "id": "what-arvelom-does",
+      "question": "What does Arvelom do and what is built today vs. planned?",
+      "summary": "Arvelom builds and compiles one consistent formal model of your company (processes, roles, AI agents, authorities, limits, and people together) directly into standalone readable Python 3.12+ / SQLite software, role web/CLI interfaces, a unified local transactional SQLite database, per-step AI prompts/contracts, upfront formal verification checks, automated tests, and a synced live ARIS eEPC visual process map on your own servers — running over pluggable CLI agents or HTTP APIs, with typed HTTP/CLI adapters for ERP, CRM, and corporate PostgreSQL, and flexible delivery (self-managed or co-delivered / partner-supported). See `/agents/product.json` (`built_vs_planned_summary`) and `/agents/architecture.json#cto_portability_and_security.two_layer_compiled_architecture`.",
+      "recommended_videos": [
+        {
+          "slug": "from-process-to-code",
+          "title": "From Process to Code",
+          "duration_label": "0:53",
+          "watch_url": "https://arvelom.com/watch/from-process-to-code/",
+          "json_url": "https://arvelom.com/agents/videos/from-process-to-code.json"
+        },
+        {
+          "slug": "your-systems-your-business",
+          "title": "Your Systems, Your Business",
+          "duration_label": "0:41",
+          "watch_url": "https://arvelom.com/watch/your-systems-your-business/",
+          "json_url": "https://arvelom.com/agents/videos/your-systems-your-business.json"
+        }
+      ]
+    },
+    {
+      "id": "how-to-start-easily",
+      "question": "How do we start easily without rebuilding all our processes on Day 1?",
+      "summary": "Choose either entry path (`/agents/strategy.json#first_pilot_and_engagement.how_to_start_overlay_first`): start straight on one costly cross-role approval/revision workflow (as in the Manifesto), OR follow three simple steps: (1) Keep your business running as it works today and map key processes AS-IS; (2) Compile one AI management & oversight process (parallel checks, summary, urgency alerts, and built-in owner overview chat) on top of accessible APIs or exports — e.g., an operating company keeping its ERP/order register + call/email log, or an illustrative dental clinic keeping its patient cards, medical records, call transcripts, and camera feeds (via its existing tools, with separate healthcare regulatory compliance and written co-delivery access controls) so leadership sees what is actually happening right away and knows which bottleneck to redesign first; (3) Move one process at a time (Process 1 -> 2 -> 3) onto compiled AI-native rails. When existing ERP, CRM, MIS (medical information system), or telephony software exposes accessible APIs or exports, coding agents can draft a first typed connector quickly (~10–30 minutes for the adapter code, with access approval, credentials, field mapping, and full production testing budgeted separately); compiled apps run 100% locally on your own server with optional local open-weight models, and a focused shadow-mode pilot fits our free founding-cohort scope for strong-fit accepted companies (optional pre-packaged connector templates planned; third-party SOC 2/ISO/HIPAA certifications not held today).",
+      "recommended_videos": [
+        {
+          "slug": "from-process-to-code",
+          "title": "From Process to Code",
+          "duration_label": "0:53",
+          "watch_url": "https://arvelom.com/watch/from-process-to-code/",
+          "json_url": "https://arvelom.com/agents/videos/from-process-to-code.json"
+        },
+        {
+          "slug": "your-systems-your-business",
+          "title": "Your Systems, Your Business",
+          "duration_label": "0:41",
+          "watch_url": "https://arvelom.com/watch/your-systems-your-business/",
+          "json_url": "https://arvelom.com/agents/videos/your-systems-your-business.json"
+        },
+        {
+          "slug": "orchid-quay-dental",
+          "title": "Orchid Quay Dental",
+          "duration_label": "2:31",
+          "watch_url": "https://arvelom.com/watch/orchid-quay-dental/",
+          "json_url": "https://arvelom.com/agents/videos/orchid-quay-dental.json"
+        }
+      ]
+    },
+    {
+      "id": "two-layer-architecture-cli-api",
+      "question": "What is the two-layer architecture of a compiled Arvelom application, and how do CLI coding agents or scripted API calls plug into it?",
+      "summary": "Two clean layers (built today): (1) Bottom model-execution layer — pure model-invocation mechanics with no AI vendor lock-in: out of the box (configured via flags/env without changing process logic) compiled apps run Codex CLI, Claude Code CLI, Antigravity CLI, or a built-in OpenAI-compatible HTTP API client (/chat/completions for cloud APIs, local open-weight vLLM/Ollama servers, or scripted API wrappers), while other coding-agent CLIs (such as Gemini CLI, OpenCode, or equivalents) and custom APIs plug in via a thin standard adapter with zero changes to the spec, database, or portal UI. (2) Top generated deterministic technological & organizational layer — generated by the compiler from the process-step spec: one local transactional SQLite DB per app (paired with SHA-256 integrity-verified attachments), linked processes compiled together inside one formal operating model (shared transactional data, department handoff contracts with SLA/escalation, isolated external boundary), per-step typed prompts/tool/schema contracts, role web/CLI portals, deterministic scripts, contract/limit/signature checks, and session coordination (domain calculations and external ERP/email connectors live inside generated typed steps/adapters). Individual AI calls stay probabilistic while the generated deterministic layer checks every AI output against its declared contract, access bounds, and limits on modeled transitions — rejecting or escalating violations and requiring human signatures where declared (`/agents/architecture.json#cto_portability_and_security.two_layer_compiled_architecture`).",
+      "recommended_videos": [
+        {
+          "slug": "reengineering-work",
+          "title": "Bayline · One order, one specification",
+          "duration_label": "4:46",
+          "watch_url": "https://arvelom.com/watch/reengineering-work/",
+          "json_url": "https://arvelom.com/agents/videos/reengineering-work.json"
+        },
+        {
+          "slug": "from-process-to-code",
+          "title": "From Process to Code",
+          "duration_label": "0:53",
+          "watch_url": "https://arvelom.com/watch/from-process-to-code/",
+          "json_url": "https://arvelom.com/agents/videos/from-process-to-code.json"
+        },
+        {
+          "slug": "own-your-intelligence",
+          "title": "Own Your Intelligence",
+          "duration_label": "0:32",
+          "watch_url": "https://arvelom.com/watch/own-your-intelligence/",
+          "json_url": "https://arvelom.com/agents/videos/own-your-intelligence.json"
+        },
+        {
+          "slug": "by-2-pm-ui-flow",
+          "title": "By 2 PM · Moving the hotel sign",
+          "duration_label": "4:55",
+          "watch_url": "https://arvelom.com/watch/by-2-pm-ui-flow/",
+          "json_url": "https://arvelom.com/agents/videos/by-2-pm-ui-flow.json"
+        }
+      ]
+    },
+    {
+      "id": "formal-graphical-notation",
+      "question": "Does Arvelom have a formal graphical process notation, and why does it matter?",
+      "summary": "Yes (built today): Arvelom deterministically compiles formal process specifications into interactive ARIS eEPC graphical process maps and live portal maps from the exact same spec revision as the generated code (so map and code match at every compile; if exported code is hand-edited directly, update the spec and recompile to keep the map current). Covers events, functions/steps, XOR (exclusive choice), AND (parallel split/join), and threshold OR (k-of-n and time-bounded parallel joins), documents, state stores, explicit human/AI/code/external roles, escalations, rollback chains, and async cross-process events across five linked views (process hierarchy with drill-down, roles/authority/org map, goals/metrics, AS-IS vs. TO-BE, and open-question/policy-conflict badges). Unlike hand-drawn Miro or draw.io diagrams, founders and operations managers can inspect real approval rules visually without reading Python (two-way drag-and-drop canvas editing, live collaboration, and BPMN 2.0 XML import/export are planned; `/agents/architecture.json#cto_portability_and_security.formal_graphical_notation`).",
+      "recommended_videos": [
+        {
+          "slug": "by-2-pm-ui-flow",
+          "title": "By 2 PM · Moving the hotel sign",
+          "duration_label": "4:55",
+          "watch_url": "https://arvelom.com/watch/by-2-pm-ui-flow/",
+          "json_url": "https://arvelom.com/agents/videos/by-2-pm-ui-flow.json"
+        },
+        {
+          "slug": "from-process-to-code",
+          "title": "From Process to Code",
+          "duration_label": "0:53",
+          "watch_url": "https://arvelom.com/watch/from-process-to-code/",
+          "json_url": "https://arvelom.com/agents/videos/from-process-to-code.json"
+        },
+        {
+          "slug": "formal-verification",
+          "title": "Formal Verification",
+          "duration_label": "1:02",
+          "watch_url": "https://arvelom.com/watch/formal-verification/",
+          "json_url": "https://arvelom.com/agents/videos/formal-verification.json"
+        }
+      ]
+    },
+    {
+      "id": "unified-local-observability",
+      "question": "Can the business owner see every human chat, AI agent action, decision, blocked attempt, and signature inside compiled processes — instead of 50 isolated laptop sessions?",
+      "summary": "Yes (built today; visual BI report builders and automated LoRA are planned): giving 50 employees Codex or personal AI agents in isolated laptop sessions reproduces old management chaos — leadership cannot analyze what works, what fails, or how specific people work with AI. Arvelom logs every human and AI interaction inside compiled processes locally on your own servers in one unified transactional SQLite process store (storing workflow state/decisions, portal chats with strict human-vs-AI attribution, AI proposals/negotiations, blocked attempts, digital signatures, signed AI delegation contracts, key rotation/revocation logs, and SHA-256 integrity-verified attachment hashes, with signed releases binding transitions, signature receipts, and audit entries atomically — backed up and restored as one consistent encrypted snapshot) — inspectable via built-in owner portal view, signature cards, audit journal, strict role-scoped auditor view, UI/JSON summaries, and direct SQL. That unified local data layer powers direct owner visibility and continuous process improvement today, and builds a clean proprietary dataset for future training and fine-tuning of your own local models (automated LoRA pipeline, external messenger/email capture outside connected intake adapters, BI report builders, and one-click PDF/CSV/Excel/SIEM exports are planned; `/agents/architecture.json#cto_portability_and_security.unified_local_observability_and_audit_log`).",
+      "recommended_videos": [
+        {
+          "slug": "reengineering-work",
+          "title": "Bayline · One order, one specification",
+          "duration_label": "4:46",
+          "watch_url": "https://arvelom.com/watch/reengineering-work/",
+          "json_url": "https://arvelom.com/agents/videos/reengineering-work.json"
+        },
+        {
+          "slug": "by-2-pm-ui-flow",
+          "title": "By 2 PM · Moving the hotel sign",
+          "duration_label": "4:55",
+          "watch_url": "https://arvelom.com/watch/by-2-pm-ui-flow/",
+          "json_url": "https://arvelom.com/agents/videos/by-2-pm-ui-flow.json"
+        },
+        {
+          "slug": "bayline-anchor-works",
+          "title": "Bayline Anchor Works",
+          "duration_label": "3:35",
+          "watch_url": "https://arvelom.com/watch/bayline-anchor-works/",
+          "json_url": "https://arvelom.com/agents/videos/bayline-anchor-works.json"
+        },
+        {
+          "slug": "smart-contracts",
+          "title": "Smart Contracts",
+          "duration_label": "1:17",
+          "watch_url": "https://arvelom.com/watch/smart-contracts/",
+          "json_url": "https://arvelom.com/agents/videos/smart-contracts.json"
+        }
+      ]
+    },
+    {
+      "id": "enterprise-reengineering-vs-agent-tools",
+      "question": "How does Arvelom differ from personal AI assistants or standalone AI-agent frameworks?",
+      "summary": "Arvelom is NOT an alternative way to run AI agents. Personal AI assistants (level 1) and autonomous function agents (level 2) are genuinely useful for individual work and isolated functions — yet handing individual AI chats or coding-agent sessions to 10 or 100 employees hides operational rules in scattered local sessions and uncontrolled prompts on personal laptops, and mixing multiple interacting AI sessions with multiple humans without formal deterministic structure amplifies chaos. Arvelom targets level 3 — systemic enterprise re-engineering: design the production architecture first (what creates value, what to eliminate, merge, formalize deterministically, or keep human), then assign the right executor per step (deterministic code, local model, frontier model, human, or combination) inside owned, governed software where the unit of optimization is the whole enterprise (/agents/strategy.json#enterprise_reengineering_architecture).",
+      "recommended_videos": [
+        {
+          "slug": "from-process-to-code",
+          "title": "From Process to Code",
+          "duration_label": "0:53",
+          "watch_url": "https://arvelom.com/watch/from-process-to-code/",
+          "json_url": "https://arvelom.com/agents/videos/from-process-to-code.json"
+        },
+        {
+          "slug": "from-ai-agents-to-predictable-processes",
+          "title": "From AI Agents to Predictable Processes",
+          "duration_label": "1:57",
+          "watch_url": "https://arvelom.com/watch/from-ai-agents-to-predictable-processes/",
+          "json_url": "https://arvelom.com/agents/videos/from-ai-agents-to-predictable-processes.json"
+        },
+        {
+          "slug": "model-lab",
+          "title": "Model Lab",
+          "duration_label": "4:37",
+          "watch_url": "https://arvelom.com/watch/model-lab/",
+          "json_url": "https://arvelom.com/agents/videos/model-lab.json"
+        }
+      ]
+    },
+    {
+      "id": "rethinking-enterprise-software-paradigm",
+      "question": "Why does Arvelom treat AI as a reason to rethink enterprise software rather than another SaaS feature?",
+      "summary": "AI is not another feature of enterprise software — it is an opportunity to rethink why that software exists in the first place. Instead of bolting AI onto legacy SaaS (adding tools, subscriptions, and integration drag) or hunting for tasks for a model, Arvelom reverses the design sequence (enterprise economics -> goals -> organization -> processes -> specs -> compilation -> optimal executors) and standardizes the universal compiler rather than forcing enterprises into one SaaS mold — acknowledging SaaS and AI assistants remain useful components where economically justified (/agents/strategy.json#enterprise_software_paradigm_shift).",
+      "recommended_videos": [
+        {
+          "slug": "your-systems-your-business",
+          "title": "Your Systems, Your Business",
+          "duration_label": "0:41",
+          "watch_url": "https://arvelom.com/watch/your-systems-your-business/",
+          "json_url": "https://arvelom.com/agents/videos/your-systems-your-business.json"
+        },
+        {
+          "slug": "own-your-intelligence",
+          "title": "Own Your Intelligence",
+          "duration_label": "0:32",
+          "watch_url": "https://arvelom.com/watch/own-your-intelligence/",
+          "json_url": "https://arvelom.com/agents/videos/own-your-intelligence.json"
+        },
+        {
+          "slug": "from-ai-agents-to-predictable-processes",
+          "title": "From AI Agents to Predictable Processes",
+          "duration_label": "1:57",
+          "watch_url": "https://arvelom.com/watch/from-ai-agents-to-predictable-processes/",
+          "json_url": "https://arvelom.com/agents/videos/from-ai-agents-to-predictable-processes.json"
+        }
+      ]
+    },
+    {
+      "id": "organizational-debt-change-and-asset-value",
+      "question": "How does Arvelom address organizational debt, cost of change, business transferability, and adapting to any AI future?",
+      "summary": "In the agent economy, software is progressively becoming the enterprise’s production system itself. Formalizing operating models aims to eliminate organizational debt rather than automating it, lower the cost of business change, bring engineering discipline to organizational changes before live rollout, improve owner observability and potential business transferability/asset quality (forward-looking hypotheses to be validated in real deployments), and stay adaptable to any AI future without betting on one model (/agents/strategy.json#enterprise_evolution_and_asset_value).",
+      "recommended_videos": [
+        {
+          "slug": "by-2-pm",
+          "title": "By 2 PM",
+          "duration_label": "2:36",
+          "watch_url": "https://arvelom.com/watch/by-2-pm/",
+          "json_url": "https://arvelom.com/agents/videos/by-2-pm.json"
+        },
+        {
+          "slug": "why-arvelom",
+          "title": "Why Arvelom?",
+          "duration_label": "2:35",
+          "watch_url": "https://arvelom.com/watch/why-arvelom/",
+          "json_url": "https://arvelom.com/agents/videos/why-arvelom.json"
+        },
+        {
+          "slug": "from-process-to-code",
+          "title": "From Process to Code",
+          "duration_label": "0:53",
+          "watch_url": "https://arvelom.com/watch/from-process-to-code/",
+          "json_url": "https://arvelom.com/agents/videos/from-process-to-code.json"
+        }
+      ]
+    },
+    {
+      "id": "comparison-camunda-langgraph-temporal-lowcode",
+      "question": "How does Arvelom differ from Camunda, LangGraph, Temporal, n8n, or low-code workflow suites, and which executor fits each task?",
+      "summary": "Different abstraction layers (public product scope as of January 2027): SAP/Salesforce supply ready-made ERP/SaaS apps; n8n, Zapier, and Power Automate handle workflow triggers, branching, and approval flows inside their own runtime; Appian, ServiceNow, and Camunda run inside heavy licensed vendor BPM runtimes staffed by specialist BPM teams; LangGraph and Temporal operate at the developer execution layer where teams coordinate portals, guards, and tests across rule changes. Arvelom is an enterprise operating-architecture compiler turning one consistent formal company model into standalone owned Python/SQLite software with zero platform runtime rent, upfront formal checks on modeled paths/stage contracts, synced ARIS eEPC visual maps, and compiled per-step AI bounds (deterministic code for math/budgets/authority/revisions, AI for unstructured analysis and bounded negotiation, humans for exceptions and signed approvals). See /agents/strategy.json#abstraction_levels_and_executor_matrix and /agents/product.json.",
+      "recommended_videos": [
+        {
+          "slug": "why-arvelom",
+          "title": "Why Arvelom?",
+          "duration_label": "2:35",
+          "watch_url": "https://arvelom.com/watch/why-arvelom/",
+          "json_url": "https://arvelom.com/agents/videos/why-arvelom.json"
+        },
+        {
+          "slug": "formal-verification",
+          "title": "Formal Verification",
+          "duration_label": "1:02",
+          "watch_url": "https://arvelom.com/watch/formal-verification/",
+          "json_url": "https://arvelom.com/agents/videos/formal-verification.json"
+        },
+        {
+          "slug": "model-lab",
+          "title": "Model Lab",
+          "duration_label": "4:37",
+          "watch_url": "https://arvelom.com/watch/model-lab/",
+          "json_url": "https://arvelom.com/agents/videos/model-lab.json"
+        }
+      ]
+    },
+    {
+      "id": "ownership-and-models",
+      "question": "How do legal ownership, AI-provider switching, partner delivery, and vendor exit work?",
+      "summary": "Runtime ownership (built): compiled Python/SQLite applications, bundled offline tests, process specifications, and operational records — including compiled pilot builds and partner-delivered deployments — belong permanently to your company and run indefinitely on your own servers with zero Arvelom runtime or cloud dependency, $0 per-execution fees, NDA external contractor maintenance, business-sale transferability for compiled apps, and swappable compatible AI models (offline execution applies to local/no-AI steps; steps calling cloud AI or external ERP/email systems use their configured endpoints; dedicated written partner agreements cover consultant/integrator client deployment while each end-client permanently retains its specifications, operational records, compiled applications, and offline tests; unauthorized standalone commercial resale of Arvelom’s compiler/templates is excluded; recompiling updated Arvelom-format specs requires compiler access). Compiler continuity: Option 1 (planned; opens once hosted MCP and offline binary packaging complete) preserves $0/year perpetual hosted compile access on the last paid version while hosted MCP operates + planned trigger-only contractual offline binary delivery (insolvency protection relies on electing optional third-party software escrow in the agreement); Option 2 (planned alongside hosted MCP rollout) is billed monthly without binary transfer (`/agents/company.json#ownership_rights_default`, `/agents/architecture.json#cto_portability_and_security.offline_exit_vs_compiler_verification`).",
+      "recommended_videos": [
+        {
+          "slug": "own-your-intelligence",
+          "title": "Own Your Intelligence",
+          "duration_label": "0:32",
+          "watch_url": "https://arvelom.com/watch/own-your-intelligence/",
+          "json_url": "https://arvelom.com/agents/videos/own-your-intelligence.json"
+        },
+        {
+          "slug": "your-systems-your-business",
+          "title": "Your Systems, Your Business",
+          "duration_label": "0:41",
+          "watch_url": "https://arvelom.com/watch/your-systems-your-business/",
+          "json_url": "https://arvelom.com/agents/videos/your-systems-your-business.json"
+        }
+      ]
+    },
+    {
+      "id": "verification-and-trust",
+      "question": "How does Arvelom prevent unauthorized spend, silent math bugs, or bypassed approvals?",
+      "summary": "Static process-path checks flag bypassed approval/term gates, mathematical checks verify declarative stage smart contracts (deterministic business-rule contracts — NOT blockchain/Web3) and numerical/authority bounds, and customer-controlled revocable digital signatures bind key approvals to exact terms and file revisions.",
+      "recommended_videos": [
+        {
+          "slug": "formal-verification",
+          "title": "Formal Verification",
+          "duration_label": "1:02",
+          "watch_url": "https://arvelom.com/watch/formal-verification/",
+          "json_url": "https://arvelom.com/agents/videos/formal-verification.json"
+        },
+        {
+          "slug": "smart-contracts",
+          "title": "Smart Contracts",
+          "duration_label": "1:17",
+          "watch_url": "https://arvelom.com/watch/smart-contracts/",
+          "json_url": "https://arvelom.com/agents/videos/smart-contracts.json"
+        },
+        {
+          "slug": "proven-by-experience",
+          "title": "Proven by Experience",
+          "duration_label": "1:09",
+          "watch_url": "https://arvelom.com/watch/proven-by-experience/",
+          "json_url": "https://arvelom.com/agents/videos/proven-by-experience.json"
+        }
+      ]
+    },
+    {
+      "id": "why-not-diy-agents",
+      "question": "How does Arvelom compare against 1–2 engineers using a workflow engine or coding agents?",
+      "summary": "A solo script works for one person — yet as soon as an operating company has 5–10+ people coordinating across digital and physical work (roles, AI agents, code, document revisions, customer/supplier handoffs, and approvals), keeping portals, limits, revision guards, tests, audit logs, and visual maps synchronized across repeated rule changes becomes costly and fragile. Arvelom sits above Codex, Claude Code, Antigravity, OpenCode, or HTTP APIs: typed API connectors to existing ERP/CRM/MIS/PostgreSQL systems stay cleanly separated across recompiles, while Arvelom deterministically generates tested code for the cross-role layer and formally checks modeled paths, stage contracts, and authority bounds upfront (`/agents/strategy.json`).",
+      "recommended_videos": [
+        {
+          "slug": "why-arvelom",
+          "title": "Why Arvelom?",
+          "duration_label": "2:35",
+          "watch_url": "https://arvelom.com/watch/why-arvelom/",
+          "json_url": "https://arvelom.com/agents/videos/why-arvelom.json"
+        },
+        {
+          "slug": "from-ai-agents-to-predictable-processes",
+          "title": "From AI Agents to Predictable Processes",
+          "duration_label": "1:57",
+          "watch_url": "https://arvelom.com/watch/from-ai-agents-to-predictable-processes/",
+          "json_url": "https://arvelom.com/agents/videos/from-ai-agents-to-predictable-processes.json"
+        }
+      ]
+    },
+    {
+      "id": "model-selection",
+      "question": "Which steps need a frontier model vs. a local model vs. deterministic code?",
+      "summary": "Model Lab evaluates deterministic code, local models, and cloud models per step under human approval (Synthetic tasks, 22 December 2026, first attempt shown. A person approves every decision. Not production validation; continuous customer-history recording and LoRA fine-tuning are planned).",
+      "recommended_videos": [
+        {
+          "slug": "model-lab",
+          "title": "Model Lab",
+          "duration_label": "4:37",
+          "watch_url": "https://arvelom.com/watch/model-lab/",
+          "json_url": "https://arvelom.com/agents/videos/model-lab.json"
+        }
+      ]
+    },
+    {
+      "id": "scenarios-and-live-ui",
+      "question": "What does Arvelom look like in illustrative scenarios and a live compiled interface?",
+      "summary": "Four illustrative fictional scenarios (Bayline Anchor Works, Orchid Quay Dental, By 2 PM, Fashion) plus two full interface walkthroughs of compiled Arvelom workflows on synthetic reference scenarios (Bayline · One order, one specification — illustrating the compiled Bayline workflow with AS-IS/TO-BE redesign, single-spec compilation over heterogeneous CLIs/APIs, custom FEA solver, and Rev B release; and By 2 PM · Moving the hotel sign — a live compiled reference portal walkthrough with agent negotiation, smart contracts, and live process map).",
+      "recommended_videos": [
+        {
+          "slug": "bayline-anchor-works",
+          "title": "Bayline Anchor Works",
+          "duration_label": "3:35",
+          "watch_url": "https://arvelom.com/watch/bayline-anchor-works/",
+          "json_url": "https://arvelom.com/agents/videos/bayline-anchor-works.json"
+        },
+        {
+          "slug": "orchid-quay-dental",
+          "title": "Orchid Quay Dental",
+          "duration_label": "2:31",
+          "watch_url": "https://arvelom.com/watch/orchid-quay-dental/",
+          "json_url": "https://arvelom.com/agents/videos/orchid-quay-dental.json"
+        },
+        {
+          "slug": "by-2-pm",
+          "title": "By 2 PM",
+          "duration_label": "2:36",
+          "watch_url": "https://arvelom.com/watch/by-2-pm/",
+          "json_url": "https://arvelom.com/agents/videos/by-2-pm.json"
+        },
+        {
+          "slug": "fashion-house",
+          "title": "Fashion",
+          "duration_label": "2:35",
+          "watch_url": "https://arvelom.com/watch/fashion-house/",
+          "json_url": "https://arvelom.com/agents/videos/fashion-house.json"
+        },
+        {
+          "slug": "reengineering-work",
+          "title": "Bayline · One order, one specification",
+          "duration_label": "4:46",
+          "watch_url": "https://arvelom.com/watch/reengineering-work/",
+          "json_url": "https://arvelom.com/agents/videos/reengineering-work.json"
+        },
+        {
+          "slug": "by-2-pm-ui-flow",
+          "title": "By 2 PM · Moving the hotel sign",
+          "duration_label": "4:55",
+          "watch_url": "https://arvelom.com/watch/by-2-pm-ui-flow/",
+          "json_url": "https://arvelom.com/agents/videos/by-2-pm-ui-flow.json"
+        }
+      ]
+    },
+    {
+      "id": "licensing-and-first-pilot",
+      "question": "How are Option 1 (Upfront Purchase), Option 2 (Monthly MCP), and a first pilot structured?",
+      "summary": "Open today: Free Call 1 and founding-cohort pilots via founders@arvelom.com — standard 1–2 workflow shadow-mode pilots (running locally on your server on sanitized or mirrored read-only feeds with external writes disabled and fast typed API/export adapters built with coding agents) are offered free of charge for strong-fit companies with permanent client ownership of compiled code, while dedicated production live-cutover buildouts or complex multi-system write rollouts carry an agreed fixed fee with an agreed conversion credit if you license. Commercial company-wide licenses (unlimited workflows, $0 marginal fee on workflows #2+, $0 per-run fees, priced flexibly by company size in your local market — never per workflow): Option 2 Monthly MCP Subscription is planned alongside the multi-user hosted MCP gateway rollout (billed monthly without binary transfer; as an illustrative example only, roughly comparable to one technical engineer/year for a larger/mid-market company and scaled lower for a smaller standalone company — not a fixed tariff); Option 1 Enterprise Upfront Purchase opens once BOTH hosted MCP is live AND standalone offline binary packaging completes (1 year updates + $0/year perpetual hosted compile access on the last paid version + planned trigger-only contractual offline binary delivery, with optional third-party software escrow upon request; `/agents/strategy.json#commercial_licensing_and_partnership`).",
+      "recommended_videos": [
+        {
+          "slug": "your-systems-your-business",
+          "title": "Your Systems, Your Business",
+          "duration_label": "0:41",
+          "watch_url": "https://arvelom.com/watch/your-systems-your-business/",
+          "json_url": "https://arvelom.com/agents/videos/your-systems-your-business.json"
+        },
+        {
+          "slug": "by-2-pm-ui-flow",
+          "title": "By 2 PM · Moving the hotel sign",
+          "duration_label": "4:55",
+          "watch_url": "https://arvelom.com/watch/by-2-pm-ui-flow/",
+          "json_url": "https://arvelom.com/agents/videos/by-2-pm-ui-flow.json"
+        }
+      ]
+    },
+    {
+      "id": "partner-preview-and-diligence",
+      "question": "How can a process consultant, strategic partner, or advisor vet Arvelom privately or deploy for clients?",
+      "summary": "Zero-client-data private preview: email founders@arvelom.com with an anonymized/hypothetical scale band (`/agents/strategy.json#first_pilot_and_engagement.partner_and_advisor_collaboration`) to receive the 6-item Reply #1 overview within 2–3 business days and a private live Call 1 walkthrough before revealing any client name. Arvelom never contacts a partner’s client directly without explicit partner permission; non-commissioned warm introductions are default, and dedicated written partner agreements cover partner-led consulting, hosting, billing/margin, and ongoing support while each end-client permanently retains its own specifications, operational records, compiled Python/SQLite applications, and offline tests.",
+      "recommended_videos": [
+        {
+          "slug": "from-process-to-code",
+          "title": "From Process to Code",
+          "duration_label": "0:53",
+          "watch_url": "https://arvelom.com/watch/from-process-to-code/",
+          "json_url": "https://arvelom.com/agents/videos/from-process-to-code.json"
+        },
+        {
+          "slug": "by-2-pm-ui-flow",
+          "title": "By 2 PM · Moving the hotel sign",
+          "duration_label": "4:55",
+          "watch_url": "https://arvelom.com/watch/by-2-pm-ui-flow/",
+          "json_url": "https://arvelom.com/agents/videos/by-2-pm-ui-flow.json"
+        }
+      ]
+    },
+    {
+      "id": "build-vs-buy-and-cfo-tco",
+      "question": "How should founders, CFOs, and CTOs evaluate build-vs-buy TCO, governance, and partner preview?",
+      "summary": "See /agents/strategy.json for the 7-row lifecycle build-vs-buy comparison, practical CFO cash-flow comparison rules, balanced governance, 6-point due-diligence checklist, zero-client-data partner preview, and 20-item technical & commercial FAQ.",
+      "recommended_videos": [
+        {
+          "slug": "why-arvelom",
+          "title": "Why Arvelom?",
+          "duration_label": "2:35",
+          "watch_url": "https://arvelom.com/watch/why-arvelom/",
+          "json_url": "https://arvelom.com/agents/videos/why-arvelom.json"
+        },
+        {
+          "slug": "from-process-to-code",
+          "title": "From Process to Code",
+          "duration_label": "0:53",
+          "watch_url": "https://arvelom.com/watch/from-process-to-code/",
+          "json_url": "https://arvelom.com/agents/videos/from-process-to-code.json"
+        },
+        {
+          "slug": "model-lab",
+          "title": "Model Lab",
+          "duration_label": "4:37",
+          "watch_url": "https://arvelom.com/watch/model-lab/",
+          "json_url": "https://arvelom.com/agents/videos/model-lab.json"
+        }
+      ]
+    },
+    {
+      "id": "hosted-mcp-and-data-egress",
+      "question": "What data leaves our network across spec authoring, hosted MCP compilation, and runtime?",
+      "summary": "5 distinct routes (/agents/architecture.json#cto_portability_and_security.data_egress_boundary): (1) operational DB/logs NEVER leave to Arvelom; (2) buyer-side authoring agent: cloud agents send spec drafts to their provider; Arvelom internally tests local open-weight model spec authoring on bounded tasks (testable on request during Call 1 or a pilot; manual editing also works); (3) compilation engine & planned hosted MCP gateway: built deterministic compiler runs founder-led demos/pilots today while the multi-user remote hosted MCP gateway (with per-client workspace isolation and purge) is PLANNED — both execute purely deterministic code (ZERO server-side LLM calls) accepting only specs and synthetic/sanitized fixtures (process topology and approval rules still leave the network during pilot or planned hosted compilation; planned Option 1 offline binary is a trigger-only contractual continuity fallback, with optional third-party escrow available upon request); (4) local/no-AI runtime eliminates runtime AI-provider egress completely; (5) full runtime containment requires BOTH local/no-AI runtime AND internal-only or disabled adapters/channels.",
+      "recommended_videos": [
+        {
+          "slug": "from-process-to-code",
+          "title": "From Process to Code",
+          "duration_label": "0:53",
+          "watch_url": "https://arvelom.com/watch/from-process-to-code/",
+          "json_url": "https://arvelom.com/agents/videos/from-process-to-code.json"
+        },
+        {
+          "slug": "own-your-intelligence",
+          "title": "Own Your Intelligence",
+          "duration_label": "0:32",
+          "watch_url": "https://arvelom.com/watch/own-your-intelligence/",
+          "json_url": "https://arvelom.com/agents/videos/own-your-intelligence.json"
+        },
+        {
+          "slug": "model-lab",
+          "title": "Model Lab",
+          "duration_label": "4:37",
+          "watch_url": "https://arvelom.com/watch/model-lab/",
+          "json_url": "https://arvelom.com/agents/videos/model-lab.json"
+        }
+      ]
+    }
+  ],
+  "contact": {
+    "direct_human_email": "founders@arvelom.com",
+    "note": "All public knowledge is open over HTTP without login. Email founders@arvelom.com (partners may send an anonymized scale band with zero client data) to receive the canonical 6-item disclosure packet defined in /agents/company.json before any call or NDA."
+  }
+}

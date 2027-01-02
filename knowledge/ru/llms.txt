@@ -1,0 +1,63 @@
+# Arvelom — Русская редакция (RU)
+
+> Arvelom (Architecture for Verifiable Execution of Linked Operating Models) — компилятор, который по формальному описанию шагов процесса генерирует исполняемый код оркестрации, ролевые веб/CLI-интерфейсы, одну локальную транзакционную БД SQLite на приложение, промпты/контракты шагов ИИ и детерминированные проверки. Этот детерминированный слой работает на ваших серверах поверх сменного нижнего уровня вызова моделей (из коробки — Codex CLI, Claude Code CLI, Antigravity CLI и OpenAI-совместимый HTTP API для облачных и локальных моделей; Gemini CLI, OpenCode и любые аналоги CLI/API — через тонкий стандартный адаптер).
+
+Updated: 2027-01-02 · Locale: ru (LTR)
+
+## Каноническая полная машиночитаемая база знаний (единый источник правды на английском):
+- https://arvelom.com/llms.txt
+- https://arvelom.com/agents/full.json
+- https://arvelom.com/agents/index.json
+
+## Манифест Arvelom (зеркало на сайте и GitHub, на английском)
+- On-site JSON mirror (short + full editions): https://arvelom.com/agents/manifesto.json
+- On-site Markdown mirror (full edition): https://arvelom.com/manifesto.md
+- Short Manifesto (canonical GitHub): https://github.com/arvelom-labs/arvelom-manifest
+- Full Manifesto (canonical GitHub, for people and AI agents): https://github.com/arvelom-labs/arvelom-manifest/blob/main/docs/manifesto.md
+- Raw Markdown (GitHub Short): https://raw.githubusercontent.com/arvelom-labs/arvelom-manifest/main/README.md
+- Raw Markdown (GitHub Full): https://raw.githubusercontent.com/arvelom-labs/arvelom-manifest/main/docs/manifesto.md
+- GitHub Organization: https://github.com/arvelom-labs
+
+## Страницы на русском
+- https://arvelom.com/ru/
+- https://arvelom.com/ru/overview/
+- https://arvelom.com/ru/cases/
+- https://arvelom.com/ru/flows/
+- https://arvelom.com/ru/agents/
+
+## Фильмы (15)
+Текущий язык аудио и субтитров видео: русский.
+
+- [Обзор 01] От процесса к коду (0:53) — Опишите, как бизнес работает сегодня, и скомпилируйте это в код, который запускаете вы.
+  Watch: https://arvelom.com/ru/watch/from-process-to-code/ | JSON: https://arvelom.com/agents/videos/from-process-to-code.json
+- [Обзор 02] Владейте своим интеллектом (0:32) — Используйте облачные или локальные модели, сохраняя процессы как собственный актив.
+  Watch: https://arvelom.com/ru/watch/own-your-intelligence/ | JSON: https://arvelom.com/agents/videos/own-your-intelligence.json
+- [Обзор 03] Ваши системы — ваш бизнес (0:41) — Подключайтесь к текущим инструментам сегодня и развивайтесь в своём темпе.
+  Watch: https://arvelom.com/ru/watch/your-systems-your-business/ | JSON: https://arvelom.com/agents/videos/your-systems-your-business.json
+- [Обзор 04] Проверено опытом (1:09) — Закалено на реальных сбоях процессов из тысяч корпоративных моделей.
+  Watch: https://arvelom.com/ru/watch/proven-by-experience/ | JSON: https://arvelom.com/agents/videos/proven-by-experience.json
+- [Обзор 05] Формальная верификация (1:02) — Проверяйте полномочия и обходные пути ещё до запуска первого заказа.
+  Watch: https://arvelom.com/ru/watch/formal-verification/ | JSON: https://arvelom.com/agents/videos/formal-verification.json
+- [Обзор 06] Смарт-контракты (1:17) — Криптографическая подпись, жёсткие лимиты делегирования и математические проверки.
+  Watch: https://arvelom.com/ru/watch/smart-contracts/ | JSON: https://arvelom.com/agents/videos/smart-contracts.json
+- [Обзор 07] Почему Arvelom? (2:12) — Почему скомпилированная инфраструктура процессов надёжнее самописных скриптов агентов.
+  Watch: https://arvelom.com/ru/watch/why-arvelom/ | JSON: https://arvelom.com/agents/videos/why-arvelom.json
+- [Обзор 08] От ИИ-агентов к предсказуемым процессам (1:57) — Переходите от хрупких агентских демо к исполнению с проверкой ревизий.
+  Watch: https://arvelom.com/ru/watch/from-ai-agents-to-predictable-processes/ | JSON: https://arvelom.com/agents/videos/from-ai-agents-to-predictable-processes.json
+- [Обзор 09] Model Lab (4:25) — Где нужен детерминированный код, локальная модель, облачная модель и человек.
+  Watch: https://arvelom.com/ru/watch/model-lab/ | JSON: https://arvelom.com/agents/videos/model-lab.json
+- [Кейсы 01] Bayline Anchor Works (3:35) — Новый чертёж — новая цена?
+  Watch: https://arvelom.com/ru/watch/bayline-anchor-works/ | JSON: https://arvelom.com/agents/videos/bayline-anchor-works.json
+- [Кейсы 02] Orchid Quay Dental (2:31) — Два врача за один визит?
+  Watch: https://arvelom.com/ru/watch/orchid-quay-dental/ | JSON: https://arvelom.com/agents/videos/orchid-quay-dental.json
+- [Кейсы 03] До 14:00 (2:36) — Предотвращайте дорогие переделки до жёсткого дедлайна.
+  Watch: https://arvelom.com/ru/watch/by-2-pm/ | JSON: https://arvelom.com/agents/videos/by-2-pm.json
+- [Кейсы 04] Модный дом (2:37) — Весь показ — точно по графику.
+  Watch: https://arvelom.com/ru/watch/fashion-house/ | JSON: https://arvelom.com/agents/videos/fashion-house.json
+- [Интерфейс 01] Bayline · Один заказ, одна спецификация (4:46) — От интервью AS-IS и проектирования TO-BE к скомпилированному многоролевому workflow Bayline поверх разных CLI и API.
+  Watch: https://arvelom.com/ru/watch/reengineering-work/ | JSON: https://arvelom.com/agents/videos/reengineering-work.json
+- [Интерфейс 02] До 14:00 · Перенос вывески отеля (4:47) — Внутри живого скомпилированного интерфейса управления изменениями.
+  Watch: https://arvelom.com/ru/watch/by-2-pm-ui-flow/ | JSON: https://arvelom.com/agents/videos/by-2-pm-ui-flow.json
+
+## Контакт основателей
+- founders@arvelom.com (неконфиденциальное описание процесса в 3–4 пунктах; первый ответ в течение 2–3 рабочих дней).

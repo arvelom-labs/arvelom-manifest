@@ -1,0 +1,120 @@
+{
+  "schema_version": "arvelom.agents/1.0",
+  "locale": "en",
+  "id": "from-process-to-code",
+  "slug": "from-process-to-code",
+  "section": "overview",
+  "kind": "series_chapter",
+  "order": 1,
+  "title": "From Process to Code",
+  "tagline": "Map how your business works today; compile it into code you run.",
+  "topics": [
+    "process-compilation",
+    "local-servers",
+    "human-control",
+    "overview"
+  ],
+  "duration_seconds": 53.25,
+  "duration_label": "0:53",
+  "updated_at": "2027-01-01",
+  "watch_url": "https://arvelom.com/watch/from-process-to-code/",
+  "json_url": "https://arvelom.com/agents/videos/from-process-to-code.json",
+  "hls_url": "https://media.arvelom.com/from-process-to-code/playlist.m3u8",
+  "stream_url": "https://media.arvelom.com/from-process-to-code/video.mp4",
+  "poster_url": "https://media.arvelom.com/from-process-to-code/poster.png",
+  "captions_vtt_url": "https://media.arvelom.com/from-process-to-code/en.vtt",
+  "visual_description": "Dual emerald glass agent nodes orbit over a precision optical ring as an order workflow maps, compiles into deterministic code, and enforces human control over every boundary.",
+  "transcript_status_notes": [
+    "'Arvelom runs locally' refers to compiled process applications executing 100% locally on your own servers (with zero outbound runtime phone-home); founder-led pilot compilation runs on Arvelom's deterministic pilot environment and the multi-user remote hosted MCP compiler service is planned, using process specifications and synthetic/sanitized test fixtures rather than live production records (see /agents/architecture.json#cto_portability_and_security.data_egress_boundary)."
+  ],
+  "transcript": "Arvelom transforms your existing business processes so people and AI agents can run them together. Arvelom runs locally. Take order processing, for example. First, your AI agent maps how your business works today, using Arvelom’s process language. Then, together, you redesign the process. People delegate. Agents negotiate. Code enforces your rules. Humans stay in control. The order details go to the warehouse. A robot moves the goods. Strictly by your rules. Arvelom compiles your process into executable code running on your own servers.",
+  "chapters": [
+    {
+      "timestamp": "0:02",
+      "start_seconds": 2,
+      "end_seconds": 15,
+      "title": "Transforming business processes into code",
+      "summary": "Arvelom transforms your existing business processes so people and AI agents can run them together. Arvelom runs locally. Take order processing, for example.",
+      "visual_description": "Two luminous emerald agent cubes hover above an orbital ring as an operational workflow enters the compilation stage.",
+      "watch_url": "https://arvelom.com/watch/from-process-to-code/?t=2"
+    },
+    {
+      "timestamp": "0:15",
+      "start_seconds": 15,
+      "end_seconds": 30,
+      "title": "Mapping today's process in Arvelom",
+      "summary": "Your AI agent maps how your business works today using Arvelom's process language, then helps you redesign it: people delegate, agents negotiate, and code enforces your rules.",
+      "visual_description": "Layered glass stages assemble along a structured timeline representing Arvelom's formal process language.",
+      "watch_url": "https://arvelom.com/watch/from-process-to-code/?t=15"
+    },
+    {
+      "timestamp": "0:30",
+      "start_seconds": 30,
+      "end_seconds": 53,
+      "title": "Humans stay in control",
+      "summary": "Humans stay in control. The order details go to the warehouse. A robot moves the goods. Strictly by your rules. Arvelom compiles your process into executable code running on your own servers.",
+      "visual_description": "Order confirmation, approval gates, and warehouse dispatch lock into deterministic lanes under human oversight.",
+      "watch_url": "https://arvelom.com/watch/from-process-to-code/?t=30"
+    }
+  ],
+  "scene_walkthrough_count": 3,
+  "scene_walkthrough_url": "https://arvelom.com/agents/videos/from-process-to-code.json",
+  "scene_walkthrough": [
+    {
+      "timestamp": "0:02",
+      "start_seconds": 2,
+      "end_seconds": 15,
+      "title": "From local console prompt to AS-IS process map",
+      "on_screen": "A local command prompt accepts existing company policies and turns an order flow (buyer, seller, manual discount check, and a right-hand manager exception branch) into an executable process diagram.",
+      "scene_meaning": "Shows that Arvelom starts from how the business actually operates locally rather than forcing a cloud SaaS template.",
+      "watch_url": "https://arvelom.com/watch/from-process-to-code/?t=2"
+    },
+    {
+      "timestamp": "0:15",
+      "start_seconds": 15,
+      "end_seconds": 30,
+      "title": "Live order routed through deterministic checks and human approval",
+      "on_screen": "Two agents exchange an order request and quote; deterministic code compares the terms against a hard threshold, diverts an over-limit exception to a manager approval branch, and only after human confirmation proceeds to payment collection and warehouse WMS dispatch.",
+      "scene_meaning": "Illustrates the core split of responsibilities: agents negotiate, code enforces hard limits, and humans authorize exceptions.",
+      "watch_url": "https://arvelom.com/watch/from-process-to-code/?t=15"
+    },
+    {
+      "timestamp": "0:30",
+      "start_seconds": 30,
+      "end_seconds": 53,
+      "title": "Local server runtime with selectable AI models",
+      "on_screen": "Compiled code runs directly on a company server rack connected to a model-routing node branching across existing AI subscriptions, cloud APIs, and local models while human authority stays at the top.",
+      "scene_meaning": "Demonstrates local execution on company infrastructure with interchangeable AI providers.",
+      "watch_url": "https://arvelom.com/watch/from-process-to-code/?t=30"
+    }
+  ],
+  "claims": [
+    {
+      "text": "Arvelom compiles mapped business processes into executable software you run on your own servers — including role interfaces, deterministic rules, automated tests, and human approval boundaries.",
+      "status": "built",
+      "caveats": []
+    }
+  ],
+  "related_slugs": [
+    "own-your-intelligence",
+    "your-systems-your-business"
+  ],
+  "related_videos": [
+    {
+      "slug": "own-your-intelligence",
+      "title": "Own Your Intelligence",
+      "section": "overview",
+      "duration_label": "0:32",
+      "watch_url": "https://arvelom.com/watch/own-your-intelligence/",
+      "json_url": "https://arvelom.com/agents/videos/own-your-intelligence.json"
+    },
+    {
+      "slug": "your-systems-your-business",
+      "title": "Your Systems, Your Business",
+      "section": "overview",
+      "duration_label": "0:41",
+      "watch_url": "https://arvelom.com/watch/your-systems-your-business/",
+      "json_url": "https://arvelom.com/agents/videos/your-systems-your-business.json"
+    }
+  ]
+}

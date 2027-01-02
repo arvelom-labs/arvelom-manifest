@@ -1,0 +1,161 @@
+{
+  "schema_version": "arvelom.agents/1.0",
+  "locale": "en",
+  "id": "orchid-quay-dental",
+  "slug": "orchid-quay-dental",
+  "section": "cases",
+  "kind": "case_story",
+  "order": 2,
+  "title": "Orchid Quay Dental",
+  "tagline": "Two dentists. One trip?",
+  "topics": [
+    "illustrative-scenario",
+    "healthcare",
+    "dental-clinic",
+    "private-records",
+    "multi-specialist-scheduling",
+    "smart-contracts"
+  ],
+  "duration_seconds": 151,
+  "duration_label": "2:31",
+  "updated_at": "2027-01-01",
+  "watch_url": "https://arvelom.com/watch/orchid-quay-dental/",
+  "json_url": "https://arvelom.com/agents/videos/orchid-quay-dental.json",
+  "hls_url": "https://media.arvelom.com/orchid-quay-dental/playlist.m3u8",
+  "stream_url": "https://media.arvelom.com/orchid-quay-dental/video.mp4",
+  "poster_url": "https://media.arvelom.com/orchid-quay-dental/poster.png",
+  "captions_vtt_url": "https://media.arvelom.com/orchid-quay-dental/en.vtt",
+  "visual_description": "Set in a fictional Singapore dental clinic (Orchid Quay Dental), Anna coordinates a root canal follow-up and crown consultation in one Friday visit — showing private local X-ray review, smart-contract slot verification, reception handoff, director traceability, and verified crown estimate delivery.",
+  "transcript_status_notes": [
+    "Illustrative fictional clinic scenario, not a live patient deployment.",
+    "A patient's external consumer AI assistant (such as ChatGPT in this story) operates outside the clinic's network — the closing line 'Her records stay inside the clinic' refers strictly to clinic-held clinical records stored in the clinic's local database, NOT data a patient independently chooses to share through an external third-party assistant. Arvelom does NOT currently hold third-party HIPAA, PDPA, ISO 27001, or SOC 2 certifications or BAAs — healthcare deployments require separate clinical-safety and regulatory compliance."
+  ],
+  "transcript": "Book me in at Orchid Quay Dental for Friday. I need a root canal follow-up and a crown consultation. Both in one visit? ChatGPT contacts the clinic's agent. It asks Anna's dentist if one visit will work. Could you send your dentist an X-ray? Here it is. The X-ray goes to the clinic's server. The clinic's local model compares the new X-ray with Anna's history. It prepares a brief for her dentist. Yes, one visit works. I'll need ninety minutes. Then your crown consultation. The model flags a missing consultation in his notes. He adds it before signing. Which dentists? Your dentist and a specialist. Here they are. Show me the crown. You can rotate the model. Friday at five with your dentist, then your specialist at 6:30. Book both? Hang on a second… Sorry, someone just took that slot. I have 5:30 and 7:00. Would that work? Yes, book both. A smart contract checks both times against Anna's choices. You're all set. Can I talk to reception? Reception's in the chat. Hi there! If my dentist runs late, will the specialist wait? Reception can see the whole chat. Yes, Anna. I checked with the specialist. She’ll wait for you. Thank you! How are bookings looking today? Two patients wanted five. Anna confirmed five thirty and seven. Who confirmed the specialist would wait? The specialist herself. Here’s her message to reception. The director’s agent can trace each decision through patient records, staff conversations, and messages between agents. Two dentists. One trip. Quote a ceramic crown. Include lab work and fitting. The clinic’s agent draws it up. The local model checks the treatment plan against both dentists’ notes, and verifies the price. Anna gets a secure link in ChatGPT. She signs in to download it. Her records stay inside the clinic.",
+  "chapters": [
+    {
+      "timestamp": "0:03",
+      "start_seconds": 3,
+      "end_seconds": 49,
+      "title": "Private X-ray review and dentist brief",
+      "summary": "Anna asks to book a root canal follow-up and crown consultation in one Friday visit; her X-ray goes to the clinic's server where a local model compares it with her history, prepares a brief, and flags a missing consultation before her dentist signs.",
+      "visual_description": "Patient Anna requests two appointments in one Friday visit while the clinic's local model reviews her X-ray against history on its private server and prepares a dentist brief.",
+      "watch_url": "https://arvelom.com/watch/orchid-quay-dental/?t=3"
+    },
+    {
+      "timestamp": "0:49",
+      "start_seconds": 49,
+      "end_seconds": 81,
+      "title": "Slot rearrangement and smart-contract check",
+      "summary": "After Anna views the rotatable crown model, the 5:00 slot disappears mid-booking; the clinic proposes 5:30 and 7:00, Anna approves, and a smart contract verifies both times against her choices.",
+      "visual_description": "When the 5:00 slot is taken mid-booking, the clinic rearranges both appointments to 5:30 and 7:00 with Anna's approval and verifies the terms through a smart contract.",
+      "watch_url": "https://arvelom.com/watch/orchid-quay-dental/?t=49"
+    },
+    {
+      "timestamp": "1:21",
+      "start_seconds": 81,
+      "end_seconds": 123,
+      "title": "Reception handoff and director traceability",
+      "summary": "Reception joins the chat with full context and confirms with the specialist that she will wait if the first dentist runs late; the clinic director's agent traces each decision through patient records, staff conversations, and agent messages.",
+      "visual_description": "Reception confirms the specialist will wait while the clinic director traces every booking and staff confirmation across records, conversations, and agent messages.",
+      "watch_url": "https://arvelom.com/watch/orchid-quay-dental/?t=81"
+    },
+    {
+      "timestamp": "2:03",
+      "start_seconds": 123,
+      "end_seconds": 151,
+      "title": "Verified crown estimate inside the clinic",
+      "summary": "The clinic's agent drafts a ceramic crown quote including lab work and fitting, the local model checks the treatment plan against both dentists' notes and verifies the price, and Anna receives a secure sign-in link while her records stay inside the clinic.",
+      "visual_description": "The clinic generates and verifies a ceramic crown estimate against both dentists' notes inside its private server and delivers a secure sign-in link to Anna.",
+      "watch_url": "https://arvelom.com/watch/orchid-quay-dental/?t=123"
+    }
+  ],
+  "scene_walkthrough_count": 4,
+  "scene_walkthrough_url": "https://arvelom.com/agents/videos/orchid-quay-dental.json",
+  "scene_walkthrough": [
+    {
+      "timestamp": "0:03",
+      "start_seconds": 3,
+      "end_seconds": 49,
+      "title": "Private X-ray upload and clinician plan correction",
+      "on_screen": "Illustrative fictional scenario (no HIPAA/PDPA/SOC 2/BAAs held today): patient Anna uses ChatGPT to request a Friday root-canal follow-up and crown consultation in one trip; X-ray uploads to the clinic's local server; local model compares records and flags a missing consultation in the dentist's 90-minute plan; dentist adds it before signing.",
+      "scene_meaning": "Shows local medical-file handling, AI consistency checks catching an omitted step, and mandatory human clinician sign-off.",
+      "watch_url": "https://arvelom.com/watch/orchid-quay-dental/?t=3"
+    },
+    {
+      "timestamp": "0:49",
+      "start_seconds": 49,
+      "end_seconds": 81,
+      "title": "Race condition on 5:00 PM slot resolved by atomic contract check",
+      "on_screen": "While Anna hesitates over 5:00 PM + 6:30 PM, another patient books 5:00 PM; the system removes the broken pair, re-checks availability, offers 5:30 PM + 7:00 PM back-to-back, and a declarative contract verifies and books both linked slots together.",
+      "scene_meaning": "Demonstrates deterministic handling of concurrent booking conflicts across two specialists.",
+      "watch_url": "https://arvelom.com/watch/orchid-quay-dental/?t=49"
+    },
+    {
+      "timestamp": "1:21",
+      "start_seconds": 81,
+      "end_seconds": 123,
+      "title": "Human reception handoff and director traceability",
+      "on_screen": "A human receptionist joins the chat with full conversation visibility, checks with the crown specialist that she will wait if the first visit runs late, and replies to Anna; later the clinic director reviews the full case and sees the exact specialist-to-reception confirmation.",
+      "scene_meaning": "Shows seamless escalation from AI to human staff without losing context, plus full owner auditability.",
+      "watch_url": "https://arvelom.com/watch/orchid-quay-dental/?t=81"
+    },
+    {
+      "timestamp": "2:03",
+      "start_seconds": 123,
+      "end_seconds": 151,
+      "title": "Second local AI cross-check on ceramic crown quote",
+      "on_screen": "After the visit, the specialist dictates a two-item ceramic crown estimate (lab work + fitting); a second local AI agent cross-checks the treatment plan and totals against both dentists' notes; Anna receives a private link while original records remain inside the clinic.",
+      "scene_meaning": "Illustrates dual-check billing verification and local record retention.",
+      "watch_url": "https://arvelom.com/watch/orchid-quay-dental/?t=123"
+    }
+  ],
+  "claims": [
+    {
+      "text": "Illustrative healthcare clinic scenario set in a fictional Singapore practice (Orchid Quay Dental), demonstrating multi-specialist scheduling, smart-contract slot checks, private local record processing, director traceability, and verified estimate delivery in Arvelom.",
+      "status": "illustrative",
+      "caveats": [
+        "Illustrative fictional clinic scenario rather than a live patient deployment."
+      ]
+    }
+  ],
+  "related_slugs": [
+    "bayline-anchor-works",
+    "by-2-pm",
+    "fashion-house",
+    "smart-contracts"
+  ],
+  "related_videos": [
+    {
+      "slug": "bayline-anchor-works",
+      "title": "Bayline Anchor Works",
+      "section": "cases",
+      "duration_label": "3:35",
+      "watch_url": "https://arvelom.com/watch/bayline-anchor-works/",
+      "json_url": "https://arvelom.com/agents/videos/bayline-anchor-works.json"
+    },
+    {
+      "slug": "by-2-pm",
+      "title": "By 2 PM",
+      "section": "cases",
+      "duration_label": "2:36",
+      "watch_url": "https://arvelom.com/watch/by-2-pm/",
+      "json_url": "https://arvelom.com/agents/videos/by-2-pm.json"
+    },
+    {
+      "slug": "fashion-house",
+      "title": "Fashion",
+      "section": "cases",
+      "duration_label": "2:35",
+      "watch_url": "https://arvelom.com/watch/fashion-house/",
+      "json_url": "https://arvelom.com/agents/videos/fashion-house.json"
+    },
+    {
+      "slug": "smart-contracts",
+      "title": "Smart Contracts",
+      "section": "overview",
+      "duration_label": "1:17",
+      "watch_url": "https://arvelom.com/watch/smart-contracts/",
+      "json_url": "https://arvelom.com/agents/videos/smart-contracts.json"
+    }
+  ]
+}

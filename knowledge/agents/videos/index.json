@@ -1,0 +1,693 @@
+{
+  "schema_version": "arvelom.agents/1.0",
+  "locale": "en",
+  "available_locales": [
+    "en"
+  ],
+  "updated_at": "2027-01-02",
+  "count": 15,
+  "sections": [
+    "overview",
+    "cases",
+    "flows"
+  ],
+  "videos": [
+    {
+      "id": "from-process-to-code",
+      "slug": "from-process-to-code",
+      "section": "overview",
+      "kind": "series_chapter",
+      "order": 1,
+      "title": "From Process to Code",
+      "tagline": "Map how your business works today; compile it into code you run.",
+      "topics": [
+        "process-compilation",
+        "local-servers",
+        "human-control",
+        "overview"
+      ],
+      "duration_seconds": 53.25,
+      "duration_label": "0:53",
+      "watch_url": "https://arvelom.com/watch/from-process-to-code/",
+      "json_url": "https://arvelom.com/agents/videos/from-process-to-code.json",
+      "chapters": [
+        {
+          "timestamp": "0:02",
+          "start_seconds": 2,
+          "title": "Transforming business processes into code",
+          "watch_url": "https://arvelom.com/watch/from-process-to-code/?t=2"
+        },
+        {
+          "timestamp": "0:15",
+          "start_seconds": 15,
+          "title": "Mapping today's process in Arvelom",
+          "watch_url": "https://arvelom.com/watch/from-process-to-code/?t=15"
+        },
+        {
+          "timestamp": "0:30",
+          "start_seconds": 30,
+          "title": "Humans stay in control",
+          "watch_url": "https://arvelom.com/watch/from-process-to-code/?t=30"
+        }
+      ],
+      "updated_at": "2027-01-01"
+    },
+    {
+      "id": "own-your-intelligence",
+      "slug": "own-your-intelligence",
+      "section": "overview",
+      "kind": "series_chapter",
+      "order": 2,
+      "title": "Own Your Intelligence",
+      "tagline": "Run cloud or local models while keeping your processes as owned assets.",
+      "topics": [
+        "ownership",
+        "ai-provider-portability",
+        "cloud-or-local-models"
+      ],
+      "duration_seconds": 32,
+      "duration_label": "0:32",
+      "watch_url": "https://arvelom.com/watch/own-your-intelligence/",
+      "json_url": "https://arvelom.com/agents/videos/own-your-intelligence.json",
+      "chapters": [
+        {
+          "timestamp": "0:02",
+          "start_seconds": 2,
+          "title": "Connect cloud or local models",
+          "watch_url": "https://arvelom.com/watch/own-your-intelligence/?t=2"
+        },
+        {
+          "timestamp": "0:12",
+          "start_seconds": 12,
+          "title": "Why borrowed intelligence fades",
+          "watch_url": "https://arvelom.com/watch/own-your-intelligence/?t=12"
+        },
+        {
+          "timestamp": "0:21",
+          "start_seconds": 21,
+          "title": "Own your processes and rules",
+          "watch_url": "https://arvelom.com/watch/own-your-intelligence/?t=21"
+        }
+      ],
+      "updated_at": "2027-01-01"
+    },
+    {
+      "id": "your-systems-your-business",
+      "slug": "your-systems-your-business",
+      "section": "overview",
+      "kind": "series_chapter",
+      "order": 3,
+      "title": "Your Systems, Your Business",
+      "tagline": "Plug into existing tools today and evolve at your own pace.",
+      "topics": [
+        "existing-systems",
+        "integrations",
+        "context",
+        "licensing"
+      ],
+      "duration_seconds": 41,
+      "duration_label": "0:41",
+      "watch_url": "https://arvelom.com/watch/your-systems-your-business/",
+      "json_url": "https://arvelom.com/agents/videos/your-systems-your-business.json",
+      "chapters": [
+        {
+          "timestamp": "0:02",
+          "start_seconds": 2,
+          "title": "Plug into existing business systems",
+          "watch_url": "https://arvelom.com/watch/your-systems-your-business/?t=2"
+        },
+        {
+          "timestamp": "0:13",
+          "start_seconds": 13,
+          "title": "Structured context for agents and teams",
+          "watch_url": "https://arvelom.com/watch/your-systems-your-business/?t=13"
+        },
+        {
+          "timestamp": "0:25",
+          "start_seconds": 25,
+          "title": "Recognizing real operational patterns",
+          "watch_url": "https://arvelom.com/watch/your-systems-your-business/?t=25"
+        }
+      ],
+      "updated_at": "2027-01-01"
+    },
+    {
+      "id": "proven-by-experience",
+      "slug": "proven-by-experience",
+      "section": "overview",
+      "kind": "series_chapter",
+      "order": 4,
+      "title": "Proven by Experience",
+      "tagline": "Hardened against real process failure modes from thousands of models.",
+      "topics": [
+        "process-failure-modes",
+        "approval-gates",
+        "budget-control"
+      ],
+      "duration_seconds": 69.25,
+      "duration_label": "1:09",
+      "watch_url": "https://arvelom.com/watch/proven-by-experience/",
+      "json_url": "https://arvelom.com/agents/videos/proven-by-experience.json",
+      "chapters": [
+        {
+          "timestamp": "0:04",
+          "start_seconds": 4,
+          "title": "Two agents miss a rejected budget item",
+          "watch_url": "https://arvelom.com/watch/proven-by-experience/?t=4"
+        },
+        {
+          "timestamp": "0:20",
+          "start_seconds": 20,
+          "title": "Learning from 2,750 process models",
+          "watch_url": "https://arvelom.com/watch/proven-by-experience/?t=20"
+        },
+        {
+          "timestamp": "0:43",
+          "start_seconds": 43,
+          "title": "Checking all four state outcomes",
+          "watch_url": "https://arvelom.com/watch/proven-by-experience/?t=43"
+        }
+      ],
+      "updated_at": "2027-01-01"
+    },
+    {
+      "id": "formal-verification",
+      "slug": "formal-verification",
+      "section": "overview",
+      "kind": "series_chapter",
+      "order": 5,
+      "title": "Formal Verification",
+      "tagline": "Check authority and bypass paths before the first order runs.",
+      "topics": [
+        "formal-verification",
+        "authority-bounds",
+        "proof-reports"
+      ],
+      "duration_seconds": 62.5,
+      "duration_label": "1:02",
+      "watch_url": "https://arvelom.com/watch/formal-verification/",
+      "json_url": "https://arvelom.com/agents/videos/formal-verification.json",
+      "chapters": [
+        {
+          "timestamp": "0:02",
+          "start_seconds": 2,
+          "title": "Negotiating within strict boundaries",
+          "watch_url": "https://arvelom.com/watch/formal-verification/?t=2"
+        },
+        {
+          "timestamp": "0:24",
+          "start_seconds": 24,
+          "title": "Checking process paths before launch",
+          "watch_url": "https://arvelom.com/watch/formal-verification/?t=24"
+        },
+        {
+          "timestamp": "0:43",
+          "start_seconds": 43,
+          "title": "Proof scope and human authority",
+          "watch_url": "https://arvelom.com/watch/formal-verification/?t=43"
+        }
+      ],
+      "updated_at": "2027-01-01"
+    },
+    {
+      "id": "smart-contracts",
+      "slug": "smart-contracts",
+      "section": "overview",
+      "kind": "series_chapter",
+      "order": 6,
+      "title": "Smart Contracts",
+      "tagline": "Cryptographic sign-off, hard delegation limits, and mathematical checks.",
+      "topics": [
+        "smart-contracts",
+        "digital-signatures",
+        "delegation-limits",
+        "fuzzing"
+      ],
+      "duration_seconds": 77.5,
+      "duration_label": "1:17",
+      "watch_url": "https://arvelom.com/watch/smart-contracts/",
+      "json_url": "https://arvelom.com/agents/videos/smart-contracts.json",
+      "chapters": [
+        {
+          "timestamp": "0:02",
+          "start_seconds": 2,
+          "title": "Ambiguity in agent-to-agent requests",
+          "watch_url": "https://arvelom.com/watch/smart-contracts/?t=2"
+        },
+        {
+          "timestamp": "0:25",
+          "start_seconds": 25,
+          "title": "Precision contracts for agent deals",
+          "watch_url": "https://arvelom.com/watch/smart-contracts/?t=25"
+        },
+        {
+          "timestamp": "0:52",
+          "start_seconds": 52,
+          "title": "Catching silent arithmetic defects",
+          "watch_url": "https://arvelom.com/watch/smart-contracts/?t=52"
+        }
+      ],
+      "updated_at": "2027-01-01"
+    },
+    {
+      "id": "why-arvelom",
+      "slug": "why-arvelom",
+      "section": "overview",
+      "kind": "series_chapter",
+      "order": 7,
+      "title": "Why Arvelom?",
+      "tagline": "Why compiled process infrastructure beats ad-hoc agent scripts.",
+      "topics": [
+        "why-not-diy-agents",
+        "backtesting",
+        "edge-cases",
+        "compiler"
+      ],
+      "duration_seconds": 155,
+      "duration_label": "2:35",
+      "watch_url": "https://arvelom.com/watch/why-arvelom/",
+      "json_url": "https://arvelom.com/agents/videos/why-arvelom.json",
+      "chapters": [
+        {
+          "timestamp": "0:01",
+          "start_seconds": 1,
+          "title": "Why prompt-built automation breaks down",
+          "watch_url": "https://arvelom.com/watch/why-arvelom/?t=1"
+        },
+        {
+          "timestamp": "0:34",
+          "start_seconds": 34,
+          "title": "The A/B slash queue-reordering bug",
+          "watch_url": "https://arvelom.com/watch/why-arvelom/?t=34"
+        },
+        {
+          "timestamp": "1:07",
+          "start_seconds": 67,
+          "title": "Spotting duplicate and missing panels",
+          "watch_url": "https://arvelom.com/watch/why-arvelom/?t=67"
+        },
+        {
+          "timestamp": "1:30",
+          "start_seconds": 90,
+          "title": "Lost replies, restarts, and fuzzing",
+          "watch_url": "https://arvelom.com/watch/why-arvelom/?t=90"
+        },
+        {
+          "timestamp": "1:52",
+          "start_seconds": 112,
+          "title": "Testing the checks and compiler output",
+          "watch_url": "https://arvelom.com/watch/why-arvelom/?t=112"
+        }
+      ],
+      "updated_at": "2027-01-01"
+    },
+    {
+      "id": "from-ai-agents-to-predictable-processes",
+      "slug": "from-ai-agents-to-predictable-processes",
+      "section": "overview",
+      "kind": "series_chapter",
+      "order": 8,
+      "title": "From AI Agents to Predictable Processes",
+      "tagline": "Move from fragile agent demos to revision-checked business execution.",
+      "topics": [
+        "deterministic-boundaries",
+        "revision-checks",
+        "receipts"
+      ],
+      "duration_seconds": 117.5,
+      "duration_label": "1:57",
+      "watch_url": "https://arvelom.com/watch/from-ai-agents-to-predictable-processes/",
+      "json_url": "https://arvelom.com/agents/videos/from-ai-agents-to-predictable-processes.json",
+      "chapters": [
+        {
+          "timestamp": "0:01",
+          "start_seconds": 1,
+          "title": "Connecting agents to company systems",
+          "watch_url": "https://arvelom.com/watch/from-ai-agents-to-predictable-processes/?t=1"
+        },
+        {
+          "timestamp": "0:36",
+          "start_seconds": 36,
+          "title": "Catching a drawing revision mismatch",
+          "watch_url": "https://arvelom.com/watch/from-ai-agents-to-predictable-processes/?t=36"
+        },
+        {
+          "timestamp": "1:13",
+          "start_seconds": 73,
+          "title": "Release authorization and receipt check",
+          "watch_url": "https://arvelom.com/watch/from-ai-agents-to-predictable-processes/?t=73"
+        }
+      ],
+      "updated_at": "2027-01-01"
+    },
+    {
+      "id": "model-lab",
+      "slug": "model-lab",
+      "section": "overview",
+      "kind": "series_chapter",
+      "order": 9,
+      "title": "Model Lab",
+      "tagline": "Where deterministic code, local models, cloud models, and humans belong.",
+      "topics": [
+        "model-selection",
+        "code-vs-models",
+        "cost-and-accuracy",
+        "human-approval"
+      ],
+      "duration_seconds": 277.5,
+      "duration_label": "4:37",
+      "watch_url": "https://arvelom.com/watch/model-lab/",
+      "json_url": "https://arvelom.com/agents/videos/model-lab.json",
+      "chapters": [
+        {
+          "timestamp": "0:02",
+          "start_seconds": 2,
+          "title": "Code vs models across operational decisions",
+          "watch_url": "https://arvelom.com/watch/model-lab/?t=2"
+        },
+        {
+          "timestamp": "1:08",
+          "start_seconds": 68,
+          "title": "Payment terms and warehouse receiving tests",
+          "watch_url": "https://arvelom.com/watch/model-lab/?t=68"
+        },
+        {
+          "timestamp": "2:22",
+          "start_seconds": 142,
+          "title": "Code blocking a cross-order claim error",
+          "watch_url": "https://arvelom.com/watch/model-lab/?t=142"
+        },
+        {
+          "timestamp": "3:22",
+          "start_seconds": 202,
+          "title": "Per-task testing on cargo charter flights",
+          "watch_url": "https://arvelom.com/watch/model-lab/?t=202"
+        }
+      ],
+      "updated_at": "2027-01-01"
+    },
+    {
+      "id": "bayline-anchor-works",
+      "slug": "bayline-anchor-works",
+      "section": "cases",
+      "kind": "case_story",
+      "order": 1,
+      "title": "Bayline Anchor Works",
+      "tagline": "New drawing. New price?",
+      "topics": [
+        "illustrative-scenario",
+        "manufacturing",
+        "drawing-revision",
+        "engineering-check",
+        "freight-margin",
+        "audit-trail"
+      ],
+      "duration_seconds": 215,
+      "duration_label": "3:35",
+      "watch_url": "https://arvelom.com/watch/bayline-anchor-works/",
+      "json_url": "https://arvelom.com/agents/videos/bayline-anchor-works.json",
+      "chapters": [
+        {
+          "timestamp": "0:01",
+          "start_seconds": 1,
+          "title": "Quote, shared freight, and signed contract",
+          "watch_url": "https://arvelom.com/watch/bayline-anchor-works/?t=1"
+        },
+        {
+          "timestamp": "1:17",
+          "start_seconds": 77,
+          "title": "Rev B drawing change and engineering check",
+          "watch_url": "https://arvelom.com/watch/bayline-anchor-works/?t=77"
+        },
+        {
+          "timestamp": "2:13",
+          "start_seconds": 133,
+          "title": "Weight, freight margin, and shop release",
+          "watch_url": "https://arvelom.com/watch/bayline-anchor-works/?t=133"
+        },
+        {
+          "timestamp": "3:08",
+          "start_seconds": 188,
+          "title": "Order history and director audit trail",
+          "watch_url": "https://arvelom.com/watch/bayline-anchor-works/?t=188"
+        }
+      ],
+      "updated_at": "2027-01-01"
+    },
+    {
+      "id": "orchid-quay-dental",
+      "slug": "orchid-quay-dental",
+      "section": "cases",
+      "kind": "case_story",
+      "order": 2,
+      "title": "Orchid Quay Dental",
+      "tagline": "Two dentists. One trip?",
+      "topics": [
+        "illustrative-scenario",
+        "healthcare",
+        "dental-clinic",
+        "private-records",
+        "multi-specialist-scheduling",
+        "smart-contracts"
+      ],
+      "duration_seconds": 151,
+      "duration_label": "2:31",
+      "watch_url": "https://arvelom.com/watch/orchid-quay-dental/",
+      "json_url": "https://arvelom.com/agents/videos/orchid-quay-dental.json",
+      "chapters": [
+        {
+          "timestamp": "0:03",
+          "start_seconds": 3,
+          "title": "Private X-ray review and dentist brief",
+          "watch_url": "https://arvelom.com/watch/orchid-quay-dental/?t=3"
+        },
+        {
+          "timestamp": "0:49",
+          "start_seconds": 49,
+          "title": "Slot rearrangement and smart-contract check",
+          "watch_url": "https://arvelom.com/watch/orchid-quay-dental/?t=49"
+        },
+        {
+          "timestamp": "1:21",
+          "start_seconds": 81,
+          "title": "Reception handoff and director traceability",
+          "watch_url": "https://arvelom.com/watch/orchid-quay-dental/?t=81"
+        },
+        {
+          "timestamp": "2:03",
+          "start_seconds": 123,
+          "title": "Verified crown estimate inside the clinic",
+          "watch_url": "https://arvelom.com/watch/orchid-quay-dental/?t=123"
+        }
+      ],
+      "updated_at": "2027-01-01"
+    },
+    {
+      "id": "by-2-pm",
+      "slug": "by-2-pm",
+      "section": "cases",
+      "kind": "case_story",
+      "order": 3,
+      "title": "By 2 PM",
+      "tagline": "Prevent costly rework before a hard cutoff.",
+      "topics": [
+        "illustrative-scenario",
+        "construction",
+        "change-control",
+        "schedule-conflict"
+      ],
+      "duration_seconds": 156.5,
+      "duration_label": "2:36",
+      "watch_url": "https://arvelom.com/watch/by-2-pm/",
+      "json_url": "https://arvelom.com/agents/videos/by-2-pm.json",
+      "chapters": [
+        {
+          "timestamp": "0:04",
+          "start_seconds": 4,
+          "title": "A finish change after initial approval",
+          "watch_url": "https://arvelom.com/watch/by-2-pm/?t=4"
+        },
+        {
+          "timestamp": "0:36",
+          "start_seconds": 36,
+          "title": "Covered bolts and cascading rework",
+          "watch_url": "https://arvelom.com/watch/by-2-pm/?t=36"
+        },
+        {
+          "timestamp": "1:12",
+          "start_seconds": 72,
+          "title": "Flagging conflicts before installation",
+          "watch_url": "https://arvelom.com/watch/by-2-pm/?t=72"
+        },
+        {
+          "timestamp": "1:46",
+          "start_seconds": 106,
+          "title": "Coordinating the hotel sign move",
+          "watch_url": "https://arvelom.com/watch/by-2-pm/?t=106"
+        }
+      ],
+      "updated_at": "2027-01-01"
+    },
+    {
+      "id": "fashion-house",
+      "slug": "fashion-house",
+      "section": "cases",
+      "kind": "case_story",
+      "order": 4,
+      "title": "Fashion",
+      "tagline": "Keep the whole show on schedule.",
+      "topics": [
+        "illustrative-scenario",
+        "fashion",
+        "supplier-portal",
+        "quality-verification"
+      ],
+      "duration_seconds": 155.5,
+      "duration_label": "2:35",
+      "watch_url": "https://arvelom.com/watch/fashion-house/",
+      "json_url": "https://arvelom.com/agents/videos/fashion-house.json",
+      "chapters": [
+        {
+          "timestamp": "0:02",
+          "start_seconds": 2,
+          "title": "Five costly repeats of the same mix-up",
+          "watch_url": "https://arvelom.com/watch/fashion-house/?t=2"
+        },
+        {
+          "timestamp": "0:43",
+          "start_seconds": 43,
+          "title": "Daylight sample verification",
+          "watch_url": "https://arvelom.com/watch/fashion-house/?t=43"
+        },
+        {
+          "timestamp": "1:15",
+          "start_seconds": 75,
+          "title": "Stopping freight and rework waste",
+          "watch_url": "https://arvelom.com/watch/fashion-house/?t=75"
+        },
+        {
+          "timestamp": "1:51",
+          "start_seconds": 111,
+          "title": "Director approval with complete evidence",
+          "watch_url": "https://arvelom.com/watch/fashion-house/?t=111"
+        }
+      ],
+      "updated_at": "2027-01-01"
+    },
+    {
+      "id": "reengineering-work",
+      "slug": "reengineering-work",
+      "section": "flows",
+      "kind": "ui_walkthrough",
+      "order": 1,
+      "title": "Bayline · One order, one specification",
+      "tagline": "From AS-IS interview and TO-BE design to a compiled multi-role Bayline workflow across different CLIs and APIs.",
+      "topics": [
+        "ui-walkthrough",
+        "synthetic-reference",
+        "manufacturing",
+        "as-is-to-be",
+        "two-layer-architecture",
+        "custom-tool-adapter",
+        "audit-trail",
+        "digital-signatures"
+      ],
+      "duration_seconds": 286,
+      "duration_label": "4:46",
+      "watch_url": "https://arvelom.com/watch/reengineering-work/",
+      "json_url": "https://arvelom.com/agents/videos/reengineering-work.json",
+      "chapters": [
+        {
+          "timestamp": "0:00",
+          "start_seconds": 0,
+          "title": "The original order process",
+          "watch_url": "https://arvelom.com/watch/reengineering-work/?t=0"
+        },
+        {
+          "timestamp": "0:54",
+          "start_seconds": 54,
+          "title": "From the current workflow to an AI-native process",
+          "watch_url": "https://arvelom.com/watch/reengineering-work/?t=54"
+        },
+        {
+          "timestamp": "1:36",
+          "start_seconds": 96,
+          "title": "What Arvelom generates",
+          "watch_url": "https://arvelom.com/watch/reengineering-work/?t=96"
+        },
+        {
+          "timestamp": "2:07",
+          "start_seconds": 127,
+          "title": "A quote and payment",
+          "watch_url": "https://arvelom.com/watch/reengineering-work/?t=127"
+        },
+        {
+          "timestamp": "2:59",
+          "start_seconds": 179,
+          "title": "A revised drawing",
+          "watch_url": "https://arvelom.com/watch/reengineering-work/?t=179"
+        },
+        {
+          "timestamp": "3:49",
+          "start_seconds": 229,
+          "title": "Engineering review and release",
+          "watch_url": "https://arvelom.com/watch/reengineering-work/?t=229"
+        }
+      ],
+      "updated_at": "2027-01-01"
+    },
+    {
+      "id": "by-2-pm-ui-flow",
+      "slug": "by-2-pm-ui-flow",
+      "section": "flows",
+      "kind": "ui_walkthrough",
+      "order": 2,
+      "title": "By 2 PM · Moving the hotel sign",
+      "tagline": "Inside the live compiled change-control interface.",
+      "topics": [
+        "live-ui-walkthrough",
+        "synthetic-reference",
+        "change-control",
+        "agent-negotiation",
+        "digital-signatures"
+      ],
+      "duration_seconds": 295,
+      "duration_label": "4:55",
+      "watch_url": "https://arvelom.com/watch/by-2-pm-ui-flow/",
+      "json_url": "https://arvelom.com/agents/videos/by-2-pm-ui-flow.json",
+      "chapters": [
+        {
+          "timestamp": "0:02",
+          "start_seconds": 2,
+          "title": "Client request and backtested conflict check",
+          "watch_url": "https://arvelom.com/watch/by-2-pm-ui-flow/?t=2"
+        },
+        {
+          "timestamp": "1:35",
+          "start_seconds": 95,
+          "title": "Agent negotiation and first smart contract",
+          "watch_url": "https://arvelom.com/watch/by-2-pm-ui-flow/?t=95"
+        },
+        {
+          "timestamp": "2:28",
+          "start_seconds": 148,
+          "title": "Sign geometry contract and manager visibility",
+          "watch_url": "https://arvelom.com/watch/by-2-pm-ui-flow/?t=148"
+        },
+        {
+          "timestamp": "3:14",
+          "start_seconds": 194,
+          "title": "Design approval, release, and 1:47 receipt",
+          "watch_url": "https://arvelom.com/watch/by-2-pm-ui-flow/?t=194"
+        },
+        {
+          "timestamp": "3:46",
+          "start_seconds": 226,
+          "title": "Client confirmation and full process map",
+          "watch_url": "https://arvelom.com/watch/by-2-pm-ui-flow/?t=226"
+        }
+      ],
+      "updated_at": "2027-01-01"
+    }
+  ]
+}

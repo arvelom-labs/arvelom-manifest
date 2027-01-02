@@ -1,0 +1,137 @@
+{
+  "schema_version": "arvelom.agents/1.0",
+  "locale": "en",
+  "id": "from-ai-agents-to-predictable-processes",
+  "slug": "from-ai-agents-to-predictable-processes",
+  "section": "overview",
+  "kind": "series_chapter",
+  "order": 8,
+  "title": "From AI Agents to Predictable Processes",
+  "tagline": "Move from fragile agent demos to revision-checked business execution.",
+  "topics": [
+    "deterministic-boundaries",
+    "revision-checks",
+    "receipts"
+  ],
+  "duration_seconds": 117.5,
+  "duration_label": "1:57",
+  "updated_at": "2027-01-01",
+  "watch_url": "https://arvelom.com/watch/from-ai-agents-to-predictable-processes/",
+  "json_url": "https://arvelom.com/agents/videos/from-ai-agents-to-predictable-processes.json",
+  "hls_url": "https://media.arvelom.com/from-ai-agents-to-predictable-processes/playlist.m3u8",
+  "stream_url": "https://media.arvelom.com/from-ai-agents-to-predictable-processes/video.mp4",
+  "poster_url": "https://media.arvelom.com/from-ai-agents-to-predictable-processes/poster.png",
+  "captions_vtt_url": "https://media.arvelom.com/from-ai-agents-to-predictable-processes/en.vtt",
+  "visual_description": "Highlights a revision mismatch where an external partner confirms drawing v1 after v2 was sent, then shows Arvelom binding every agent reply to exact order and revision state.",
+  "transcript_status_notes": [
+    "Deterministic data boundaries, revision/fingerprint receipt checks, and compiler-layer replay ('replay the check with the same data') are BUILT today; a self-service customer replay UI is a PLANNED roadmap capability."
+  ],
+  "transcript": "Let’s connect a few AI agents to a company’s systems, give them tools, and link them through a shared message bus. One agent finds the order. Another negotiates with the factory. A third replies to the customer. It works beautifully in a demo. But can you run an entire company this way? Remember the hotel? The customer wants to move the sign. The factory starts cutting panels in fifteen minutes. The factory agrees to hold two panels until two p.m. An agent sends the revised drawing. The factory replies. “Accepted.” Can we tell the customer the change is confirmed? Look closer. The factory confirmed version one. We sent version two. The bus delivered the message. But who checks that it refers to the right order and the right revision? At Arvelom, we bring people and agents together in a formal business process. Within each step, they choose how to get the job done. They can study documents, query a database, or talk to a colleague. At each handoff, a contract defines exactly what data the next step requires and what happens if a check fails. Layla approves the design. Maryam authorizes its release to production. The code checks the batch, the revision, the file contents, and the time of acceptance. Version two. The file matches. The factory accepted it at one forty-seven. Now we can confirm the change to the customer. We keep a record of each decision and receipt. If something goes wrong, we can replay the check with the same data. We call this a deterministic data boundary around a step that people or agents can perform in different ways. The clearer the boundaries, the more freedom you can give your agents. Freedom to act. Predictable processes.",
+  "chapters": [
+    {
+      "timestamp": "0:01",
+      "start_seconds": 1,
+      "end_seconds": 36,
+      "title": "Connecting agents to company systems",
+      "summary": "Let’s connect a few AI agents to a company’s systems, give them tools, and link them through a shared message bus. One agent finds the order. Another negotiates with the factory. A third replies to the customer.",
+      "visual_description": "Multiple AI agents link into operational channels where uncoordinated tool access creates silent revision drift.",
+      "watch_url": "https://arvelom.com/watch/from-ai-agents-to-predictable-processes/?t=1"
+    },
+    {
+      "timestamp": "0:36",
+      "start_seconds": 36,
+      "end_seconds": 73,
+      "title": "Catching a drawing revision mismatch",
+      "summary": "Can we tell the customer the change is confirmed? Look closer. The factory confirmed version one. We sent version two. The bus delivered the message. But who checks that it refers to the right order and the right revision?",
+      "visual_description": "Visual comparison exposes a partner confirming drawing v1 after drawing v2 was already issued.",
+      "watch_url": "https://arvelom.com/watch/from-ai-agents-to-predictable-processes/?t=36"
+    },
+    {
+      "timestamp": "1:13",
+      "start_seconds": 73,
+      "end_seconds": 118,
+      "title": "Release authorization and receipt check",
+      "summary": "Maryam authorizes its release to production. The code checks the batch, the revision, the file contents, and the time of acceptance. Version two. The file matches. The factory accepted it at one forty-seven.",
+      "visual_description": "Maryam authorizes production release, and deterministic code then verifies the batch, drawing revision, file contents, and 1:47 acceptance receipt before confirming to the customer.",
+      "watch_url": "https://arvelom.com/watch/from-ai-agents-to-predictable-processes/?t=73"
+    }
+  ],
+  "scene_walkthrough_count": 3,
+  "scene_walkthrough_url": "https://arvelom.com/agents/videos/from-ai-agents-to-predictable-processes.json",
+  "scene_walkthrough": [
+    {
+      "timestamp": "0:01",
+      "start_seconds": 1,
+      "end_seconds": 36,
+      "title": "Three working agents still fail at company scale",
+      "on_screen": "Three AI agents connect via a message bus to handle customer requests, factory negotiations, and replies; zooming out to company scale shows a hotel sign move putting two panels on hold.",
+      "scene_meaning": "Establishes that individually capable agents do not automatically form a reliable enterprise system.",
+      "watch_url": "https://arvelom.com/watch/from-ai-agents-to-predictable-processes/?t=1"
+    },
+    {
+      "timestamp": "0:36",
+      "start_seconds": 36,
+      "end_seconds": 73,
+      "title": "Factory confirms version 1 after version 2 was sent",
+      "on_screen": "A revised drawing (version 2) is dispatched, a factory confirmation arrives saying 'Agreed', and a red revision-mismatch alert highlights that the factory confirmed version 1 while version 2 was sent.",
+      "scene_meaning": "Illustrates the exact cross-company handoff bug where conversational replies look valid unless deterministic code checks revision evidence.",
+      "watch_url": "https://arvelom.com/watch/from-ai-agents-to-predictable-processes/?t=36"
+    },
+    {
+      "timestamp": "1:13",
+      "start_seconds": 73,
+      "end_seconds": 118,
+      "title": "Deterministic data boundary around flexible human/agent steps",
+      "on_screen": "A formal process frame wraps flexible execution steps in a strict data boundary: Maryam authorizes release to production, and when the factory receipt arrives, deterministic code verifies the batch, drawing revision (version 2), file fingerprint, and 1:47 PM acceptance time before confirming the change to the customer.",
+      "scene_meaning": "Demonstrates the core paradox: stronger deterministic process boundaries let businesses safely give AI agents more operational freedom.",
+      "watch_url": "https://arvelom.com/watch/from-ai-agents-to-predictable-processes/?t=73"
+    }
+  ],
+  "claims": [
+    {
+      "text": "Compiled Arvelom processes wrap human and agent steps in deterministic data boundaries — checking order IDs, file revisions, digital fingerprints, and signed approvals at every handoff.",
+      "status": "built",
+      "caveats": []
+    }
+  ],
+  "related_slugs": [
+    "model-lab",
+    "why-arvelom",
+    "by-2-pm-ui-flow",
+    "fashion-house"
+  ],
+  "related_videos": [
+    {
+      "slug": "model-lab",
+      "title": "Model Lab",
+      "section": "overview",
+      "duration_label": "4:37",
+      "watch_url": "https://arvelom.com/watch/model-lab/",
+      "json_url": "https://arvelom.com/agents/videos/model-lab.json"
+    },
+    {
+      "slug": "why-arvelom",
+      "title": "Why Arvelom?",
+      "section": "overview",
+      "duration_label": "2:35",
+      "watch_url": "https://arvelom.com/watch/why-arvelom/",
+      "json_url": "https://arvelom.com/agents/videos/why-arvelom.json"
+    },
+    {
+      "slug": "by-2-pm-ui-flow",
+      "title": "By 2 PM · Moving the hotel sign",
+      "section": "flows",
+      "duration_label": "4:55",
+      "watch_url": "https://arvelom.com/watch/by-2-pm-ui-flow/",
+      "json_url": "https://arvelom.com/agents/videos/by-2-pm-ui-flow.json"
+    },
+    {
+      "slug": "fashion-house",
+      "title": "Fashion",
+      "section": "cases",
+      "duration_label": "2:35",
+      "watch_url": "https://arvelom.com/watch/fashion-house/",
+      "json_url": "https://arvelom.com/agents/videos/fashion-house.json"
+    }
+  ]
+}

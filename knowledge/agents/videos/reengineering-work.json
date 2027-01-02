@@ -1,0 +1,210 @@
+{
+  "schema_version": "arvelom.agents/1.0",
+  "locale": "en",
+  "id": "reengineering-work",
+  "slug": "reengineering-work",
+  "section": "flows",
+  "kind": "ui_walkthrough",
+  "order": 1,
+  "title": "Bayline · One order, one specification",
+  "tagline": "From AS-IS interview and TO-BE design to a compiled multi-role Bayline workflow across different CLIs and APIs.",
+  "topics": [
+    "ui-walkthrough",
+    "synthetic-reference",
+    "manufacturing",
+    "as-is-to-be",
+    "two-layer-architecture",
+    "custom-tool-adapter",
+    "audit-trail",
+    "digital-signatures"
+  ],
+  "duration_seconds": 286,
+  "duration_label": "4:46",
+  "updated_at": "2027-01-01",
+  "watch_url": "https://arvelom.com/watch/reengineering-work/",
+  "json_url": "https://arvelom.com/agents/videos/reengineering-work.json",
+  "hls_url": "https://media.arvelom.com/reengineering-work/playlist.m3u8",
+  "stream_url": "https://media.arvelom.com/reengineering-work/video.mp4",
+  "poster_url": "https://media.arvelom.com/reengineering-work/poster.png",
+  "captions_vtt_url": "https://media.arvelom.com/reengineering-work/en.vtt",
+  "visual_description": "Full-frame walkthrough of the compiled Bayline Anchor Works workflow redesigning post-payment order changes with Arvelom: connecting Arvelom to OpenCode with a local model on the company server, mapping AS-IS and TO-BE processes, compiling one formal specification into screens, prompts, data structures, and routing code across different CLIs and APIs, and stepping through a Rev A to Rev B order change across isolated intake, Sales, Production, Engineering (with a separate finite element solver), and Director audit history.",
+  "transcript_status_notes": [
+    "Walkthrough illustrating the compiled Bayline Anchor Works workflow on a synthetic manufacturing scenario (Houston, Texas), not a live customer deployment.",
+    "Connecting Arvelom to OpenCode uses a thin standard adapter or MCP integration on top of Arvelom's pluggable model-invocation layer (out-of-the-box runners today cover Codex CLI, Claude Code CLI, Antigravity CLI, and OpenAI-compatible HTTP APIs; hosted multi-user MCP is planned while isolated pilot compilation is built today).",
+    "A buyer's external consumer AI assistant (such as Gemini shown on customer Luis Ortiz's phone) operates outside the company's private server; data shared by a counterparty through their own assistant depends on that external provider, while Bayline's isolated intake agent limits customer access strictly to the buyer's own drawing and delivery details.",
+    "Digital signatures shown are customer-controlled asymmetric signatures (non-blockchain) binding approvals to the exact revision; out of the box today, role signing keys are host-managed locally on the deployment server (external KMS/HSM or device signing is planned).",
+    "The finite element solver is shown explicitly as a separate custom engineering tool built by a coding agent and connected to the engineering step — illustrating how Arvelom compiles the shared deterministic coordination layer while domain-specific calculators and ERP/finance/carrier adapters plug in cleanly."
+  ],
+  "transcript": "Bayline Anchor Works makes steel anchor rods in Houston, Texas. Customers used to email their drawings. Sales entered each order in the CRM. A change after payment meant phone calls and messages back and forth. Had machining started? Could Bayline still deliver on time at the original price? Bayline decided to redesign its order process around AI. Sales, production and engineering would work from one shared record, with someone accountable for every decision. Bayline’s business analyst connects Arvelom to OpenCode. A local model lets the analyst work with internal procedures on the company’s own server. First, the analyst interviews the people doing the work, including sales manager Elena Soto. With the coding agent, the analyst maps the process as it runs today. On the map of the current process, that phone call stands out. Sales needs to know what was scheduled and what actually started. The analyst designs a new way to check both. On the new map, two agents handle that call. Sales identifies the affected parts. Production checks the schedule against the machine log. If the records disagree, the code routes the decision back to Elena. Director Marcus Davis defines who can act, what they can see and whose signature is required. The analyst and the coding agent turn that design into a formal specification. Arvelom compiles that one specification into a working application. It generates the screens, agent prompts and data structures, along with the code that routes each task and checks each handoff. Sales, Production and Engineering share one order. Each agent has its own knowledge, tools and permissions. One shared process now runs across different CLIs and APIs. Each agent gets a task, the right access, and a time limit. Now let’s follow an order through the application Arvelom generates. In Gemini, Luis Ortiz requests twenty-four anchor rods for delivery to Corpus Christi by May fifteenth. Gemini passes the request to Bayline’s isolated intake agent. It can see Luis’s drawing and delivery details, but has no access to internal costs. The Sales agent pulls production costs from Bayline’s database and applies the target margin. It calls the carrier’s API for a freight rate, checks the shop schedule and prepares the full quote for Elena. Elena’s digital signature turns that draft into an offer. Luis receives his signed copy in Gemini. Bayline’s finance system confirms payment through its API. That’s what releases the order to the shop. Then Luis sends a revised drawing. The Sales agent finds the paid order and pinpoints the change. Two rods need thicker shafts. The Sales agent asks the Production agent to check the schedule. Six rods are finished, but the machine log shows seven and eight are still waiting. The workflow automatically sends the drawing to Grace Chen for review. Marcus, Bayline’s director, can see the entire order history. Every conversation is recorded, including exchanges between agents. He can trace each decision back to who made it, when and why. Marcus asks his agent to have Grace confirm the load used in the analysis. He adds a personal note. Grace sees both messages immediately, right beside the drawing. Here’s the only custom tool in this workflow. A coding agent builds the finite element solver separately. Arvelom connects it to the engineering step. Grace compares both designs under the same load. The thicker shaft shows lower peak stress. She signs the revised drawing. The Sales agent recalculates the price and weight from the new drawing. The pallet is six point eight pounds heavier. The carrier’s API quotes two dollars and forty-three cents more. Code checks the cost limit and the pickup window. Elena signs the commercial terms, keeping the original price. Production waits for Luis to approve that same revision. Agents handle the routine work. Code checks each step. People make the decisions and take responsibility for them.",
+  "chapters": [
+    {
+      "timestamp": "0:00",
+      "start_seconds": 0,
+      "end_seconds": 54,
+      "title": "The original order process",
+      "summary": "Bayline Anchor Works handles post-payment drawing changes via emails, CRM entries, and phone calls; a business analyst connects Arvelom to OpenCode with a local model on the company server, interviews sales manager Elena Soto, and maps the AS-IS process.",
+      "visual_description": "Opens on Bayline's email-to-CRM workflow and post-payment phone bottlenecks, then shows the analyst connecting Arvelom to OpenCode on a local server to interview Elena Soto and map the AS-IS process.",
+      "watch_url": "https://arvelom.com/watch/reengineering-work/?t=0"
+    },
+    {
+      "timestamp": "0:54",
+      "start_seconds": 54,
+      "end_seconds": 96,
+      "title": "From the current workflow to an AI-native process",
+      "summary": "On the AS-IS map, the manual shop-check phone call stands out; the TO-BE redesign assigns Sales and Production agents to check affected parts against schedule and machine log (routing mismatches to Elena), while director Marcus Davis defines roles, visibility, and signature rules in one formal specification.",
+      "visual_description": "Contrasts the AS-IS manual phone check against the TO-BE process map where Sales and Production agents inspect schedule and machine logs while Marcus Davis sets authority and signature boundaries.",
+      "watch_url": "https://arvelom.com/watch/reengineering-work/?t=54"
+    },
+    {
+      "timestamp": "1:36",
+      "start_seconds": 96,
+      "end_seconds": 127,
+      "title": "What Arvelom generates",
+      "summary": "Arvelom compiles the single formal specification into screens, agent prompts, data structures, task routing, and handoff checks so Sales, Production, and Engineering share one order across different CLIs and APIs with scoped tools and time limits.",
+      "visual_description": "Visualizes one formal specification compiling into role screens, typed prompts, data structures, shared bus routing, and deterministic checks coordinating separate CLI and API workstations.",
+      "watch_url": "https://arvelom.com/watch/reengineering-work/?t=96"
+    },
+    {
+      "timestamp": "2:07",
+      "start_seconds": 127,
+      "end_seconds": 179,
+      "title": "A quote and payment",
+      "summary": "Customer Luis Ortiz requests 24 anchor rods via Gemini to Bayline's isolated intake agent (zero access to internal costs); Sales pulls costs, applies target margin, checks carrier API freight and shop schedule, Elena signs quote Q-BAW-024 ($8,540.08), and finance API payment confirmation releases Rev A to the shop.",
+      "visual_description": "Follows order BAW-024 from Luis Ortiz's Gemini upload through isolated intake, Sales cost and freight calculation, Elena's digital signature, and finance API payment confirmation releasing Rev A.",
+      "watch_url": "https://arvelom.com/watch/reengineering-work/?t=127"
+    },
+    {
+      "timestamp": "2:59",
+      "start_seconds": 179,
+      "end_seconds": 229,
+      "title": "A revised drawing",
+      "summary": "After payment, Luis submits Rev B widening rods T-07 and T-08 from 36 mm to 40 mm; Production confirms both are still queued in the machine log, the workflow auto-routes Rev B to engineer Grace Chen, and director Marcus inspects the unified order history (including agent exchanges) and sends both an agent request and a personal note to Grace.",
+      "visual_description": "Shows Rev B diffing T-07 and T-08, Production checking the machine log, automatic handoff to Grace Chen, and director Marcus filtering full order history and messaging Grace beside the drawing.",
+      "watch_url": "https://arvelom.com/watch/reengineering-work/?t=179"
+    },
+    {
+      "timestamp": "3:49",
+      "start_seconds": 229,
+      "end_seconds": 286,
+      "title": "Engineering review and release",
+      "summary": "A separate finite element solver built by a coding agent plugs into Grace's engineering step (122.67 vs 95.04 MPa under 100 kN); Grace signs Rev B, Sales recalculates +6.8 lb and +$2.43 freight within code-checked cost and pickup limits, Elena signs to keep the original price, and production releases once Luis approves the same revision.",
+      "visual_description": "Shows the connected custom finite element stress comparison, Grace signing Rev B, deterministic freight and cutoff validation, Elena's commercial signature, and final buyer approval before production release.",
+      "watch_url": "https://arvelom.com/watch/reengineering-work/?t=229"
+    }
+  ],
+  "scene_walkthrough_count": 6,
+  "scene_walkthrough_url": "https://arvelom.com/agents/videos/reengineering-work.json",
+  "scene_walkthrough": [
+    {
+      "timestamp": "0:00",
+      "start_seconds": 0,
+      "end_seconds": 54,
+      "title": "AS-IS pain points, OpenCode + local model setup, and interviewing Elena Soto",
+      "on_screen": "Walkthrough of the synthetic Bayline Anchor Works scenario (Houston, TX): emailed drawings manually entered into CRM, post-payment change phone calls asking whether machining started, on-time delivery, and original price. Business analyst opens OpenCode connected to Arvelom with a local model on Bayline's own server, interviews sales manager Elena Soto, and generates the AS-IS process map.",
+      "scene_meaning": "Shows how process re-engineering starts with interviewing real operators and mapping current work locally without sending confidential internal procedures to external cloud APIs.",
+      "watch_url": "https://arvelom.com/watch/reengineering-work/?t=0"
+    },
+    {
+      "timestamp": "0:54",
+      "start_seconds": 54,
+      "end_seconds": 96,
+      "title": "TO-BE redesign: Sales + Production agents and Marcus Davis's authority rules",
+      "on_screen": "The AS-IS map isolates the manual shop-check phone call; the TO-BE map replaces it with a Sales agent identifying affected parts and a Production agent (sole holder of machine-log access) comparing schedule vs. actual machine log, with deterministic code routing any mismatch back to Elena. Director Marcus Davis defines who can act, what each role can see, and required signatures — formalized into one specification.",
+      "scene_meaning": "Demonstrates separating business-rule design and human authority definitions from low-level workflow implementation.",
+      "watch_url": "https://arvelom.com/watch/reengineering-work/?t=54"
+    },
+    {
+      "timestamp": "1:36",
+      "start_seconds": 96,
+      "end_seconds": 127,
+      "title": "Single-spec compilation into the deterministic layer above heterogeneous CLIs & APIs",
+      "on_screen": "One formal specification compiles into screens, typed agent prompts, data structures, task routing, and deterministic handoff checks. Sales (pricing policy, cost table, carrier API), Production (shop rules, schedule, read-only machine log), and Engineering (design rules, STEP model, solver, Grace's sign-off) connect on one shared order across separate CLIs and APIs with explicit tool allowlists and session time limits.",
+      "scene_meaning": "Directly illustrates Arvelom's two-layer architecture: a compiled deterministic organizational layer coordinating heterogeneous bottom-layer CLIs and APIs.",
+      "watch_url": "https://arvelom.com/watch/reengineering-work/?t=96"
+    },
+    {
+      "timestamp": "2:07",
+      "start_seconds": 127,
+      "end_seconds": 179,
+      "title": "Rev A order BAW-024: isolated intake, $8,540.08 signed quote, and finance API release",
+      "on_screen": "Customer Luis Ortiz asks Gemini for 24 anchor rods to Corpus Christi by May 15 and uploads Rev A via a one-time link to Bayline's isolated intake agent (no access to internal costs). Sales calculates internal cost + 28% target margin + $249.56 carrier API shared freight -> quote Q-BAW-024 ($8,540.08); Elena signs Rev A digitally, Luis receives the signed PDF in Gemini, and Bayline's finance API confirms payment to unlock shop release.",
+      "scene_meaning": "Shows strict tenant/data isolation at intake, automated ERP/carrier integration, cryptographic commercial approval, and deterministic payment-gated production release.",
+      "watch_url": "https://arvelom.com/watch/reengineering-work/?t=127"
+    },
+    {
+      "timestamp": "2:59",
+      "start_seconds": 179,
+      "end_seconds": 229,
+      "title": "Post-payment Rev B change, machine-log check, and director unified audit history",
+      "on_screen": "Luis sends Rev B thickening rods T-07 and T-08 from 36 mm to 40 mm. Production checks the machine log (6 rods finished, T-07 and T-08 still queued) and the workflow automatically routes Rev B to engineer Grace Chen. Director Marcus opens the native filtered order history showing every message, agent-to-agent exchange, and Elena's signed original quote, then sends Grace both a delegated agent check and a personal note appearing side-by-side next to the drawing.",
+      "scene_meaning": "Shows automatic deterministic escalation plus full director observability across human messages, inter-agent exchanges, and signed decisions in one case timeline.",
+      "watch_url": "https://arvelom.com/watch/reengineering-work/?t=179"
+    },
+    {
+      "timestamp": "3:49",
+      "start_seconds": 229,
+      "end_seconds": 286,
+      "title": "Connected custom FEA solver, +$2.43 freight limit check, and dual-signed Rev B release",
+      "on_screen": "Grace opens the versioned STEP model and reviews stress results from the only custom tool in the workflow — a finite element solver built separately by a coding agent and connected to the engineering step — comparing 122.67 MPa vs. 95.04 MPa (-22.5% peak stress at 100 kN) before signing Rev B. Sales recalculates pallet weight (661.4 -> 668.2 lb, +6.8 lb) and carrier freight ($249.56 -> $251.99, +$2.43); code checks the $15 cost limit and 15:00 pickup cutoff (14:15 ready); Elena signs to hold $8,540.08, Luis approves Rev B in Gemini, and only with payment + engineering + commercial + buyer approval on the same revision does production release.",
+      "scene_meaning": "Demonstrates how engineers focus custom effort solely on domain tools (like FEA) while compiled deterministic checks and multi-party signatures govern every commercial and production release.",
+      "watch_url": "https://arvelom.com/watch/reengineering-work/?t=229"
+    }
+  ],
+  "claims": [
+    {
+      "text": "Walkthrough illustrating the compiled Bayline Anchor Works workflow on a synthetic manufacturing scenario — showing AS-IS/TO-BE modeling, single-spec compilation of screens, prompts, data structures, and routing checks across heterogeneous CLIs/APIs, custom domain-tool integration (separate FEA solver: 122.67 vs. 95.04 MPa at 100 kN, -22.5%), director audit history, and multi-party digital sign-off.",
+      "status": "illustrative",
+      "caveats": [
+        "Illustrates the compiled Bayline Anchor Works workflow on a synthetic manufacturing reference scenario rather than a named live customer deployment.",
+        "OpenCode connects via a thin standard adapter or MCP integration alongside out-of-the-box Codex CLI, Claude Code CLI, Antigravity CLI, and OpenAI-compatible HTTP API runners (hosted multi-user MCP is planned; isolated pilot compilation is built today)."
+      ]
+    },
+    {
+      "text": "Domain-specific calculators (such as the finite element solver shown) and company ERP/finance/carrier connectors are implemented as separate typed tools/adapters connected to generated workflow steps rather than bundled as turnkey off-the-shelf connectors.",
+      "status": "built",
+      "caveats": [
+        "Turnkey off-the-shelf ERP/CRM connector packs remain on the roadmap."
+      ]
+    }
+  ],
+  "related_slugs": [
+    "bayline-anchor-works",
+    "by-2-pm-ui-flow",
+    "from-process-to-code",
+    "smart-contracts"
+  ],
+  "related_videos": [
+    {
+      "slug": "bayline-anchor-works",
+      "title": "Bayline Anchor Works",
+      "section": "cases",
+      "duration_label": "3:35",
+      "watch_url": "https://arvelom.com/watch/bayline-anchor-works/",
+      "json_url": "https://arvelom.com/agents/videos/bayline-anchor-works.json"
+    },
+    {
+      "slug": "by-2-pm-ui-flow",
+      "title": "By 2 PM · Moving the hotel sign",
+      "section": "flows",
+      "duration_label": "4:55",
+      "watch_url": "https://arvelom.com/watch/by-2-pm-ui-flow/",
+      "json_url": "https://arvelom.com/agents/videos/by-2-pm-ui-flow.json"
+    },
+    {
+      "slug": "from-process-to-code",
+      "title": "From Process to Code",
+      "section": "overview",
+      "duration_label": "0:53",
+      "watch_url": "https://arvelom.com/watch/from-process-to-code/",
+      "json_url": "https://arvelom.com/agents/videos/from-process-to-code.json"
+    },
+    {
+      "slug": "smart-contracts",
+      "title": "Smart Contracts",
+      "section": "overview",
+      "duration_label": "1:17",
+      "watch_url": "https://arvelom.com/watch/smart-contracts/",
+      "json_url": "https://arvelom.com/agents/videos/smart-contracts.json"
+    }
+  ]
+}

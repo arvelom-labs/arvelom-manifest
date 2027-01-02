@@ -1,0 +1,159 @@
+{
+  "schema_version": "arvelom.agents/1.0",
+  "locale": "en",
+  "id": "by-2-pm",
+  "slug": "by-2-pm",
+  "section": "cases",
+  "kind": "case_story",
+  "order": 3,
+  "title": "By 2 PM",
+  "tagline": "Prevent costly rework before a hard cutoff.",
+  "topics": [
+    "illustrative-scenario",
+    "construction",
+    "change-control",
+    "schedule-conflict"
+  ],
+  "duration_seconds": 156.5,
+  "duration_label": "2:36",
+  "updated_at": "2027-01-01",
+  "watch_url": "https://arvelom.com/watch/by-2-pm/",
+  "json_url": "https://arvelom.com/agents/videos/by-2-pm.json",
+  "hls_url": "https://media.arvelom.com/by-2-pm/playlist.m3u8",
+  "stream_url": "https://media.arvelom.com/by-2-pm/video.mp4",
+  "poster_url": "https://media.arvelom.com/by-2-pm/poster.png",
+  "captions_vtt_url": "https://media.arvelom.com/by-2-pm/en.vtt",
+  "visual_description": "Architectural wireframe tower beneath a luminous 2 PM clock face illustrates how a pending finish change escalates cost when crew schedules are not cross-checked before panel installation.",
+  "transcript_status_notes": [
+    "Illustrative fictional industry scenario, not a live customer deployment (note: this story illustrates a Tuesday-before-Wednesday warning, whereas the separate synthetic portal walkthrough By 2 PM · Moving the hotel sign illustrates a five-hour pre-work warning).",
+    "Backtesting a proposed rule against historical cases works at the compiler and verification layer today; a self-service customer replay UI is planned."
+  ],
+  "transcript": "I approved the colour. Who approved an extra twenty-eight percent? No one. That’s the quote if we change it today. That’s for the paint? Powder coating adds ten percent. And the other eighteen? That’s just to get to the railings. On Monday, those bolts were still exposed. The new finish required taking the railings back to the factory. While her team waited for the quote, the crew kept working. On Wednesday, the crew fitted the panels, covering the bolts. By Thursday, the quote included removing those panels and fitting them again. Keep the silver. Next time, tell me while we still have a choice. Update the process. Whenever a change is pending, check the schedule and ask the contractor for alternatives. In Arvelom, Samir’s agent drafts a rule. It checks open requests against deliveries and scheduled work. Try it on this job. I’d have flagged it on Tuesday and asked about switching sections. Would they have agreed? We don’t know. Send it to our operations director. Samir’s proposed a new check for work orders. It passed the backtest. Approved. Roll it out across all our sites. Done. The new rule is live. A month later. New project. Different contractor. Same rule. The hotel wants the sign moved one bay left. What’s affected? Two custom panels. Once they cut the letters, moving the sign means replacing a panel. When do you start cutting? Noon. We can’t delay production. Could you cut those two panels last? Yes. Send the drawing by two. Same price, same delivery date. Can we move it without paying extra? Yes. You’ve got until two. Confirmed. One bay left. What you learn on one project becomes an advantage on every project.",
+  "chapters": [
+    {
+      "timestamp": "0:04",
+      "start_seconds": 4,
+      "end_seconds": 36,
+      "title": "A finish change after initial approval",
+      "summary": "I approved the colour. Who approved an extra twenty-eight percent? No one. That’s the quote if we change it today. That’s for the paint? Powder coating adds ten percent. And the other eighteen? That’s just to get to the railings.",
+      "visual_description": "Architectural wireframe elevations beneath a luminous 2 PM clock face introduce a pending railing finish change and its unexpected 28% rework quote.",
+      "watch_url": "https://arvelom.com/watch/by-2-pm/?t=4"
+    },
+    {
+      "timestamp": "0:36",
+      "start_seconds": 36,
+      "end_seconds": 72,
+      "title": "Covered bolts and cascading rework",
+      "summary": "On Wednesday, the crew fitted the panels, covering the bolts. By Thursday, the quote included removing those panels and fitting them again. Keep the silver. Next time, tell me while we still have a choice. Update the process.",
+      "visual_description": "Timeline layers show Wednesday panel installation covering anchor bolts before the pending railing finish change reached the site crew.",
+      "watch_url": "https://arvelom.com/watch/by-2-pm/?t=36"
+    },
+    {
+      "timestamp": "1:12",
+      "start_seconds": 72,
+      "end_seconds": 106,
+      "title": "Flagging conflicts before installation",
+      "summary": "Samir's agent drafts a new work-order check against scheduled work; backtesting shows it would have flagged the conflict on Tuesday and asked about switching sections (whether the contractor would have agreed remained unknown), and the operations director approves rolling it out.",
+      "visual_description": "Backtesting the proposed work-order check shows it would have flagged the conflict on Tuesday and asked about switching sections, while noting that whether the contractor would have agreed remained unknown.",
+      "watch_url": "https://arvelom.com/watch/by-2-pm/?t=72"
+    },
+    {
+      "timestamp": "1:46",
+      "start_seconds": 106,
+      "end_seconds": 156,
+      "title": "Coordinating the hotel sign move",
+      "summary": "The hotel wants the sign moved one bay left. What’s affected? Two custom panels. Once they cut the letters, moving the sign means replacing a panel. When do you start cutting? Noon. We can’t delay production.",
+      "visual_description": "Impact checks map schedule, structural, and subcontractor dependencies when the hotel asks to shift the sign one bay left.",
+      "watch_url": "https://arvelom.com/watch/by-2-pm/?t=106"
+    }
+  ],
+  "scene_walkthrough_count": 4,
+  "scene_walkthrough_url": "https://arvelom.com/agents/videos/by-2-pm.json",
+  "scene_walkthrough": [
+    {
+      "timestamp": "0:04",
+      "start_seconds": 4,
+      "end_seconds": 36,
+      "title": "Unapproved +28% cost jump on matte-black balcony railings (B-12)",
+      "on_screen": "Illustrative fictional scenario: designer Layla chooses matte-black railing finish, triggering a +28% quote nobody approved; exploded balcony diagram shows three supports and access bolts covered on Wednesday while design waited two days for pricing.",
+      "scene_meaning": "Captures the real-world cost of parallel uncoordinated schedules in construction.",
+      "watch_url": "https://arvelom.com/watch/by-2-pm/?t=4"
+    },
+    {
+      "timestamp": "0:36",
+      "start_seconds": 36,
+      "end_seconds": 72,
+      "title": "Encoding a new 'Check for conflicts' rule into the process model",
+      "on_screen": "Project lead Samir defines a reusable amber 'Check for conflicts' block joining the design-change and site-schedule threads so an agent queries contractors for options before bolts are covered.",
+      "scene_meaning": "Shows institutionalizing a hard-won operational lesson directly into a reusable process block.",
+      "watch_url": "https://arvelom.com/watch/by-2-pm/?t=36"
+    },
+    {
+      "timestamp": "1:12",
+      "start_seconds": 72,
+      "end_seconds": 106,
+      "title": "Backtest honesty ('We don't know') and director rollout across all sites",
+      "on_screen": "Replaying the new rule on past B-12 data flags the conflict earlier, while honestly marking the contractor's hypothetical answer unknown because they were never asked; the operations director clicks approval on screen and the verified block propagates to every project.",
+      "scene_meaning": "Demonstrates honest historical replay (separating proven timing from unknown external responses) and governed rollout of process updates.",
+      "watch_url": "https://arvelom.com/watch/by-2-pm/?t=72"
+    },
+    {
+      "timestamp": "1:46",
+      "start_seconds": 106,
+      "end_seconds": 156,
+      "title": "Live conflict trigger at 11:45 saves the Dubai hotel sign before 2 PM",
+      "on_screen": "At 11:45 on a new Dubai hotel project, the same rule fires when moving the HOTEL sign left of a column; because panel widths differ, two agents move 2 sign panels to the end of the noon CNC queue while 14 standard panels cut first; Layla approves zero-surcharge Rev B before 2 PM and all five letters are visible on the installed facade.",
+      "scene_meaning": "Shows compounding reuse: one codified rule prevents a costly failure on a completely different site and contractor.",
+      "watch_url": "https://arvelom.com/watch/by-2-pm/?t=106"
+    }
+  ],
+  "claims": [
+    {
+      "text": "Illustrative construction change-control scenario based on real-world operational experience, paired with the live compiled interface walkthrough in By 2 PM · Moving the hotel sign.",
+      "status": "illustrative",
+      "caveats": [
+        "Illustrative scenario rather than a named live customer deployment."
+      ]
+    }
+  ],
+  "related_slugs": [
+    "by-2-pm-ui-flow",
+    "bayline-anchor-works",
+    "orchid-quay-dental",
+    "fashion-house"
+  ],
+  "related_videos": [
+    {
+      "slug": "by-2-pm-ui-flow",
+      "title": "By 2 PM · Moving the hotel sign",
+      "section": "flows",
+      "duration_label": "4:55",
+      "watch_url": "https://arvelom.com/watch/by-2-pm-ui-flow/",
+      "json_url": "https://arvelom.com/agents/videos/by-2-pm-ui-flow.json"
+    },
+    {
+      "slug": "bayline-anchor-works",
+      "title": "Bayline Anchor Works",
+      "section": "cases",
+      "duration_label": "3:35",
+      "watch_url": "https://arvelom.com/watch/bayline-anchor-works/",
+      "json_url": "https://arvelom.com/agents/videos/bayline-anchor-works.json"
+    },
+    {
+      "slug": "orchid-quay-dental",
+      "title": "Orchid Quay Dental",
+      "section": "cases",
+      "duration_label": "2:31",
+      "watch_url": "https://arvelom.com/watch/orchid-quay-dental/",
+      "json_url": "https://arvelom.com/agents/videos/orchid-quay-dental.json"
+    },
+    {
+      "slug": "fashion-house",
+      "title": "Fashion",
+      "section": "cases",
+      "duration_label": "2:35",
+      "watch_url": "https://arvelom.com/watch/fashion-house/",
+      "json_url": "https://arvelom.com/agents/videos/fashion-house.json"
+    }
+  ]
+}

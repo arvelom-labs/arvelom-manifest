@@ -1,0 +1,63 @@
+# Arvelom — النسخة العربية (الإمارات · ar-AE)
+
+> Arvelom (Architecture for Verifiable Execution of Linked Operating Models) هو مُجمِّع برمجي يولّد مباشرةً من وصف رسمي لخطوات العملية شيفرة التنسيق التنفيذية، وواجهات الويب وCLI للأدوار، وقاعدة بيانات SQLite محلية واحدة لكل تطبيق، وأوامر/عقود خطوات الذكاء الاصطناعي، والفحوصات الحتمية — وتعمل هذه الطبقة الحتمية على خوادمك الخاصة فوق طبقة سفلية قابلة للاستبدال لاستدعاء النماذج (تدعم جاهزياً Codex CLI وClaude Code CLI وAntigravity CLI وواجهة HTTP API المتوافقة مع OpenAI للسحابة والنماذج المحلية، كما تربط Gemini CLI وOpenCode وأي بديل مكافئ عبر محوّل قياسي خفيف).
+
+Updated: 2027-01-02 · Locale: ar-AE (RTL)
+
+## قاعدة المعرفة المرجعية الكاملة القابلة للقراءة آلياً (المصدر الوحيد للحقيقة باللغة الإنجليزية):
+- https://arvelom.com/llms.txt
+- https://arvelom.com/agents/full.json
+- https://arvelom.com/agents/index.json
+
+## بيان Arvelom (النسخة المرآة على الموقع وGitHub، بالإنجليزية)
+- On-site JSON mirror (short + full editions): https://arvelom.com/agents/manifesto.json
+- On-site Markdown mirror (full edition): https://arvelom.com/manifesto.md
+- Short Manifesto (canonical GitHub): https://github.com/arvelom-labs/arvelom-manifest
+- Full Manifesto (canonical GitHub, for people and AI agents): https://github.com/arvelom-labs/arvelom-manifest/blob/main/docs/manifesto.md
+- Raw Markdown (GitHub Short): https://raw.githubusercontent.com/arvelom-labs/arvelom-manifest/main/README.md
+- Raw Markdown (GitHub Full): https://raw.githubusercontent.com/arvelom-labs/arvelom-manifest/main/docs/manifesto.md
+- GitHub Organization: https://github.com/arvelom-labs
+
+## الصفحات العربية
+- https://arvelom.com/ar/
+- https://arvelom.com/ar/overview/
+- https://arvelom.com/ar/cases/
+- https://arvelom.com/ar/flows/
+- https://arvelom.com/ar/agents/
+
+## الأفلام (15)
+لغة الصوت والترجمة الحالية للفيديو: العربية.
+
+- [نظرة عامة 01] من العملية إلى الشيفرة (0:53) — ارسم طريقة عمل شركتك اليوم؛ وجمّعها برمجياً إلى شيفرة تشغّلها بنفسك.
+  Watch: https://arvelom.com/ar/watch/from-process-to-code/ | JSON: https://arvelom.com/agents/videos/from-process-to-code.json
+- [نظرة عامة 02] امتلك ذكاءك (0:32) — شغّل نماذج سحابية أو محلية مع إبقاء عملياتك أصولاً مملوكة لك.
+  Watch: https://arvelom.com/ar/watch/own-your-intelligence/ | JSON: https://arvelom.com/agents/videos/own-your-intelligence.json
+- [نظرة عامة 03] أنظمتك، أعمالك (0:41) — اتصل بأدواتك الحالية اليوم وتطوّر بالوتيرة التي تناسبك.
+  Watch: https://arvelom.com/ar/watch/your-systems-your-business/ | JSON: https://arvelom.com/agents/videos/your-systems-your-business.json
+- [نظرة عامة 04] مُثبَت بالخبرة (1:09) — مُحصَّن ضد أنماط الأعطال الحقيقية المستخلصة من آلاف النماذج.
+  Watch: https://arvelom.com/ar/watch/proven-by-experience/ | JSON: https://arvelom.com/agents/videos/proven-by-experience.json
+- [نظرة عامة 05] التحقق الصوري (1:02) — افحص الصلاحيات ومسارات التجاوز قبل تنفيذ أول طلب.
+  Watch: https://arvelom.com/ar/watch/formal-verification/ | JSON: https://arvelom.com/agents/videos/formal-verification.json
+- [نظرة عامة 06] العقود الذكية (1:17) — توقيع مشفّر، وحدود تفويض صارمة، وفحوصات رياضية.
+  Watch: https://arvelom.com/ar/watch/smart-contracts/ | JSON: https://arvelom.com/agents/videos/smart-contracts.json
+- [نظرة عامة 07] لماذا Arvelom؟ (2:35) — لماذا تتفوق البنية التحتية المُجمَّعة برمجياً للعمليات على نصوص الوكلاء الارتجالية.
+  Watch: https://arvelom.com/ar/watch/why-arvelom/ | JSON: https://arvelom.com/agents/videos/why-arvelom.json
+- [نظرة عامة 08] من وكلاء الذكاء الاصطناعي إلى عمليات متوقعة (1:57) — انتقل من عروض الوكلاء الهشّة إلى تنفيذ تجاري مُتحقَّق من إصداراته.
+  Watch: https://arvelom.com/ar/watch/from-ai-agents-to-predictable-processes/ | JSON: https://arvelom.com/agents/videos/from-ai-agents-to-predictable-processes.json
+- [نظرة عامة 09] Model Lab (4:37) — أين يقع دور الشيفرة الحتمية والنماذج المحلية والسحابية والبشر.
+  Watch: https://arvelom.com/ar/watch/model-lab/ | JSON: https://arvelom.com/agents/videos/model-lab.json
+- [الحالات 01] Bayline Anchor Works (3:35) — مخطط جديد. هل يعني سعراً جديداً؟
+  Watch: https://arvelom.com/ar/watch/bayline-anchor-works/ | JSON: https://arvelom.com/agents/videos/bayline-anchor-works.json
+- [الحالات 02] Orchid Quay Dental (2:31) — طبيبان. زيارة واحدة؟
+  Watch: https://arvelom.com/ar/watch/orchid-quay-dental/ | JSON: https://arvelom.com/agents/videos/orchid-quay-dental.json
+- [الحالات 03] بحلول 2 ظهراً (2:36) — امنع إعادة العمل المكلفة قبل الموعد النهائي الصارم.
+  Watch: https://arvelom.com/ar/watch/by-2-pm/ | JSON: https://arvelom.com/agents/videos/by-2-pm.json
+- [الحالات 04] الأزياء (2:35) — أبقِ العرض بأكمله في موعده.
+  Watch: https://arvelom.com/ar/watch/fashion-house/ | JSON: https://arvelom.com/agents/videos/fashion-house.json
+- [الواجهات 01] Bayline · طلب واحد ومواصفات موحّدة (4:47) — من مقابلة الوضع الحالي (AS-IS) وتصميم الوضع المستهدف (TO-BE) إلى سير عمل Bayline مُجمّع متعدد الأدوار عبر واجهات سطر أوامر وواجهات برمجة مختلفة.
+  Watch: https://arvelom.com/ar/watch/reengineering-work/ | JSON: https://arvelom.com/agents/videos/reengineering-work.json
+- [الواجهات 02] بحلول 2 ظهراً · نقل لافتة الفندق (4:55) — داخل الواجهة المُجمَّعة برمجياً الحية لإدارة التغييرات.
+  Watch: https://arvelom.com/ar/watch/by-2-pm-ui-flow/ | JSON: https://arvelom.com/agents/videos/by-2-pm-ui-flow.json
+
+## التواصل مع المؤسسين
+- founders@arvelom.com (وصف غير سري لعملية تشغيلية في 3–4 نقاط؛ الرد الأول خلال 2–3 أيام عمل).

@@ -1,0 +1,131 @@
+{
+  "schema_version": "arvelom.agents/1.0",
+  "locale": "en",
+  "id": "smart-contracts",
+  "slug": "smart-contracts",
+  "section": "overview",
+  "kind": "series_chapter",
+  "order": 6,
+  "title": "Smart Contracts",
+  "tagline": "Cryptographic sign-off, hard delegation limits, and mathematical checks.",
+  "topics": [
+    "smart-contracts",
+    "digital-signatures",
+    "delegation-limits",
+    "fuzzing"
+  ],
+  "duration_seconds": 77.5,
+  "duration_label": "1:17",
+  "updated_at": "2027-01-01",
+  "watch_url": "https://arvelom.com/watch/smart-contracts/",
+  "json_url": "https://arvelom.com/agents/videos/smart-contracts.json",
+  "hls_url": "https://media.arvelom.com/smart-contracts/playlist.m3u8",
+  "stream_url": "https://media.arvelom.com/smart-contracts/video.mp4",
+  "poster_url": "https://media.arvelom.com/smart-contracts/poster.png",
+  "captions_vtt_url": "https://media.arvelom.com/smart-contracts/en.vtt",
+  "visual_description": "Shows panel-cutting authorization split between held and active panels, signed with cryptographic private keys and verified against numerical clearance bounds and automated failure simulation.",
+  "transcript_status_notes": [
+    "Arvelom 'smart contracts' are deterministic declarative business-rule stage contracts enforced by code with standard customer-controlled digital signatures (supporting key rotation and revocation) — NOT blockchain, Web3, or cryptocurrency.",
+    "Key-storage attribution note ('The public key verifies who signed what'): out of the box today, role signing keys are host-managed locally on the deployment server rather than held on separate participant devices — so signatures reveal unauthorized changes made by anyone without access to the signing keys, while a host administrator with key access could alter and re-sign records (teams needing protection against host administrators should restrict host access and keep off-host log copies; strict individual signer attribution also relies on application authentication and host-administrator access controls; external KMS/HSM or per-device participant signing is planned).",
+    "Formal verification covers modeled stage contracts and numerical/authority bounds; broader program-wide verification expands on the roadmap."
+  ],
+  "transcript": "A hotel developer’s AI agent asks the factory to pause cutting until two p.m. “Agreed.” But the whole batch, or just the panels for the sign? Here’s how Arvelom handles that. Two panels wait. Fourteen go ahead. The developer’s agent asks for a price. The factory’s agent quotes five hundred dollars. No agent? The manager quotes the price in chat. To trust agents with deals, you need a mathematically precise smart contract. Code checks terms and authority. The director signs with a private key. The public key verifies who signed what. Add a zero to the price. Verification fails. The computation language checks clearance. Fifteen centimeters minimum per side. Skip division by two. Twelve becomes twenty-four. A faulty panel passes. Formal verification finds that counterexample, or proves mathematically that the rule holds for every valid input. A fuzzer simulates failures. Could a dropped connection duplicate the order? Arvelom. Smart contracts.",
+  "chapters": [
+    {
+      "timestamp": "0:02",
+      "start_seconds": 2,
+      "end_seconds": 25,
+      "title": "Ambiguity in agent-to-agent requests",
+      "summary": "A hotel developer’s AI agent asks the factory to pause cutting until two p.m. “Agreed.” But the whole batch, or just the panels for the sign? Here’s how Arvelom handles that. Two panels wait. Fourteen go ahead.",
+      "visual_description": "A developer's agent asks a factory to pause panel cutting until 2 PM, highlighting scope ambiguity between one section and an entire batch.",
+      "watch_url": "https://arvelom.com/watch/smart-contracts/?t=2"
+    },
+    {
+      "timestamp": "0:25",
+      "start_seconds": 25,
+      "end_seconds": 52,
+      "title": "Precision contracts for agent deals",
+      "summary": "No agent? The manager quotes the price in chat. To trust agents with deals, you need a mathematically precise smart contract. Code checks terms and authority. The director signs with a private key. The public key verifies who signed what.",
+      "visual_description": "Chat negotiation transitions into a structured stage smart contract specifying exact scope, pricing, and authorization limits.",
+      "watch_url": "https://arvelom.com/watch/smart-contracts/?t=25"
+    },
+    {
+      "timestamp": "0:52",
+      "start_seconds": 52,
+      "end_seconds": 78,
+      "title": "Catching silent arithmetic defects",
+      "summary": "Skip division by two. Twelve becomes twenty-four. A faulty panel passes. Formal verification finds that counterexample, or proves mathematically that the rule holds for every valid input. A fuzzer simulates failures.",
+      "visual_description": "Removing a division-by-two check triggers a red counterexample alert as formal verification catches a faulty panel before release.",
+      "watch_url": "https://arvelom.com/watch/smart-contracts/?t=52"
+    }
+  ],
+  "scene_walkthrough_count": 3,
+  "scene_walkthrough_url": "https://arvelom.com/agents/videos/smart-contracts.json",
+  "scene_walkthrough": [
+    {
+      "timestamp": "0:02",
+      "start_seconds": 2,
+      "end_seconds": 25,
+      "title": "Ambiguous 'Agreed' split into 2 held panels and 14 active panels",
+      "on_screen": "A hotel developer's agent asks a factory to pause cutting until 2 PM and gets 'Agreed' — raising ambiguity over the whole batch vs. just the two sign panels; Arvelom splits the order so 2 panels wait and 14 proceed, while the factory quotes $500 via agent or human manager in chat.",
+      "scene_meaning": "Shows how structured stage contracts resolve natural-language ambiguity and support counterparties with or without their own AI agent.",
+      "watch_url": "https://arvelom.com/watch/smart-contracts/?t=2"
+    },
+    {
+      "timestamp": "0:25",
+      "start_seconds": 25,
+      "end_seconds": 52,
+      "title": "Non-blockchain declarative contract, cryptographic signature, and tamper check",
+      "on_screen": "Code checks price, terms, and authority limits; the director signs with a role signing key and public-key verification checks signature integrity; adding a single zero to the price immediately breaks signature verification, followed by a computation layer checking a 15 cm minimum clearance per side.",
+      "scene_meaning": "Clarifies that Arvelom smart contracts are deterministic business-rule contracts plus standard asymmetric signatures (not blockchain/Web3; out of the box today, role keys reside on the deployment host, so signatures detect changes by parties without key access while protection against host administrators relies on host-access controls and off-host log copies).",
+      "watch_url": "https://arvelom.com/watch/smart-contracts/?t=25"
+    },
+    {
+      "timestamp": "0:52",
+      "start_seconds": 52,
+      "end_seconds": 78,
+      "title": "Catching a silent division-by-two bug and duplicate order F-07",
+      "on_screen": "On a sign drawing, omitting division by two turns 12 into 24 so a faulty panel slips past the 15 cm check; formal verification surfaces the exact counterexample or proves the formula across valid inputs, and a fuzzer tests whether a dropped connection duplicates order F-07.",
+      "scene_meaning": "Demonstrates mathematical formula verification and failure fuzzing catching silent arithmetic and retry bugs before rollout.",
+      "watch_url": "https://arvelom.com/watch/smart-contracts/?t=52"
+    }
+  ],
+  "claims": [
+    {
+      "text": "Stage smart contracts enforce mathematical rule checks, cryptographic digital signatures bound to exact terms, and scoped agent delegation with hard authority limits chosen by the company.",
+      "status": "built",
+      "caveats": []
+    }
+  ],
+  "related_slugs": [
+    "formal-verification",
+    "why-arvelom",
+    "by-2-pm-ui-flow"
+  ],
+  "related_videos": [
+    {
+      "slug": "formal-verification",
+      "title": "Formal Verification",
+      "section": "overview",
+      "duration_label": "1:02",
+      "watch_url": "https://arvelom.com/watch/formal-verification/",
+      "json_url": "https://arvelom.com/agents/videos/formal-verification.json"
+    },
+    {
+      "slug": "why-arvelom",
+      "title": "Why Arvelom?",
+      "section": "overview",
+      "duration_label": "2:35",
+      "watch_url": "https://arvelom.com/watch/why-arvelom/",
+      "json_url": "https://arvelom.com/agents/videos/why-arvelom.json"
+    },
+    {
+      "slug": "by-2-pm-ui-flow",
+      "title": "By 2 PM · Moving the hotel sign",
+      "section": "flows",
+      "duration_label": "4:55",
+      "watch_url": "https://arvelom.com/watch/by-2-pm-ui-flow/",
+      "json_url": "https://arvelom.com/agents/videos/by-2-pm-ui-flow.json"
+    }
+  ]
+}

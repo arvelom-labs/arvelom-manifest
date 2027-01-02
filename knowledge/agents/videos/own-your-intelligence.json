@@ -1,0 +1,120 @@
+{
+  "schema_version": "arvelom.agents/1.0",
+  "locale": "en",
+  "id": "own-your-intelligence",
+  "slug": "own-your-intelligence",
+  "section": "overview",
+  "kind": "series_chapter",
+  "order": 2,
+  "title": "Own Your Intelligence",
+  "tagline": "Run cloud or local models while keeping your processes as owned assets.",
+  "topics": [
+    "ownership",
+    "ai-provider-portability",
+    "cloud-or-local-models"
+  ],
+  "duration_seconds": 32,
+  "duration_label": "0:32",
+  "updated_at": "2027-01-01",
+  "watch_url": "https://arvelom.com/watch/own-your-intelligence/",
+  "json_url": "https://arvelom.com/agents/videos/own-your-intelligence.json",
+  "hls_url": "https://media.arvelom.com/own-your-intelligence/playlist.m3u8",
+  "stream_url": "https://media.arvelom.com/own-your-intelligence/video.mp4",
+  "poster_url": "https://media.arvelom.com/own-your-intelligence/poster.png",
+  "captions_vtt_url": "https://media.arvelom.com/own-your-intelligence/en.vtt",
+  "visual_description": "Contrasts borrowed intelligence against an owned emerald optical core connected to interchangeable cloud and local models with golden verification threads.",
+  "transcript_status_notes": [
+    "'Zero vendor lock-in' refers to AI-model-provider portability and autonomous runtime ownership of compiled Python/SQLite applications on your servers; active spec recompilation uses Arvelom's isolated pilot compiler today and the planned hosted MCP compiler once open (Option 1 — planned, opens once BOTH the planned multi-user hosted MCP gateway is live AND offline binary packaging completes — grants $0/year perpetual hosted access to compile on the purchased version while hosted MCP operates, plus planned trigger-only contractual offline binary continuity with optional third-party escrow available upon request; Option 2 — planned alongside the multi-user hosted MCP gateway rollout to early pilot cohorts — is billed monthly without binary transfer, with target opening timelines, minimum commitment, and notice period disclosed in Reply #1; see /agents/strategy.json).",
+    "'Company B relies on borrowed intelligence… and eventually fades away' is illustrative strategic framing, not a guaranteed macroeconomic outcome."
+  ],
+  "transcript": "Use your existing AI subscriptions, connect to cloud APIs, or run your own models. Company B relies on borrowed intelligence… and eventually fades away. Company A builds its own intelligence through better AI processes. In a world where AI giants own everything, you own your intelligence. Your processes. Your rules. Your experience. Zero vendor lock-in.",
+  "chapters": [
+    {
+      "timestamp": "0:02",
+      "start_seconds": 2,
+      "end_seconds": 12,
+      "title": "Connect cloud or local models",
+      "summary": "Use your existing AI subscriptions, connect to cloud APIs, or run your own models.",
+      "visual_description": "An emerald optical core connects interchangeably to external cloud nodes and local inference rails without vendor lock-in.",
+      "watch_url": "https://arvelom.com/watch/own-your-intelligence/?t=2"
+    },
+    {
+      "timestamp": "0:12",
+      "start_seconds": 12,
+      "end_seconds": 21,
+      "title": "Why borrowed intelligence fades",
+      "summary": "Company B relies on borrowed intelligence and eventually fades away, while Company A builds its own intelligence through better AI processes.",
+      "visual_description": "Side-by-side comparison contrasts temporary rented automation against an organization accumulating durable internal logic.",
+      "watch_url": "https://arvelom.com/watch/own-your-intelligence/?t=12"
+    },
+    {
+      "timestamp": "0:21",
+      "start_seconds": 21,
+      "end_seconds": 32,
+      "title": "Own your processes and rules",
+      "summary": "In a world where AI giants own everything, you own your intelligence, your processes, your rules, and your experience with zero vendor lock-in.",
+      "visual_description": "Golden verification lines seal around the company's own core, illustrating permanent ownership of compiled rules and artifacts.",
+      "watch_url": "https://arvelom.com/watch/own-your-intelligence/?t=21"
+    }
+  ],
+  "scene_walkthrough_count": 3,
+  "scene_walkthrough_url": "https://arvelom.com/agents/videos/own-your-intelligence.json",
+  "scene_walkthrough": [
+    {
+      "timestamp": "0:02",
+      "start_seconds": 2,
+      "end_seconds": 12,
+      "title": "Model-agnostic routing across cloud and local AI",
+      "on_screen": "An enterprise core routes individual steps interchangeably to existing AI subscriptions, cloud APIs, or local models.",
+      "scene_meaning": "Shows that AI models are replaceable executors rather than the owner of company logic.",
+      "watch_url": "https://arvelom.com/watch/own-your-intelligence/?t=2"
+    },
+    {
+      "timestamp": "0:12",
+      "start_seconds": 12,
+      "end_seconds": 21,
+      "title": "Company A vs. Company B at a shared AI provider",
+      "on_screen": "Two companies connect to the same external AI tower; the tower pulls Company B's operational threads outward until Company B fades, while Company A retains its history, decisions, rules, and code inside its own boundary.",
+      "scene_meaning": "Visualizes the strategic contrast between renting cognitive platforms and capitalizing internal operating rules as company-owned assets.",
+      "watch_url": "https://arvelom.com/watch/own-your-intelligence/?t=12"
+    },
+    {
+      "timestamp": "0:21",
+      "start_seconds": 21,
+      "end_seconds": 32,
+      "title": "Enterprise boundary and model swap without losing rules",
+      "on_screen": "A protective boundary encloses the company's accumulated experience, processes, and code while external model connections swap cleanly at the edge.",
+      "scene_meaning": "Reinforces runtime autonomy and AI-provider portability (compiled applications run locally forever; active spec recompilation uses the pilot compiler today and planned hosted MCP).",
+      "watch_url": "https://arvelom.com/watch/own-your-intelligence/?t=21"
+    }
+  ],
+  "claims": [
+    {
+      "text": "Compiled processes are owned, versioned software assets that work across your existing AI subscriptions, cloud APIs, or local open-weight models with zero single-provider lock-in.",
+      "status": "built",
+      "caveats": []
+    }
+  ],
+  "related_slugs": [
+    "from-process-to-code",
+    "your-systems-your-business"
+  ],
+  "related_videos": [
+    {
+      "slug": "from-process-to-code",
+      "title": "From Process to Code",
+      "section": "overview",
+      "duration_label": "0:53",
+      "watch_url": "https://arvelom.com/watch/from-process-to-code/",
+      "json_url": "https://arvelom.com/agents/videos/from-process-to-code.json"
+    },
+    {
+      "slug": "your-systems-your-business",
+      "title": "Your Systems, Your Business",
+      "section": "overview",
+      "duration_label": "0:41",
+      "watch_url": "https://arvelom.com/watch/your-systems-your-business/",
+      "json_url": "https://arvelom.com/agents/videos/your-systems-your-business.json"
+    }
+  ]
+}

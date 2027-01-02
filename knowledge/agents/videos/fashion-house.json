@@ -1,0 +1,150 @@
+{
+  "schema_version": "arvelom.agents/1.0",
+  "locale": "en",
+  "id": "fashion-house",
+  "slug": "fashion-house",
+  "section": "cases",
+  "kind": "case_story",
+  "order": 4,
+  "title": "Fashion",
+  "tagline": "Keep the whole show on schedule.",
+  "topics": [
+    "illustrative-scenario",
+    "fashion",
+    "supplier-portal",
+    "quality-verification"
+  ],
+  "duration_seconds": 155.5,
+  "duration_label": "2:35",
+  "updated_at": "2027-01-01",
+  "watch_url": "https://arvelom.com/watch/fashion-house/",
+  "json_url": "https://arvelom.com/agents/videos/fashion-house.json",
+  "hls_url": "https://media.arvelom.com/fashion-house/playlist.m3u8",
+  "stream_url": "https://media.arvelom.com/fashion-house/video.mp4",
+  "poster_url": "https://media.arvelom.com/fashion-house/poster.png",
+  "captions_vtt_url": "https://media.arvelom.com/fashion-house/en.vtt",
+  "visual_description": "Dark emerald draped textile waves with golden rim light introduce a fashion production story where independent visual verification catches fabric-weave mismatches before runway delays.",
+  "transcript_status_notes": [
+    "Illustrative fictional industry scenario, not a live customer deployment.",
+    "Automated local vision model fine-tuning ('you can fine-tune a local model to spot differences in color, weave and texture') and self-service customer backtesting UI ('The team tests both paths on past orders') are PLANNED roadmap capabilities (compiler-layer historical replay is built today)."
+  ],
+  "transcript": "This fashion house has already paid for the same mistake five times. Here comes number six. The fabric code matches, but the weave looks different. Anna, could you take a look? That’s not the fabric I approved. The wrong fabric delayed production. The runway show was postponed. Earlier, at the office. I like how this drapes. Can we get wool like this within budget? I’ll get quotes and book Anna’s visits. One quote comes in over budget. The agents negotiate a better price. Anna, check both samples in daylight. See how they drape. This one’s too stiff. The other one drapes beautifully. Could you photograph the label? An independent AI agent checks the evidence before seeing Anna’s decision. They agree. Anna checked the sample. The roll wasn’t checked until it arrived. Put it on hold and ask for a replacement. The replacement’s here. We’ve had six returns this quarter. Color and weave mix-ups are costing us extra freight and production time. Can we catch this before they ship? Give suppliers a portal. They scan each label and photograph the fabric. Our agent checks both against the order. And if they skip the check? I’d add a contractual penalty. Makes sense. Update the process and build the portal. Your agent checks the photos against the order. Suppliers can fix mistakes before shipping. The same check runs again on arrival. The team tests both paths on past orders. The director approves the change. With the photos and your buyers’ verified decisions, you can fine-tune a local model to spot differences in color, weave and texture. Models can change. Your processes, your experience and your intelligence stay with you. That could have been return number seven. What one person learned, the entire organization can now use. Models evolve. Your intelligence compounds. Arvelom. Your own AI processes. Your own business.",
+  "chapters": [
+    {
+      "timestamp": "0:02",
+      "start_seconds": 2,
+      "end_seconds": 43,
+      "title": "Five costly repeats of the same mix-up",
+      "summary": "This fashion house has already paid for the same mistake five times. Here comes number six. The fabric code matches, but the weave looks different. Anna, could you take a look? That’s not the fabric I approved.",
+      "visual_description": "Dark emerald draped fabric waves with warm gold rim lighting frame a fashion house repeatedly paying for fabric and weave errors.",
+      "watch_url": "https://arvelom.com/watch/fashion-house/?t=2"
+    },
+    {
+      "timestamp": "0:43",
+      "start_seconds": 43,
+      "end_seconds": 75,
+      "title": "Daylight sample verification",
+      "summary": "Anna, check both samples in daylight. See how they drape. This one’s too stiff. The other one drapes beautifully. Could you photograph the label? An independent AI agent checks the evidence before seeing Anna’s decision. They agree.",
+      "visual_description": "Editorial motion scenes follow physical sample checks in natural light to capture weave, color, and drape evidence before shipment.",
+      "watch_url": "https://arvelom.com/watch/fashion-house/?t=43"
+    },
+    {
+      "timestamp": "1:15",
+      "start_seconds": 75,
+      "end_seconds": 111,
+      "title": "Stopping freight and rework waste",
+      "summary": "Color and weave mix-ups are costing us extra freight and production time. Can we catch this before they ship? Give suppliers a portal. They scan each label and photograph the fabric. Our agent checks both against the order.",
+      "visual_description": "A supplier portal workflow checks scanned fabric labels and photos against the order before shipping and again on arrival.",
+      "watch_url": "https://arvelom.com/watch/fashion-house/?t=75"
+    },
+    {
+      "timestamp": "1:51",
+      "start_seconds": 111,
+      "end_seconds": 156,
+      "title": "Director approval with complete evidence",
+      "summary": "After testing the updated workflow on past orders, the director approves the process change; local model fine-tuning on verified buyer decisions is highlighted as a planned roadmap direction.",
+      "visual_description": "After testing the updated workflow on past orders, the director approves the process change so suppliers can correct fabric mismatches before shipping.",
+      "watch_url": "https://arvelom.com/watch/fashion-house/?t=111"
+    }
+  ],
+  "scene_walkthrough_count": 4,
+  "scene_walkthrough_url": "https://arvelom.com/agents/videos/fashion-house.json",
+  "scene_walkthrough": [
+    {
+      "timestamp": "0:02",
+      "start_seconds": 2,
+      "end_seconds": 43,
+      "title": "Sixth fabric weave mix-up despite matching label code",
+      "on_screen": "Illustrative fictional scenario: a fashion house receives the wrong wool weave for the sixth time in a quarter even though the fabric code matches; flashback shows agent-assisted quoting and price negotiation within budget.",
+      "scene_meaning": "Shows how paper/code checks miss physical quality mismatches until after costly shipping and production delays.",
+      "watch_url": "https://arvelom.com/watch/fashion-house/?t=2"
+    },
+    {
+      "timestamp": "0:43",
+      "start_seconds": 43,
+      "end_seconds": 75,
+      "title": "Daylight inspection, independent AI second-opinion, and hold on arrival",
+      "on_screen": "Buyer Anna inspects fabric drape in daylight and photographs the label; an independent AI agent evaluates the evidence blind before seeing Anna's choice and agrees — yet the roll itself wasn't checked before shipment, forcing a hold and replacement.",
+      "scene_meaning": "Highlights blind AI verification plus the exact process gap (checking only after arrival instead of before dispatch).",
+      "watch_url": "https://arvelom.com/watch/fashion-house/?t=43"
+    },
+    {
+      "timestamp": "1:15",
+      "start_seconds": 75,
+      "end_seconds": 111,
+      "title": "Adding a pre-shipment supplier portal check and contractual penalty",
+      "on_screen": "Management updates the process to require suppliers to scan labels and photograph fabric rolls in a portal before shipping, backed by a contractual penalty for skipping the check; the team tests both pre-ship and arrival paths on past orders before director approval.",
+      "scene_meaning": "Shows updating operational rules and compiling a supplier-facing verification gate to stop recurring freight waste.",
+      "watch_url": "https://arvelom.com/watch/fashion-house/?t=75"
+    },
+    {
+      "timestamp": "1:51",
+      "start_seconds": 111,
+      "end_seconds": 156,
+      "title": "Preventing return #7 and planned local model adaptation",
+      "on_screen": "Pre-shipment check catches what would have been return #7; conceptual view of using verified buyer photos to fine-tune a local model (automated LoRA fine-tuning is planned) while models evolve and company processes compound.",
+      "scene_meaning": "Illustrates turning one person's expertise into an organization-wide process gate while keeping AI models interchangeable.",
+      "watch_url": "https://arvelom.com/watch/fashion-house/?t=111"
+    }
+  ],
+  "claims": [
+    {
+      "text": "Illustrative industry scenario based on real-world process experience and conversations with practitioners, showing how supplier photo verification, budget-bounded negotiation, and director approval run in Arvelom.",
+      "status": "illustrative",
+      "caveats": [
+        "Illustrative scenario rather than a named live customer deployment; local vision model fine-tuning on approved samples is planned."
+      ]
+    }
+  ],
+  "related_slugs": [
+    "bayline-anchor-works",
+    "orchid-quay-dental",
+    "by-2-pm"
+  ],
+  "related_videos": [
+    {
+      "slug": "bayline-anchor-works",
+      "title": "Bayline Anchor Works",
+      "section": "cases",
+      "duration_label": "3:35",
+      "watch_url": "https://arvelom.com/watch/bayline-anchor-works/",
+      "json_url": "https://arvelom.com/agents/videos/bayline-anchor-works.json"
+    },
+    {
+      "slug": "orchid-quay-dental",
+      "title": "Orchid Quay Dental",
+      "section": "cases",
+      "duration_label": "2:31",
+      "watch_url": "https://arvelom.com/watch/orchid-quay-dental/",
+      "json_url": "https://arvelom.com/agents/videos/orchid-quay-dental.json"
+    },
+    {
+      "slug": "by-2-pm",
+      "title": "By 2 PM",
+      "section": "cases",
+      "duration_label": "2:36",
+      "watch_url": "https://arvelom.com/watch/by-2-pm/",
+      "json_url": "https://arvelom.com/agents/videos/by-2-pm.json"
+    }
+  ]
+}

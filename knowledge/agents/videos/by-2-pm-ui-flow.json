@@ -1,0 +1,186 @@
+{
+  "schema_version": "arvelom.agents/1.0",
+  "locale": "en",
+  "id": "by-2-pm-ui-flow",
+  "slug": "by-2-pm-ui-flow",
+  "section": "flows",
+  "kind": "ui_walkthrough",
+  "order": 2,
+  "title": "By 2 PM · Moving the hotel sign",
+  "tagline": "Inside the live compiled change-control interface.",
+  "topics": [
+    "live-ui-walkthrough",
+    "synthetic-reference",
+    "change-control",
+    "agent-negotiation",
+    "digital-signatures"
+  ],
+  "duration_seconds": 295,
+  "duration_label": "4:55",
+  "updated_at": "2027-01-01",
+  "watch_url": "https://arvelom.com/watch/by-2-pm-ui-flow/",
+  "json_url": "https://arvelom.com/agents/videos/by-2-pm-ui-flow.json",
+  "hls_url": "https://media.arvelom.com/by-2-pm-ui-flow/playlist.m3u8",
+  "stream_url": "https://media.arvelom.com/by-2-pm-ui-flow/video.mp4",
+  "poster_url": "https://media.arvelom.com/by-2-pm-ui-flow/poster.png",
+  "captions_vtt_url": "https://media.arvelom.com/by-2-pm-ui-flow/en.vtt",
+  "visual_description": "Full-frame walkthrough of the compiled Arvelom interface: external hotel client channel, role workspace, agent-to-agent negotiation under bounded authority, verified factory receipts, and cryptographic human sign-off before the 2 PM cutoff.",
+  "transcript_status_notes": [
+    "Live compiled reference portal running a synthetic operational scenario, not a live customer deployment.",
+    "The reference portal was refined iteratively alongside the compiler; the spoken '~20 minutes to generate the first working version from built-in components' is illustrative framing for this reference portal rather than a timed customer benchmark or delivery guarantee (excluding AS-IS discovery, rule alignment, and ERP integration), while generalized <=20-minute generation across arbitrary new industries is a planned roadmap capability.",
+    "Smart contracts shown are deterministic declarative business-rule stage contracts with standard digital signatures — NOT blockchain, Web3, or cryptocurrency. Out of the box today, role signing keys are host-managed locally on the deployment server rather than held on separate participant devices — so signatures reveal unauthorized changes made by anyone without access to the signing keys, while a host administrator with key access could alter and re-sign records (teams needing protection against host administrators should restrict host access and keep off-host log copies; strict signer attribution also relies on application authentication and host-admin access controls; external KMS/HSM or device signing is planned).",
+    "'Management updated the rule and tested it against past events' describes compiler-layer replay (BUILT today on synthetic/sanitized cases); a self-service customer replay UI is a PLANNED roadmap capability."
+  ],
+  "transcript": "Rami represents the hotel in Dubai. He could have his agent contact the developer. Today he writes directly. Both options work out of the box. “Please move the sign one bay to the left. A column blocks the view from the waterfront. We open on December tenth. Can you do it on time at no extra charge?” The developer has a change control process. It defines what needs to be checked and who has the authority to decide. The drawing is already at the factory. Panel cutting starts at noon. Miss the deadline and an entire panel will have to be replaced. The entire application you see here was generated in Arvelom. From the screens employees use to the rules that govern negotiations and the code that checks the result. It took about twenty minutes to generate the first working version from built-in components. In this demonstration, the agents run on a local model, DeepSeek Flash. The system checks the request against the factory schedule and finds a conflict. How did it know what to check? A month earlier, on another site, a crew covered the fasteners while the client was choosing a railing color. That made the change more expensive. Management updated the rule and tested it against past events. It would have flagged the risk five hours before work began. The rule passed the test and went live across all sites. Back at the hotel, Maryam, the project manager, asks if they can simply swap the panels. They can't. The panels are different widths. Maryam asks her agent to negotiate with the factory. The factory's agent says they can't delay the entire batch. But they can cut the fourteen standard panels first and leave the two sign panels until last. The first smart contract sets out the price, deadlines and list of panels. Both parties sign the terms, and code checks them. The company decides who signs and when. For example, both agents sign the same terms within their authority. Maryam then authorizes production. What if the factory asks for five hundred dollars? That would require a signature from Tariq, the commercial director. A digital signature binds the decision to the exact terms. Add a zero to the price and the signature check fails. In this case, there's no extra charge. Delivery stays on schedule. The factory can wait until two for the drawing. The team has gained two hours. Layla asks her agent to move the sign to the left. The agent sets the dimensions and the software generates the new drawing. The second smart contract defines the exact geometry of the sign. Code checks the drawing. The same inputs always give the same result. The minimum clearance is fifteen centimeters. Here we have twenty-one on each side. The manager can see every conversation about the project. The client's original request, the team's discussions, and the agents' negotiations with the contractor. To find out exactly where things stand, he just asks his agent. “What's happening with the sign? Who needs to make the next decision?” The factory gave us two extra hours. The drawing is ready. It's waiting for Layla's approval. He asks his agent to message Layla. Then he writes to her directly, asking for a view of the entrance from the waterfront. Layla sees both messages next to the drawing and checks the sightline. All five letters are now visible. Layla approves the design. Maryam authorizes production. Only then does the file go to the factory. At one forty-seven, the receipt arrives. Code checks the batch number, drawing revision and the digital fingerprint of the file. An exact match. Thirteen minutes to spare. Here’s what makes this urgent order different. There’s no extra charge and delivery stays on schedule. Within those limits, the drawing can go straight to the factory. Step seven is confirmation after the fact. The developer’s agent sends the agreement. Rami could authorize his own agent to sign. This time, he signs it himself. Each digital signature stays with the exact version that was signed. You can see who agreed to the terms, who approved this drawing, and who authorized production. A week later, the sign is up. All five letters are visible. On time, at no extra cost. Open the process map. A clear graphical notation shows the entire process and who performs each step. Here Maryam chooses how to proceed. Here the two agents negotiate the cutting sequence. And here code checks the terms of the smart contract. Layla approves the drawing. Maryam authorizes production. Software verifies the factory receipt. That’s how Arvelom works. Agents negotiate. Code checks the terms. People make the decisions.",
+  "chapters": [
+    {
+      "timestamp": "0:02",
+      "start_seconds": 2,
+      "end_seconds": 95,
+      "title": "Client request and backtested conflict check",
+      "summary": "Rami submits the Dubai hotel sign relocation request directly in the compiled portal (running agents on local DeepSeek Flash), triggering a schedule-conflict check backtested to flag risk five hours before work began.",
+      "visual_description": "Full-frame recording of the compiled Arvelom portal opens on the Dubai hotel client channel submitting a sign relocation request and triggering a backtested schedule check.",
+      "watch_url": "https://arvelom.com/watch/by-2-pm-ui-flow/?t=2"
+    },
+    {
+      "timestamp": "1:35",
+      "start_seconds": 95,
+      "end_seconds": 148,
+      "title": "Agent negotiation and first smart contract",
+      "summary": "Maryam's agent negotiates with the factory agent to cut 14 standard panels first and hold the 2 sign panels until 2 PM under a signed smart contract, showing Tariq's $500 director sign-off boundary and tamper detection.",
+      "visual_description": "Inside the workspace, two agents negotiate the cutting sequence under a first smart contract showing exact pricing, authority boundaries, and cryptographic sign-off.",
+      "watch_url": "https://arvelom.com/watch/by-2-pm-ui-flow/?t=95"
+    },
+    {
+      "timestamp": "2:28",
+      "start_seconds": 148,
+      "end_seconds": 194,
+      "title": "Sign geometry contract and manager visibility",
+      "summary": "Layla's agent sets the dimensions, software generates the shifted sign drawing, and a second deterministic smart contract checks geometry (21 cm clearance vs 15 cm minimum), while the manager inspects project history and messages Layla.",
+      "visual_description": "A second smart contract checks deterministic drawing geometry and clearances while the manager reviews project conversations and queries status through an agent.",
+      "watch_url": "https://arvelom.com/watch/by-2-pm-ui-flow/?t=148"
+    },
+    {
+      "timestamp": "3:14",
+      "start_seconds": 194,
+      "end_seconds": 226,
+      "title": "Design approval, release, and 1:47 receipt",
+      "summary": "Layla checks the waterfront sightline and approves the design, Maryam authorizes production, and at 1:47 PM code verifies the factory receipt's batch number, drawing revision, and file fingerprint.",
+      "visual_description": "Layla approves the revised sightline, Maryam authorizes production, and deterministic code verifies the 1:47 PM factory receipt with 13 minutes to spare.",
+      "watch_url": "https://arvelom.com/watch/by-2-pm-ui-flow/?t=194"
+    },
+    {
+      "timestamp": "3:46",
+      "start_seconds": 226,
+      "end_seconds": 295,
+      "title": "Client confirmation and full process map",
+      "summary": "With no extra cost and schedule intact, Rami signs post-facto confirmation himself and the walkthrough opens the graphical process map showing every human, agent, and code step.",
+      "visual_description": "The portal completes client digital confirmation, preserves signed version history, and displays the full graphical process map.",
+      "watch_url": "https://arvelom.com/watch/by-2-pm-ui-flow/?t=226"
+    }
+  ],
+  "scene_walkthrough_count": 5,
+  "scene_walkthrough_url": "https://arvelom.com/agents/videos/by-2-pm-ui-flow.json",
+  "scene_walkthrough": [
+    {
+      "timestamp": "0:02",
+      "start_seconds": 2,
+      "end_seconds": 95,
+      "title": "Live compiled portal: client request, conflict detection, and 5-hour backtest",
+      "on_screen": "Live recording of a real compiled Arvelom portal (synthetic reference scenario): hotel representative Rami submits a direct portal request (agent or direct human input both work) to move the HOTEL sign one bay left before Dec 10 at no extra cost; panel cutting starts at noon; the app flags a factory schedule conflict using Version 2 of a rule backtested on past site B-12 (5 hours ahead of work).",
+      "scene_meaning": "The compiled portal shows working role screens and a backtested schedule-conflict check on a synthetic reference case (generalized <=20-minute generation across arbitrary industries is planned).",
+      "watch_url": "https://arvelom.com/watch/by-2-pm-ui-flow/?t=2"
+    },
+    {
+      "timestamp": "1:35",
+      "start_seconds": 95,
+      "end_seconds": 148,
+      "title": "Agent-to-agent cutting queue negotiation, first smart contract, and $500 signature check",
+      "on_screen": "Project manager Maryam checks panel widths (cannot swap) and starts agent negotiation: factory agent agrees to cut 14 standard panels first and hold 2 sign panels until 2 PM. The first declarative smart contract locks price, deadline, and panel list; signing-policy screen shows a $500 surcharge would require commercial director Tariq's digital signature, and adding a single zero to the price breaks signature verification; zero surcharge confirmed -> new cutting schedule grants 2 extra hours.",
+      "scene_meaning": "Shows live portal agent negotiation, explicit authority ceilings ($500 director gate), and cryptographic tamper detection in action.",
+      "watch_url": "https://arvelom.com/watch/by-2-pm-ui-flow/?t=95"
+    },
+    {
+      "timestamp": "2:28",
+      "start_seconds": 148,
+      "end_seconds": 194,
+      "title": "Second smart contract (15 cm vs. 21 cm clearance) and owner full-conversation visibility",
+      "on_screen": "Designer Layla generates revised drawing DR-02; second smart contract deterministically checks 15 cm minimum side clearance and confirms 21 cm actual clearance on both sides. Next, the manager/owner workspace displays the original client request, internal discussions, and contractor agent negotiations in one place; the owner asks his agent for live status, messages Layla both via agent and directly for a waterfront sightline view, and Layla verifies all five letters of HOTEL are visible.",
+      "scene_meaning": "Demonstrates deterministic geometry validation alongside direct owner observability across human chats and agent negotiations in one workspace.",
+      "watch_url": "https://arvelom.com/watch/by-2-pm-ui-flow/?t=148"
+    },
+    {
+      "timestamp": "3:14",
+      "start_seconds": 194,
+      "end_seconds": 226,
+      "title": "Layla signs DR-02, production release, and 1:47 PM receipt hash verification",
+      "on_screen": "Layla signs drawing DR-02 and Maryam authorizes production release; at 1:47 PM (13 minutes before the 2 PM cutoff) the factory receipt arrives and deterministic code verifies batch number, drawing revision, and cryptographic file fingerprint — exact match.",
+      "scene_meaning": "Shows end-to-end cryptographic verification closing the exact 'factory confirmed old revision' failure mode.",
+      "watch_url": "https://arvelom.com/watch/by-2-pm-ui-flow/?t=194"
+    },
+    {
+      "timestamp": "3:46",
+      "start_seconds": 226,
+      "end_seconds": 295,
+      "title": "Post-facto customer sign-off, signed digital record, and live graphical process map",
+      "on_screen": "Because there is zero surcharge and schedule holds, step 7 runs customer confirmation after factory release (Rami signs himself -> Confirmed); the Digital Record trace binds each signature to the exact approved version; finally, the portal opens the full interactive graphical process map and steps across every executor node: Code -> Maryam -> Agent+Agent -> Smart Contract Code -> Layla -> Maryam -> Factory Receipt Verification Code.",
+      "scene_meaning": "Shows both full signed decision traceability and the live graphical process map generated from the exact same specification as the running portal.",
+      "watch_url": "https://arvelom.com/watch/by-2-pm-ui-flow/?t=226"
+    }
+  ],
+  "claims": [
+    {
+      "text": "Live walkthrough of a real compiled Arvelom interface generated from built-in components for the synthetic By 2 PM change-control scenario — including human and agent messaging, smart-contract checks, bounded delegation, and cryptographic sign-off.",
+      "status": "built",
+      "caveats": [
+        "Demonstrates a real compiled Arvelom application running a synthetic reference scenario.",
+        "The ~20-minute initial build mentioned in the film narration is illustrative framing for this reference portal rather than a timed guarantee; generalized <=20-minute generation across arbitrary new industries remains on the roadmap."
+      ]
+    },
+    {
+      "text": "Generalized <=20-minute application generation across arbitrary new industries remains on the roadmap.",
+      "status": "planned",
+      "caveats": []
+    }
+  ],
+  "related_slugs": [
+    "reengineering-work",
+    "by-2-pm",
+    "smart-contracts",
+    "from-ai-agents-to-predictable-processes"
+  ],
+  "related_videos": [
+    {
+      "slug": "reengineering-work",
+      "title": "Bayline · One order, one specification",
+      "section": "flows",
+      "duration_label": "4:46",
+      "watch_url": "https://arvelom.com/watch/reengineering-work/",
+      "json_url": "https://arvelom.com/agents/videos/reengineering-work.json"
+    },
+    {
+      "slug": "by-2-pm",
+      "title": "By 2 PM",
+      "section": "cases",
+      "duration_label": "2:36",
+      "watch_url": "https://arvelom.com/watch/by-2-pm/",
+      "json_url": "https://arvelom.com/agents/videos/by-2-pm.json"
+    },
+    {
+      "slug": "smart-contracts",
+      "title": "Smart Contracts",
+      "section": "overview",
+      "duration_label": "1:17",
+      "watch_url": "https://arvelom.com/watch/smart-contracts/",
+      "json_url": "https://arvelom.com/agents/videos/smart-contracts.json"
+    },
+    {
+      "slug": "from-ai-agents-to-predictable-processes",
+      "title": "From AI Agents to Predictable Processes",
+      "section": "overview",
+      "duration_label": "1:57",
+      "watch_url": "https://arvelom.com/watch/from-ai-agents-to-predictable-processes/",
+      "json_url": "https://arvelom.com/agents/videos/from-ai-agents-to-predictable-processes.json"
+    }
+  ]
+}

@@ -1,0 +1,166 @@
+{
+  "schema_version": "arvelom.agents/1.0",
+  "locale": "en",
+  "id": "why-arvelom",
+  "slug": "why-arvelom",
+  "section": "overview",
+  "kind": "series_chapter",
+  "order": 7,
+  "title": "Why Arvelom?",
+  "tagline": "Why compiled process infrastructure beats ad-hoc agent scripts.",
+  "topics": [
+    "why-not-diy-agents",
+    "backtesting",
+    "edge-cases",
+    "compiler"
+  ],
+  "duration_seconds": 155,
+  "duration_label": "2:35",
+  "updated_at": "2027-01-01",
+  "watch_url": "https://arvelom.com/watch/why-arvelom/",
+  "json_url": "https://arvelom.com/agents/videos/why-arvelom.json",
+  "hls_url": "https://media.arvelom.com/why-arvelom/playlist.m3u8",
+  "stream_url": "https://media.arvelom.com/why-arvelom/video.mp4",
+  "poster_url": "https://media.arvelom.com/why-arvelom/poster.png",
+  "captions_vtt_url": "https://media.arvelom.com/why-arvelom/en.vtt",
+  "visual_description": "Traces subtle real-world edge cases like slash-delimited panel IDs breaking ad-hoc agent pipelines, contrasted with deterministic compiler backtesting across simulated histories.",
+  "transcript_status_notes": [
+    "The 'more than fifty billion tokens' figure reflects internal R&D automated fuzzing, simulation, and compiler-hardening activity — NOT an operational reliability proof metric and NOT indicative of typical buyer runtime token consumption.",
+    "'We replay difficult cases from that history' refers to synthetic/anonymized failure scenarios reconstructed from 2,750 anonymized, non-confidential process templates and generalized operational patterns compiled across the founders' 20+ years of work (no identifiable client records are included or replayed).",
+    "The A/B slash queue bug and duplicate/missing panel examples illustrate concrete failure classes explored on the synthetic hotel reference scenario.",
+    "Backtesting/replay works at the compiler and verification layer today; a self-service customer replay UI is planned."
+  ],
+  "transcript": "Why does your company need Arvelom if you can ask an AI agent to build your automation from scratch? Over twenty years of working with companies, we’ve collected thousands of business process models and a library of company policies. We replay difficult cases from that history on each new version of our compiler. That’s backtesting. Then we use AI to imagine new versions of those same processes. That gives us a growing library of simulated business experience. Remember the hotel order? The factory has sixteen panels. Two of them, A and B, need to move to the back of the queue to allow time for a revised drawing. The agent wrote their names together, separated by a slash. The factory software interpreted A/B as the name of a new panel and added it to the end of the queue. Now there were seventeen panels. And the two we wanted to postpone were still first in line to be cut. We fixed the error. Then we asked AI to imagine how else this process could fail. Sixteen panels. Everything looks right? One panel is listed twice. Another is missing. They’re different widths. That would leave a sixty-centimeter gap in the façade. That’s why we check every panel against the order before cutting. We test the entire journey of an order. What if the factory accepts the drawing, but the reply gets lost? What if an older version arrives after a restart? A fuzzer tries different combinations of inputs, actions, and failures. Formal verification can prove that a rule holds in every state the model allows. We even test the checks themselves. We deliberately remove a condition. Will the system catch the error? Every failure we find becomes a test for future releases. In the past month alone, our work on Arvelom involved more than fifty billion tokens. You get a working compiler. Arvelom turns your business process model into executable code, smart contracts, tests, and user interfaces. We’ve done the groundwork. And we keep improving Arvelom every day. You don’t have to start from scratch.",
+  "chapters": [
+    {
+      "timestamp": "0:01",
+      "start_seconds": 1,
+      "end_seconds": 34,
+      "title": "Why prompt-built automation breaks down",
+      "summary": "Explains why building automation from scratch with prompts misses real operational edge cases, and how Arvelom backtests its compiler against decades of process history and simulated experience.",
+      "visual_description": "Contrasts ad-hoc agent-coded scripts against formal process infrastructure shaped by decades of operational practice.",
+      "watch_url": "https://arvelom.com/watch/why-arvelom/?t=1"
+    },
+    {
+      "timestamp": "0:34",
+      "start_seconds": 34,
+      "end_seconds": 67,
+      "title": "The A/B slash queue-reordering bug",
+      "summary": "Panels A and B were meant to move to the back of a 16-panel queue, but writing A/B caused factory software to append a 17th panel while leaving A and B first in line to be cut.",
+      "visual_description": "Visualizes the intended deferral of panels A and B going wrong when the A/B string adds a 17th queue entry and leaves A and B first in line.",
+      "watch_url": "https://arvelom.com/watch/why-arvelom/?t=34"
+    },
+    {
+      "timestamp": "1:07",
+      "start_seconds": 67,
+      "end_seconds": 90,
+      "title": "Spotting duplicate and missing panels",
+      "summary": "Explores how a 16-panel schedule can appear valid at a glance while listing one panel twice and omitting another of different width — leaving a 60-centimeter gap in the facade.",
+      "visual_description": "A 16-panel schedule highlights one duplicated panel and one missing panel that look clean on casual inspection.",
+      "watch_url": "https://arvelom.com/watch/why-arvelom/?t=67"
+    },
+    {
+      "timestamp": "1:30",
+      "start_seconds": 90,
+      "end_seconds": 112,
+      "title": "Lost replies, restarts, and fuzzing",
+      "summary": "Tests the entire journey of an order against lost factory replies and stale versions arriving after a restart, using a fuzzer to simulate failures and formal verification to check modeled states.",
+      "visual_description": "Simulated network drops, lost replies, and post-restart stale versions run through automated fuzzing and formal verification.",
+      "watch_url": "https://arvelom.com/watch/why-arvelom/?t=90"
+    },
+    {
+      "timestamp": "1:52",
+      "start_seconds": 112,
+      "end_seconds": 155,
+      "title": "Testing the checks and compiler output",
+      "summary": "Deliberately removes a condition to test the checks themselves, turns each failure into a regression test, and summarizes how Arvelom compiles process models into code, smart contracts, tests, and interfaces.",
+      "visual_description": "Illustrates deliberately removing a required condition to confirm checks catch the missing rule, followed by compiled software outputs.",
+      "watch_url": "https://arvelom.com/watch/why-arvelom/?t=112"
+    }
+  ],
+  "scene_walkthrough_count": 5,
+  "scene_walkthrough_url": "https://arvelom.com/agents/videos/why-arvelom.json",
+  "scene_walkthrough": [
+    {
+      "timestamp": "0:01",
+      "start_seconds": 1,
+      "end_seconds": 34,
+      "title": "From prompt-built scripts to experience-backed testing",
+      "on_screen": "Contrasts asking an AI agent to build automation from scratch against mapping a process, drawing on 20 years of policies and models, backtesting, and running synthetic AI stress variants.",
+      "scene_meaning": "Frames why building operational systems from ad-hoc prompts leaves a long tail of unseen failure modes.",
+      "watch_url": "https://arvelom.com/watch/why-arvelom/?t=1"
+    },
+    {
+      "timestamp": "0:34",
+      "start_seconds": 34,
+      "end_seconds": 67,
+      "title": "The 'A/B' slash bug spawns a phantom 17th panel",
+      "on_screen": "Inside a 16-panel hotel-sign cutting queue, an agent instructed to move two panels to the back writes 'A/B'; naive software parses 'A/B' as a single new ID, appends a phantom 17th entry at the end, and leaves the original two panels first in line to be cut.",
+      "scene_meaning": "Concrete synthetic example of how subtle string/parsing assumptions in hand-prompted code create costly shop-floor errors.",
+      "watch_url": "https://arvelom.com/watch/why-arvelom/?t=34"
+    },
+    {
+      "timestamp": "1:07",
+      "start_seconds": 67,
+      "end_seconds": 90,
+      "title": "Duplicate and missing panels hide behind a matching total of 16",
+      "on_screen": "A second synthetic check shows a list with the expected count of 16 panels — yet containing two panel As, zero panel Bs, and a visible 60 cm gap on the finished sign.",
+      "scene_meaning": "Shows why naive count checks miss identity/completeness invariants.",
+      "watch_url": "https://arvelom.com/watch/why-arvelom/?t=67"
+    },
+    {
+      "timestamp": "1:30",
+      "start_seconds": 90,
+      "end_seconds": 112,
+      "title": "Lost factory replies, stale revisions after restarts, and fuzzing",
+      "on_screen": "Compares two drawings released to a factory when a network reply is lost or a service restarts, followed by automated fuzzing and formal verification.",
+      "scene_meaning": "Demonstrates how compiler-generated state machines and fuzzing test concurrency, restart, and receipt edge cases.",
+      "watch_url": "https://arvelom.com/watch/why-arvelom/?t=90"
+    },
+    {
+      "timestamp": "1:52",
+      "start_seconds": 112,
+      "end_seconds": 155,
+      "title": "Mutation testing ('testing the checks') and compiler reuse",
+      "on_screen": "A condition is deliberately removed to prove the automated checks catch the defect, adding a permanent regression test and compiling the hardened process so companies do not start from scratch.",
+      "scene_meaning": "Explains mutation testing and compiler-level reuse (internal R&D/fuzzing volume is not a reliability guarantee or buyer token spend).",
+      "watch_url": "https://arvelom.com/watch/why-arvelom/?t=112"
+    }
+  ],
+  "claims": [
+    {
+      "text": "Arvelom compiles business process models into executable code, smart contracts, tests, and user interfaces — hardened at the compiler and verification layer through automated failure simulation and fuzzing, mutation checks on the rules themselves, deterministic replay against recorded cases, and formal checks on modeled stage rules.",
+      "status": "built",
+      "caveats": [
+        "Deterministic historical replay works at the compiler and verification layer today; a self-serve customer UI for replaying past company records is planned on the roadmap."
+      ]
+    },
+    {
+      "text": "Narration references the founders' 20+ years of operational process experience and recent internal R&D engineering volume (50B+ tokens) as background on how the compiler is hardened.",
+      "status": "illustrative",
+      "caveats": []
+    }
+  ],
+  "related_slugs": [
+    "smart-contracts",
+    "from-ai-agents-to-predictable-processes"
+  ],
+  "related_videos": [
+    {
+      "slug": "smart-contracts",
+      "title": "Smart Contracts",
+      "section": "overview",
+      "duration_label": "1:17",
+      "watch_url": "https://arvelom.com/watch/smart-contracts/",
+      "json_url": "https://arvelom.com/agents/videos/smart-contracts.json"
+    },
+    {
+      "slug": "from-ai-agents-to-predictable-processes",
+      "title": "From AI Agents to Predictable Processes",
+      "section": "overview",
+      "duration_label": "1:57",
+      "watch_url": "https://arvelom.com/watch/from-ai-agents-to-predictable-processes/",
+      "json_url": "https://arvelom.com/agents/videos/from-ai-agents-to-predictable-processes.json"
+    }
+  ]
+}

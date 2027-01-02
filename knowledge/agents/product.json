@@ -1,0 +1,115 @@
+{
+  "schema_version": "arvelom.agents/1.0",
+  "locale": "en",
+  "available_locales": [
+    "en"
+  ],
+  "updated_at": "2027-01-02",
+  "overview": "Arvelom builds and compiles one consistent formal model of your company — linked processes, shared policies, roles, AI agents, authorities, limits, and people together — directly into standalone readable Python 3.12+ / embedded SQLite software and a synced live ARIS eEPC visual map on your own servers. Change rules in plain language, formally verify modeled paths, contracts, and limits upfront, validate generated code with automated tests from the same revision, confirm live execution inside the compiled software through signed local records, capture every human and AI interaction in a unified local data layer for visibility, process improvement, and future local model fine-tuning, and backtest/replay changes on sanitized past cases before rollout — without repeatedly spending developer cycles and AI-agent tokens rebuilding standard organizational scaffolding from scratch, running over pluggable bottom-layer model runners (Codex CLI, Claude Code CLI, Antigravity CLI, or any OpenAI-compatible HTTP API out of the box, plus Gemini CLI, OpenCode, or equivalents via a thin standard adapter) with zero proprietary runtime, zero telemetry, and $0 per-execution fees.",
+  "built_vs_planned_summary": {
+    "note": "Clear Day-1 boundary across the website and 15-film catalog. Where film narration uses present tense for roadmap items, this boundary and each film JSON's transcript_status_notes govern.",
+    "built_today": [
+      "Deterministic compiler and verification engine (also exposed as an isolated single-tenant pilot environment during founder-led pilots) compiling formal process-step specifications into a complete deterministic technological and organizational layer in standalone readable Python 3.12+ / embedded SQLite software (executable transition orchestration, linked processes compiled together within one formal operating model with a shared transactional cross-process data and artifact layer, department handoff contracts with SLA and escalation, isolated external participant/agent boundary, ready-to-run role web portal + local CLI, shared local transactional SQLite database, declarative stage contracts, artifact integrity checks, bundled offline test suite) running on Linux, macOS, or container servers with zero proprietary runtime or telemetry — generating for every AI step its typed prompt/instruction contract, allowlisted tools, strict I/O schemas, visibility bounds, and permitted failure modes alongside transactional state transitions (domain calculations and external API/CLI connectors live inside generated typed steps and adapters checked strictly against contracts).",
+      "Declarative AI-session scoping & governed memory (compiler + pluggable runtime modules): process specs declaratively select a single-step session or a persistent session across a case, multiple functions, or a shared room, with static compile-time checks blocking unsafe combinations (such as cross-case shared sessions on raw PII, blind audit, or four-eyes control), plus a pluggable managed-session runtime module providing PII/secret-scrubbed context handover with crash-recovery logs. Structured data, documents, dialogues, and decisions pass across steps of a case out of the box in local SQLite; managed cross-case experience memory scrubs PII/secrets into quarantine, requires explicit process-owner approval before activation, injects entries strictly as revocable advisory guidance (never autonomous rule editing), and enforces blind-reviewer isolation (turnkey out-of-the-box long cross-step session auto-management and visual portal session-admin/memory-curation UIs are planned).",
+      "Formal graphical notation & compiled visual process maps (ARIS eEPC): deterministic one-way projection from the formal specification into an interactive graphical process map and live portal map compiled from the exact same specification revision as the generated code (so map and generated code match on every compile; if exported code is hand-edited directly, update the spec and recompile to keep the map current). Covers events, functions/steps, XOR (exclusive choice), AND (parallel split/join), and threshold OR (k-of-n and time-bounded parallel joins), documents/schemas, state stores, explicit human/AI/code/external-counterparty roles, escalations, rollback/compensation chains, and async cross-process events across five linked views (hierarchical eEPC map with subprocess drill-down, roles/authority/escalation/org map, objectives & metrics, AS-IS vs. TO-BE comparison, and open-questions/policy-conflict badges), with click-through node inspection of inputs, outputs, failure branches, policy clauses, permissions, and code/test links (RU/EN labels).",
+      "Upfront formal verification & automated hardening: static process-path checks catching bypassed approval or term gates, mathematical verification of declarative non-blockchain stage smart contracts and modeled authority/numerical bounds, machine-readable verification receipts (separating proven checks, assumptions, and unverified scope), automated failure simulation/fuzzing, mutation checks, and compiler-layer deterministic replay against synthetic or sanitized cases.",
+      "Non-blockchain declarative stage contracts bound by customer-controlled asymmetric digital signatures with per-role limits, key rotation, and key revocation.",
+      "Fast typed API/CLI connectors to existing software: when existing ERP (1C, SAP, bespoke), CRM, clinic MIS (medical information system), telephony, billing, corporate PostgreSQL, and email/PDF systems expose accessible APIs, webhooks, or exports, coding agents draft a typed HTTP/REST or local CLI connector in ~10–30 minutes (with access approvals, credentials, field mapping, and full production acceptance testing scoped separately), checked strictly by the compiler against declared read/write scopes, schemas, and error outcomes and preserved across normal recompilations.",
+      "Unified local SQLite process store & built-in owner observability: each compiled application (including linked processes compiled together within one formal operating model) persists all workflow activity locally on your own servers in one unified local transactional SQLite database (storing both canonical workflow records and portal conversations, digital signatures, delegations, and audit entries alongside SHA-256 integrity-verified attachments, with signed releases binding transitions, signature receipts, and audit entries atomically) — requiring no separate DB server cluster while your existing ERP and corporate PostgreSQL remain your systems of record connected via typed adapters (DB-agnostic storage boundary in the exported readable Python runtime). Linked per case: human portal conversations with strict human-vs-AI authorship attribution, AI agent messages/proposals/portal A2A negotiation outcomes, every state transition and decision (who/when/step/rule), every rejected or blocked action attempt, digital signatures, key registry, signed AI delegation contracts with numerical limits/deadlines, key rotation/revocation logs, contract/limit checks, and SHA-256 document/attachment hashes. Built-in inspection today includes an owner portal view (processes/cases, counters, key & delegation inventory, overview chat), shared per-role workspace, verified signature cards, collapsible per-case audit journal, strict role-scoped isolation (including anonymized auditor view), portal UI/JSON summaries, and direct local SQL queries — with versioned side-by-side rollouts and local sessions behind the buyer's reverse proxy.",
+      "Two-layer pluggable model-invocation runtime (no AI vendor lock-in): out of the box (configured via flags or environment variables without changing process logic), compiled apps support native runners for Codex CLI, Claude Code CLI, and Antigravity CLI, plus a built-in OpenAI-compatible HTTP API client (/chat/completions with configurable endpoint, key, and model name covering cloud APIs, local open-weight servers such as vLLM/Ollama, and scripted API wrappers). Other coding-agent CLIs (such as Gemini CLI, OpenCode, or equivalents) and custom API protocols plug in via a thin standard adapter or OpenAI-compatible gateway without touching the spec, database, or portal UI — while the generated deterministic layer above checks every AI output against declared schemas and limits, logs audits, verifies signatures, and routes failures or violations to rejection or human escalation (re-test each step before switching models, as AI quality varies by model; third-party cloud APIs/subscriptions follow each provider's terms and data policies).",
+      "Local open-weight model spec authoring via MCP (bounded tasks): engineered and internally tested on compact local GPU workstations and on-premises inference clusters so teams can author and edit AS-IS/TO-BE specs without sending process drafts to cloud LLM providers — testable live on request during Call 1 or a pilot (no external authoring benchmark published yet; results vary by model tool-calling quality and hardware).",
+      "Model Lab per-task evaluation methodology comparing deterministic code, local models, and cloud models per operational step under human approval (Synthetic tasks, 22 December 2026, first attempt shown. A person approves every decision. Not production validation. Covers 24 synthetic test cases — 4 tasks × 6 variations across 4 operational functions)."
+    ],
+    "planned_roadmap": [
+      "Dynamic cross-process orchestration across separate independent packages (multi-package portfolio runtime) and guided topology navigation (today linked processes compile together within one formal operating model with a shared transactional data layer and department handoff contracts).",
+      "Multi-user remote hosted MCP compiler gateway for commercial licensing (Option 2 Monthly MCP Subscription and Option 1 hosted MCP access, with per-client workspace isolation and post-export purge).",
+      "Optional two-way visual drag-and-drop canvas editing (today rules are updated conversationally through validated AI/MCP/CLI edits and the interactive ARIS eEPC map recompiles automatically so owners confirm visually without needing to drag boxes manually), multi-user live canvas collaboration, and public two-way BPMN 2.0 XML import/export.",
+      "Optional pre-packaged connector templates for popular ERP/CRM/messenger tools (today systems with accessible APIs, webhooks, or exports connect via typed HTTP/REST or CLI adapters).",
+      "Self-service customer replay UI, cross-process BI/bottleneck/SLA dashboards and owner report builders, automatic capture of external messenger/email chats outside connected intake adapters (Telegram/WhatsApp/Slack/Email), one-click PDF/CSV/Excel audit archive exports, turnkey DWH/SIEM connectors, turnkey out-of-the-box long cross-step AI-session auto-management and session-admin/memory-curation UIs in every standard web portal, and standalone client-facing web/PDF proof-report exports (compiler-layer replay, built-in owner portal view, collapsible per-case audit journal, direct local SQL access, machine-readable verification receipts, and pluggable managed-session / quarantined-memory runtime modules are built today).",
+      "Full-process recording pipeline for continuous Model Lab re-testing against a company's own operational history and automated local LoRA fine-tuning pipelines on team-approved examples.",
+      "Broader program-wide formal verification beyond modeled paths and declarative stage contracts, plus generalized <=20-minute automated compilation across arbitrary new industries.",
+      "Standalone packaged offline fallback compiler binary for Option 1 continuity (scheduled ahead of the first Option 1 commercial contract; contractual delivery on objective continuity triggers, with optional third-party software escrow available upon request, while routine commercial compilation uses the planned hosted MCP service).",
+      "Broader local-model authoring parity across arbitrary complex multi-industry workflows.",
+      "Multi-node high availability and native built-in external RDBMS backends (such as PostgreSQL) for the workflow engine's own internal state, automated in-place migration of active in-flight cases across breaking schema changes, external KMS/HSM or participant-device signing, and native enterprise SSO/OIDC/SAML. (Live records stay on your own servers with zero Arvelom cloud egress, and local open-weight models keep AI inference on-prem too; third-party SOC 2 Type II, ISO 27001, HIPAA/BAA certifications and external portal penetration testing are not held today.)"
+    ]
+  },
+  "capabilities": [
+    {
+      "id": "process-compilation",
+      "title": "From Formalized Process to Owned Full-Stack Software",
+      "status": "built",
+      "description": "Map how your business operates today (AS-IS), design clear target rules and authority bounds (TO-BE), and compile the specification into a standalone, human-readable Python 3.12+ / SQLite application bundle (with minimal pinned standard cryptographic dependencies when signing is enabled) containing role workspaces, external channels, negotiation rules, declarative stage contracts, automated tests, and deterministic checks.",
+      "caveats": [
+        "Domain-specific business calculations stay in explicit verified code; generalized <=20-minute compilation across arbitrary new industries is on the roadmap."
+      ]
+    },
+    {
+      "id": "formal-graphical-notation",
+      "title": "Formal Graphical Notation (ARIS eEPC) — Visual Truth Bound to Code",
+      "status": "built",
+      "description": "Every formal specification deterministically compiles into an interactive ARIS eEPC graphical process map and live portal map generated from the exact same spec revision as the compiled code — covering events, steps, XOR / AND / threshold OR logic (k-of-n and time-bounded parallel joins), documents, state stores, explicit human/AI/code/external roles, escalations, rollback chains, and async cross-process events across five linked views (process hierarchy with drill-down, roles/authority/org map, goals/metrics, AS-IS vs. TO-BE, and open-question/policy-conflict badges). Founders and operations managers inspect the real approval rules and operating logic visually without reading Python, avoiding the manual drift of hand-drawn Miro or draw.io diagrams (if exported code is edited directly, update the spec and recompile to keep the map current).",
+      "caveats": [
+        "Interactive read-only viewer and live portal map (one-way spec -> visual projection) are built today; direct two-way visual canvas editing, multi-user live canvas collaboration, and public BPMN 2.0 XML import/export are planned."
+      ]
+    },
+    {
+      "id": "ownership-and-portability",
+      "title": "Autonomous Owned Code, Fast API Connectors & Model Freedom",
+      "status": "built",
+      "description": "Compiled applications belong to your company (including pilot builds) and run autonomously on your Linux, macOS, or container servers with zero proprietary runtime, zero telemetry, and $0 per-execution fees. Connect existing ERP, CRM, MIS, telephony, corporate PostgreSQL, and email/PDF systems today via typed HTTP/REST or CLI adapters against accessible APIs or exports, and swap AI models across local open-weight models, cloud APIs, or existing subscriptions while deterministic code enforces your rules (re-test each step before switching, as Model Lab's synthetic tests show AI task fitness varies sharply by model and task — see /agents/videos/model-lab.json).",
+      "caveats": [
+        "Optional pre-packaged connector templates and automated local LoRA fine-tuning are planned; third-party cloud APIs/subscriptions follow each provider's terms; see /agents/architecture.json for the 5-route data boundary."
+      ]
+    },
+    {
+      "id": "formal-verification-and-smart-contracts",
+      "title": "Upfront Formal Verification, Stage Smart Contracts & Digital Signatures",
+      "status": "built",
+      "description": "Before live execution, Arvelom statically checks modeled process paths to flag any route bypassing required approvals or term checks, mathematically verifies declarative non-blockchain stage smart contracts and numerical/authority bounds, and hardens generated Python via fuzzing, mutation tests, and compiler-layer replay. Customer-controlled revocable digital signatures bind key decisions to exact terms, prices, and file revisions.",
+      "caveats": [
+        "Verification covers modeled process paths, declarative stage contracts, and modeled authority/numerical bounds; standalone web/PDF proof exports, self-serve replay UI, and broader program-wide proofs are on the roadmap."
+      ]
+    },
+    {
+      "id": "governed-agent-operations",
+      "title": "People, Agents & External Partners in One Governed Process",
+      "status": "built",
+      "description": "Customers, suppliers, employees, and their AI agents collaborate through structured role-scoped channels (and email/PDF intake adapters for non-portal suppliers). Agents analyze and negotiate within explicit delegated limits, deterministic code checks every handoff and revision receipt, and owners retain full visibility and final sign-off.",
+      "caveats": [
+        "The live walkthrough (By 2 PM · Moving the hotel sign) shows a real compiled reference portal running a synthetic operational scenario."
+      ]
+    },
+    {
+      "id": "model-lab",
+      "title": "Model Lab — Per-Step Model Evaluation Methodology",
+      "status": "built",
+      "description": "Structured per-step evaluation comparing deterministic code, local open-weight models, and cloud models across business functions and authority levels, demonstrated on 24 synthetic test cases (4 tasks × 6 variations across 4 operational functions) under human approval.",
+      "caveats": [
+        "Synthetic tasks, 22 December 2026, first attempt shown. A person approves every decision. Not production validation.",
+        "Continuous customer-history recording and automated local LoRA fine-tuning are planned roadmap capabilities."
+      ]
+    }
+  ],
+  "how_it_compares": [
+    {
+      "alternative": "Ad-hoc coding-agent scripts (Claude Code / Codex / custom prototypes)",
+      "difference": "A quick solo script works for one person — yet as soon as an operating company has 5–10+ people coordinating across digital and physical work (roles, AI agents, code, document revisions, customer/supplier handoffs, and approvals), keeping code, limits, revision guards, permissions, tests, audit logs, and visual maps synchronized across repeated rule changes becomes costly and fragile. Arvelom sits above Codex, Claude Code, Gemini/Antigravity, OpenCode, or HTTP APIs as a compiler and organizational standard library: update one rule in the formal model, backtest/replay on sanitized past cases, formally verify modeled paths and contracts upfront, and regenerate code and the synced ARIS eEPC map cleanly instead of repeatedly rebuilding standard coordination scaffolding."
+    },
+    {
+      "alternative": "Custom internal builds on durable workflow engines (Temporal / LangGraph) + bespoke libraries",
+      "difference": "Keep your developers focused on domain calculations and thin typed API adapters to existing ERP/CRM/MIS/PostgreSQL systems while Arvelom compiles and re-verifies the entire cross-role organizational layer around them. Custom adapters stay separated, survive normal spec recompiles, and remain reusable outside Arvelom — while Arvelom generates and re-checks role portals, human/AI chats, typed AI step contracts, delegation ceilings, digital signatures, revision-bound approval invalidation, blocked-attempt logging, owner case observability, formal bypass checks, and synced ARIS eEPC maps on every policy update."
+    },
+    {
+      "alternative": "Enterprise BPM suites (Appian, ServiceNow, Camunda) and workflow automation tools (n8n, Zapier, Power Automate)",
+      "difference": "Classical BPM suites lock execution inside heavy licensed vendor runtimes staffed by specialist BPM teams, rather than compiling business specifications into standalone owned Python/SQLite code. Automation tools (n8n, Zapier, Power Automate) handle API triggers, branching, and approval flows inside their own runtime without upfront static path verification, declarative stage smart contracts, or synced formal company models. Arvelom compiles formal multi-role models into lightweight standalone Python/SQLite applications with zero platform runtime rent, upfront formal checks, compiled per-step AI bounds, and live ARIS eEPC maps."
+    },
+    {
+      "alternative": "Traditional rented SaaS and rigid ERP",
+      "difference": "Rented SaaS forces operating rules into rigid vendor molds and perpetual per-seat/execution rent. Arvelom compiles cross-system operating models into owned standalone software on your own servers while connecting straight into existing ERP, CRM, MIS, and corporate PostgreSQL via fast typed API/CLI adapters."
+    },
+    {
+      "alternative": "Single-vendor AI ecosystems & personal AI assistants",
+      "difference": "Personal AI assistants boost individual work, yet across 10 or 50 employees they bury operating rules inside scattered local sessions and tie logic to one AI vendor. Arvelom keeps AI models interchangeable across local open-weight and cloud options inside one consistent, enterprise-owned formal model with a unified local data layer."
+    }
+  ]
+}

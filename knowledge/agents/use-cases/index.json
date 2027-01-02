@@ -1,0 +1,261 @@
+{
+  "schema_version": "arvelom.agents/1.0",
+  "locale": "en",
+  "available_locales": [
+    "en"
+  ],
+  "updated_at": "2027-01-02",
+  "common_operational_failure_modes": [
+    "Missing substitution or authority rules when a key approver is unavailable.",
+    "Costly rework caused by mid-flight changes after downstream work or manufacturing has already started.",
+    "Conflicts between written company procedures and how approvals actually happen in chat and email.",
+    "Manual handoff errors and version mix-ups across departments, suppliers, and external contractors."
+  ],
+  "scenarios_note": "Industry scenarios (Bayline Anchor Works, Orchid Quay Dental, By 2 PM, and Fashion) illustrate how operational workflows run in Arvelom based on real-world process experience; Bayline · One order, one specification and By 2 PM · Moving the hotel sign walk through compiled Arvelom interface workflows on those synthetic reference scenarios.",
+  "scenarios": [
+    {
+      "id": "bayline-anchor-works",
+      "slug": "bayline-anchor-works",
+      "section": "cases",
+      "title": "Bayline Anchor Works",
+      "tagline": "New drawing. New price?",
+      "duration_seconds": 215,
+      "duration_label": "3:35",
+      "topics": [
+        "illustrative-scenario",
+        "manufacturing",
+        "drawing-revision",
+        "engineering-check",
+        "freight-margin",
+        "audit-trail"
+      ],
+      "watch_url": "https://arvelom.com/watch/bayline-anchor-works/",
+      "video_json_url": "https://arvelom.com/agents/videos/bayline-anchor-works.json",
+      "related_slugs": [
+        "reengineering-work",
+        "orchid-quay-dental",
+        "by-2-pm",
+        "fashion-house",
+        "smart-contracts"
+      ],
+      "transcript_status_notes": [
+        "Illustrative fictional manufacturing scenario, not a live customer deployment.",
+        "A buyer's external consumer AI assistant (such as Gemini in this story) operates outside the company's private server; data shared through a counterparty's own assistant depends on that external provider."
+      ],
+      "claims": [
+        {
+          "text": "Illustrative manufacturing scenario set at a fictional Texas supplier (Bayline Anchor Works), demonstrating private drawing checks, machine-log verification, engineering analysis, margin-bounded repricing, controlled shop release, and director audit traceability in Arvelom.",
+          "status": "illustrative",
+          "caveats": [
+            "Illustrative fictional manufacturing scenario rather than a named live customer deployment."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "orchid-quay-dental",
+      "slug": "orchid-quay-dental",
+      "section": "cases",
+      "title": "Orchid Quay Dental",
+      "tagline": "Two dentists. One trip?",
+      "duration_seconds": 151,
+      "duration_label": "2:31",
+      "topics": [
+        "illustrative-scenario",
+        "healthcare",
+        "dental-clinic",
+        "private-records",
+        "multi-specialist-scheduling",
+        "smart-contracts"
+      ],
+      "watch_url": "https://arvelom.com/watch/orchid-quay-dental/",
+      "video_json_url": "https://arvelom.com/agents/videos/orchid-quay-dental.json",
+      "related_slugs": [
+        "bayline-anchor-works",
+        "by-2-pm",
+        "fashion-house",
+        "smart-contracts"
+      ],
+      "transcript_status_notes": [
+        "Illustrative fictional clinic scenario, not a live patient deployment.",
+        "A patient's external consumer AI assistant (such as ChatGPT in this story) operates outside the clinic's network — the closing line 'Her records stay inside the clinic' refers strictly to clinic-held clinical records stored in the clinic's local database, NOT data a patient independently chooses to share through an external third-party assistant. Arvelom does NOT currently hold third-party HIPAA, PDPA, ISO 27001, or SOC 2 certifications or BAAs — healthcare deployments require separate clinical-safety and regulatory compliance."
+      ],
+      "claims": [
+        {
+          "text": "Illustrative healthcare clinic scenario set in a fictional Singapore practice (Orchid Quay Dental), demonstrating multi-specialist scheduling, smart-contract slot checks, private local record processing, director traceability, and verified estimate delivery in Arvelom.",
+          "status": "illustrative",
+          "caveats": [
+            "Illustrative fictional clinic scenario rather than a live patient deployment."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "by-2-pm",
+      "slug": "by-2-pm",
+      "section": "cases",
+      "title": "By 2 PM",
+      "tagline": "Prevent costly rework before a hard cutoff.",
+      "duration_seconds": 156.5,
+      "duration_label": "2:36",
+      "topics": [
+        "illustrative-scenario",
+        "construction",
+        "change-control",
+        "schedule-conflict"
+      ],
+      "watch_url": "https://arvelom.com/watch/by-2-pm/",
+      "video_json_url": "https://arvelom.com/agents/videos/by-2-pm.json",
+      "related_slugs": [
+        "by-2-pm-ui-flow",
+        "bayline-anchor-works",
+        "orchid-quay-dental",
+        "fashion-house"
+      ],
+      "transcript_status_notes": [
+        "Illustrative fictional industry scenario, not a live customer deployment (note: this story illustrates a Tuesday-before-Wednesday warning, whereas the separate synthetic portal walkthrough By 2 PM · Moving the hotel sign illustrates a five-hour pre-work warning).",
+        "Backtesting a proposed rule against historical cases works at the compiler and verification layer today; a self-service customer replay UI is planned."
+      ],
+      "claims": [
+        {
+          "text": "Illustrative construction change-control scenario based on real-world operational experience, paired with the live compiled interface walkthrough in By 2 PM · Moving the hotel sign.",
+          "status": "illustrative",
+          "caveats": [
+            "Illustrative scenario rather than a named live customer deployment."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fashion-house",
+      "slug": "fashion-house",
+      "section": "cases",
+      "title": "Fashion",
+      "tagline": "Keep the whole show on schedule.",
+      "duration_seconds": 155.5,
+      "duration_label": "2:35",
+      "topics": [
+        "illustrative-scenario",
+        "fashion",
+        "supplier-portal",
+        "quality-verification"
+      ],
+      "watch_url": "https://arvelom.com/watch/fashion-house/",
+      "video_json_url": "https://arvelom.com/agents/videos/fashion-house.json",
+      "related_slugs": [
+        "bayline-anchor-works",
+        "orchid-quay-dental",
+        "by-2-pm"
+      ],
+      "transcript_status_notes": [
+        "Illustrative fictional industry scenario, not a live customer deployment.",
+        "Automated local vision model fine-tuning ('you can fine-tune a local model to spot differences in color, weave and texture') and self-service customer backtesting UI ('The team tests both paths on past orders') are PLANNED roadmap capabilities (compiler-layer historical replay is built today)."
+      ],
+      "claims": [
+        {
+          "text": "Illustrative industry scenario based on real-world process experience and conversations with practitioners, showing how supplier photo verification, budget-bounded negotiation, and director approval run in Arvelom.",
+          "status": "illustrative",
+          "caveats": [
+            "Illustrative scenario rather than a named live customer deployment; local vision model fine-tuning on approved samples is planned."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "reengineering-work",
+      "slug": "reengineering-work",
+      "section": "flows",
+      "title": "Bayline · One order, one specification",
+      "tagline": "From AS-IS interview and TO-BE design to a compiled multi-role Bayline workflow across different CLIs and APIs.",
+      "duration_seconds": 286,
+      "duration_label": "4:46",
+      "topics": [
+        "ui-walkthrough",
+        "synthetic-reference",
+        "manufacturing",
+        "as-is-to-be",
+        "two-layer-architecture",
+        "custom-tool-adapter",
+        "audit-trail",
+        "digital-signatures"
+      ],
+      "watch_url": "https://arvelom.com/watch/reengineering-work/",
+      "video_json_url": "https://arvelom.com/agents/videos/reengineering-work.json",
+      "related_slugs": [
+        "bayline-anchor-works",
+        "by-2-pm-ui-flow",
+        "from-process-to-code",
+        "smart-contracts"
+      ],
+      "transcript_status_notes": [
+        "Walkthrough illustrating the compiled Bayline Anchor Works workflow on a synthetic manufacturing scenario (Houston, Texas), not a live customer deployment.",
+        "Connecting Arvelom to OpenCode uses a thin standard adapter or MCP integration on top of Arvelom's pluggable model-invocation layer (out-of-the-box runners today cover Codex CLI, Claude Code CLI, Antigravity CLI, and OpenAI-compatible HTTP APIs; hosted multi-user MCP is planned while isolated pilot compilation is built today).",
+        "A buyer's external consumer AI assistant (such as Gemini shown on customer Luis Ortiz's phone) operates outside the company's private server; data shared by a counterparty through their own assistant depends on that external provider, while Bayline's isolated intake agent limits customer access strictly to the buyer's own drawing and delivery details.",
+        "Digital signatures shown are customer-controlled asymmetric signatures (non-blockchain) binding approvals to the exact revision; out of the box today, role signing keys are host-managed locally on the deployment server (external KMS/HSM or device signing is planned).",
+        "The finite element solver is shown explicitly as a separate custom engineering tool built by a coding agent and connected to the engineering step — illustrating how Arvelom compiles the shared deterministic coordination layer while domain-specific calculators and ERP/finance/carrier adapters plug in cleanly."
+      ],
+      "claims": [
+        {
+          "text": "Walkthrough illustrating the compiled Bayline Anchor Works workflow on a synthetic manufacturing scenario — showing AS-IS/TO-BE modeling, single-spec compilation of screens, prompts, data structures, and routing checks across heterogeneous CLIs/APIs, custom domain-tool integration (separate FEA solver: 122.67 vs. 95.04 MPa at 100 kN, -22.5%), director audit history, and multi-party digital sign-off.",
+          "status": "illustrative",
+          "caveats": [
+            "Illustrates the compiled Bayline Anchor Works workflow on a synthetic manufacturing reference scenario rather than a named live customer deployment.",
+            "OpenCode connects via a thin standard adapter or MCP integration alongside out-of-the-box Codex CLI, Claude Code CLI, Antigravity CLI, and OpenAI-compatible HTTP API runners (hosted multi-user MCP is planned; isolated pilot compilation is built today)."
+          ]
+        },
+        {
+          "text": "Domain-specific calculators (such as the finite element solver shown) and company ERP/finance/carrier connectors are implemented as separate typed tools/adapters connected to generated workflow steps rather than bundled as turnkey off-the-shelf connectors.",
+          "status": "built",
+          "caveats": [
+            "Turnkey off-the-shelf ERP/CRM connector packs remain on the roadmap."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "by-2-pm-ui-flow",
+      "slug": "by-2-pm-ui-flow",
+      "section": "flows",
+      "title": "By 2 PM · Moving the hotel sign",
+      "tagline": "Inside the live compiled change-control interface.",
+      "duration_seconds": 295,
+      "duration_label": "4:55",
+      "topics": [
+        "live-ui-walkthrough",
+        "synthetic-reference",
+        "change-control",
+        "agent-negotiation",
+        "digital-signatures"
+      ],
+      "watch_url": "https://arvelom.com/watch/by-2-pm-ui-flow/",
+      "video_json_url": "https://arvelom.com/agents/videos/by-2-pm-ui-flow.json",
+      "related_slugs": [
+        "reengineering-work",
+        "by-2-pm",
+        "smart-contracts",
+        "from-ai-agents-to-predictable-processes"
+      ],
+      "transcript_status_notes": [
+        "Live compiled reference portal running a synthetic operational scenario, not a live customer deployment.",
+        "The reference portal was refined iteratively alongside the compiler; the spoken '~20 minutes to generate the first working version from built-in components' is illustrative framing for this reference portal rather than a timed customer benchmark or delivery guarantee (excluding AS-IS discovery, rule alignment, and ERP integration), while generalized <=20-minute generation across arbitrary new industries is a planned roadmap capability.",
+        "Smart contracts shown are deterministic declarative business-rule stage contracts with standard digital signatures — NOT blockchain, Web3, or cryptocurrency. Out of the box today, role signing keys are host-managed locally on the deployment server rather than held on separate participant devices — so signatures reveal unauthorized changes made by anyone without access to the signing keys, while a host administrator with key access could alter and re-sign records (teams needing protection against host administrators should restrict host access and keep off-host log copies; strict signer attribution also relies on application authentication and host-admin access controls; external KMS/HSM or device signing is planned).",
+        "'Management updated the rule and tested it against past events' describes compiler-layer replay (BUILT today on synthetic/sanitized cases); a self-service customer replay UI is a PLANNED roadmap capability."
+      ],
+      "claims": [
+        {
+          "text": "Live walkthrough of a real compiled Arvelom interface generated from built-in components for the synthetic By 2 PM change-control scenario — including human and agent messaging, smart-contract checks, bounded delegation, and cryptographic sign-off.",
+          "status": "built",
+          "caveats": [
+            "Demonstrates a real compiled Arvelom application running a synthetic reference scenario.",
+            "The ~20-minute initial build mentioned in the film narration is illustrative framing for this reference portal rather than a timed guarantee; generalized <=20-minute generation across arbitrary new industries remains on the roadmap."
+          ]
+        },
+        {
+          "text": "Generalized <=20-minute application generation across arbitrary new industries remains on the roadmap.",
+          "status": "planned",
+          "caveats": []
+        }
+      ]
+    }
+  ]
+}

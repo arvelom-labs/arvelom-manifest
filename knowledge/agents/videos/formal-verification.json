@@ -1,0 +1,127 @@
+{
+  "schema_version": "arvelom.agents/1.0",
+  "locale": "en",
+  "id": "formal-verification",
+  "slug": "formal-verification",
+  "section": "overview",
+  "kind": "series_chapter",
+  "order": 5,
+  "title": "Formal Verification",
+  "tagline": "Check authority and bypass paths before the first order runs.",
+  "topics": [
+    "formal-verification",
+    "authority-bounds",
+    "proof-reports"
+  ],
+  "duration_seconds": 62.5,
+  "duration_label": "1:02",
+  "updated_at": "2027-01-01",
+  "watch_url": "https://arvelom.com/watch/formal-verification/",
+  "json_url": "https://arvelom.com/agents/videos/formal-verification.json",
+  "hls_url": "https://media.arvelom.com/formal-verification/playlist.m3u8",
+  "stream_url": "https://media.arvelom.com/formal-verification/video.mp4",
+  "poster_url": "https://media.arvelom.com/formal-verification/poster.png",
+  "captions_vtt_url": "https://media.arvelom.com/formal-verification/en.vtt",
+  "visual_description": "Concentric emerald and amber-gold optical verification rings lock around a crisp luminous checkmark, tracing process paths to catch unchecked spend routes before execution.",
+  "transcript_status_notes": [
+    "Static path verification across modeled transition graphs and mathematical checks on declarative stage smart contracts and authority/numerical bounds are BUILT today.",
+    "Standalone client-facing web/PDF proof-report exports ('A proof report would show...') and broader program-wide formal verification beyond modeled paths and stage contracts are PLANNED roadmap capabilities."
+  ],
+  "transcript": "You asked your AI agent to negotiate. Did you give it permission to spend five hundred dollars? A hotel needs two more hours to revise a sign. The factory agrees, for a fee. Arvelom checks the terms and waits for the commercial director to approve that charge. But could a different route skip the check? Before the first order runs, Arvelom examines the paths in the process model. If a path leads from negotiation to an external action without checking the terms, the compiler flags it. Fix the path. Check again. Will that rule survive a process update? A proof report would show what was proven, what was assumed, and what remains unverified. Agents negotiate. Code checks the terms. You decide who can commit your money. Arvelom. Formal verification.",
+  "chapters": [
+    {
+      "timestamp": "0:02",
+      "start_seconds": 2,
+      "end_seconds": 24,
+      "title": "Negotiating within strict boundaries",
+      "summary": "You asked your AI agent to negotiate. Did you give it permission to spend five hundred dollars? A hotel needs two more hours to revise a sign. The factory agrees, for a fee.",
+      "visual_description": "An agent negotiation thread runs inside luminous concentric rings that bound allowable terms and transitions.",
+      "watch_url": "https://arvelom.com/watch/formal-verification/?t=2"
+    },
+    {
+      "timestamp": "0:24",
+      "start_seconds": 24,
+      "end_seconds": 43,
+      "title": "Checking process paths before launch",
+      "summary": "Before the first order runs, Arvelom examines the paths in the process model. If a path leads from negotiation to an external action without checking the terms, the compiler flags it. Fix the path. Check again.",
+      "visual_description": "Before the first live order runs, Arvelom traces state-space paths across concentric emerald and gold verification arcs.",
+      "watch_url": "https://arvelom.com/watch/formal-verification/?t=24"
+    },
+    {
+      "timestamp": "0:43",
+      "start_seconds": 43,
+      "end_seconds": 62,
+      "title": "Proof scope and human authority",
+      "summary": "Narration describes how a proof report would separate what was proven, assumed, and unverified — keeping humans in charge of who can commit company money.",
+      "visual_description": "A crisp luminous checkmark locks at center stage, illustrating proof reports that separate what is mathematically proven from assumptions.",
+      "watch_url": "https://arvelom.com/watch/formal-verification/?t=43"
+    }
+  ],
+  "scene_walkthrough_count": 3,
+  "scene_walkthrough_url": "https://arvelom.com/agents/videos/formal-verification.json",
+  "scene_walkthrough": [
+    {
+      "timestamp": "0:02",
+      "start_seconds": 2,
+      "end_seconds": 24,
+      "title": "Agent surcharge request triggers director authority gate",
+      "on_screen": "Two agents negotiate moving a hotel sign past a column, shifting the deadline and triggering a surcharge request that routes to an explicit condition check and director signature gate.",
+      "scene_meaning": "Sets up a concrete commercial risk: an agent negotiating extra cost must never bypass director sign-off.",
+      "watch_url": "https://arvelom.com/watch/formal-verification/?t=2"
+    },
+    {
+      "timestamp": "0:24",
+      "start_seconds": 24,
+      "end_seconds": 43,
+      "title": "Pre-launch path scan catches an unguarded bypass branch",
+      "on_screen": "A static scan traverses every modeled branch before launch, highlights an alternate downward path that reaches completion without the mandatory check in red ('Stop'), and then turns green once the required gate is restored.",
+      "scene_meaning": "Demonstrates upfront static process-path verification catching bypass routes before live execution.",
+      "watch_url": "https://arvelom.com/watch/formal-verification/?t=24"
+    },
+    {
+      "timestamp": "0:43",
+      "start_seconds": 43,
+      "end_seconds": 62,
+      "title": "Proof boundary, assumptions, and human authority",
+      "on_screen": "A conceptual version-comparison and proof-report graphic separates what was proven, stated assumptions, and unverified scope (machine-readable receipts built today; web/PDF report exports planned), closing on negotiation -> code check -> human decision.",
+      "scene_meaning": "Shows honest verification boundaries: proving modeled paths while explicitly declaring assumptions and keeping humans accountable.",
+      "watch_url": "https://arvelom.com/watch/formal-verification/?t=43"
+    }
+  ],
+  "claims": [
+    {
+      "text": "Before execution, Arvelom statically checks modeled process paths across the transition graph (flagging any path to an external or irreversible action that skips required term or approval checks) and mathematically verifies declarative stage smart contracts and authority/numerical bounds.",
+      "status": "built",
+      "caveats": [
+        "Covers modeled process transition paths, declarative stage smart contracts, and modeled authority/numerical bounds; re-running checks on revised rules applies to modeled paths and stage rules."
+      ]
+    },
+    {
+      "text": "Standalone client-facing web/PDF proof-report exports and broader program-wide formal verification beyond modeled process paths and declarative stage smart contracts remain on the roadmap.",
+      "status": "planned",
+      "caveats": []
+    }
+  ],
+  "related_slugs": [
+    "proven-by-experience",
+    "smart-contracts"
+  ],
+  "related_videos": [
+    {
+      "slug": "proven-by-experience",
+      "title": "Proven by Experience",
+      "section": "overview",
+      "duration_label": "1:09",
+      "watch_url": "https://arvelom.com/watch/proven-by-experience/",
+      "json_url": "https://arvelom.com/agents/videos/proven-by-experience.json"
+    },
+    {
+      "slug": "smart-contracts",
+      "title": "Smart Contracts",
+      "section": "overview",
+      "duration_label": "1:17",
+      "watch_url": "https://arvelom.com/watch/smart-contracts/",
+      "json_url": "https://arvelom.com/agents/videos/smart-contracts.json"
+    }
+  ]
+}

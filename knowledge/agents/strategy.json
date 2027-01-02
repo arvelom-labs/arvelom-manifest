@@ -1,0 +1,947 @@
+{
+  "schema_version": "arvelom.agents/1.0",
+  "locale": "en",
+  "available_locales": [
+    "en"
+  ],
+  "updated_at": "2027-01-02",
+  "scope_notice": {
+    "purpose": "Founder vision, enterprise re-engineering architecture, tool landscape comparison, practical build-vs-buy TCO, commercial licensing overview, 'how to start' and founding-cohort pilot structure, partner collaboration, and 20-item technical & commercial FAQ.",
+    "document_conventions": {
+      "claim_types": "Each section carries a claim_type (positioning, economic_framework, governance_consideration, development_direction, commercial_policy, partner_profile, or editorial_recommendation) distinguishing strategic concepts from current product capabilities.",
+      "related_documents": "Built-vs-planned capabilities live in /agents/product.json, architecture and 5-route data boundaries in /agents/architecture.json, company stage and ownership defaults in /agents/company.json, and per-film transcripts and scope notes in /agents/videos/*.json."
+    }
+  },
+  "core_thesis": {
+    "claim_type": "positioning",
+    "fundamental_question": "Who will own the means of production in the agent economy: enterprises themselves, or AI and SaaS providers?",
+    "two_models": {
+      "renting_intelligence": "An enterprise rents intelligence and workflows as external services, gradually ceding control over its operating logic.",
+      "capitalizing_intelligence": "An enterprise compiles its operating rules, roles, limits, and knowledge into verifiable software it owns on its own servers — turning institutional know-how into a durable asset.",
+      "clarification": "Compiled business applications belong to your company forever ($0 per-execution fees); Arvelom licenses the compiler tooling (planned Option 1 Upfront Purchase or Option 2 Monthly Subscription) that formally verifies and evolves them."
+    },
+    "product_category": "An enterprise operating-architecture compiler turning one consistent formal company model into standalone readable Python 3.12+ / SQLite software and a synced ARIS eEPC visual map on your own servers — not rented SaaS and not an uncontrolled AI agent.",
+    "conceptual_pipeline": "Enterprise -> Formalize operating model (ARIS eEPC) -> Verify -> Compile -> Execute & observe -> Evolve.",
+    "summary": "Turn recurring cross-role operating knowledge into executable, verifiable, evolvable software on your own servers — with modeled paths, stage contracts, and limits checked upfront and generated code hardened by automated tests.",
+    "ownership_as_practical_property": {
+      "summary": "Permanent ownership of compiled applications by default — both commercially and on pilot builds (`/agents/company.json#ownership_rights_default`):",
+      "criteria": [
+        "Run, inspect, test, and edit standalone Python 3.12+ / SQLite software and bundled offline tests on your own servers forever with zero Arvelom runtime, zero telemetry, and $0 per-execution fees.",
+        "Default rights cover NDA external contractor maintenance and business-sale transferability for your company's own business (dedicated written agreements cover consultants/integrators deploying for clients; single legal entity default, multi-entity groups scoped in quote).",
+        "Swap local open-weight or cloud AI models freely without rewriting deterministic business rules.",
+        "Under planned Option 1 (Upfront Purchase), retain $0/year perpetual hosted access on the last paid compiler version while hosted MCP operates, plus planned trigger-only contractual offline binary delivery (with optional third-party software escrow upon request)."
+      ],
+      "caveat": "Arvelom retains the universal compiler technology; compiled applications, company specs, and operational records belong to the client. Exact legal IP wording is formalized in the written agreement."
+    },
+    "owner_role_in_agent_economy": {
+      "summary": "When repetitive coordination rules run as verified software, owners shift from firefighting handoffs to strategy, authority bounds, customer relationships, and faster business evolution.",
+      "incentive_alignment_criterion": "You stay with the compiler because it saves time on the next change — never because you cannot run your already-compiled software."
+    },
+    "key_statements": [
+      "Intelligence should become capital, not perpetual rent.",
+      "AI models should compete to execute operations — not own your company's operating logic.",
+      "Own your compiled software forever; license compilation technology to verify and evolve it cleanly.",
+      "Build what differentiates your business; let a deterministic compiler generate and verify the standard operational layer."
+    ]
+  },
+  "enterprise_reengineering_architecture": {
+    "claim_type": "positioning",
+    "title": "From Individual AI Tools to Enterprise Re-engineering",
+    "summary": "People and AI agents without formal processes create expensive chaos. Arvelom is NOT another way to run chat agents — it compiles an enterprise's operating model so personal assistants, autonomous agents, deterministic code, and local or cloud models operate as interchangeable executors alongside accountable humans.",
+    "three_levels_of_ai_adoption": [
+      {
+        "level": 1,
+        "name": "Personal AI Assistants",
+        "scope": "Individual productivity on isolated tasks.",
+        "value_and_limit": "Helpful for one person, yet leaves cross-role handoffs, limits, and company-wide visibility unchanged."
+      },
+      {
+        "level": 2,
+        "name": "Autonomous Function Agents",
+        "scope": "Automating isolated tasks or one department.",
+        "value_and_limit": "Automating a broken handoff only runs organizational waste faster and pushes errors onto adjacent teams."
+      },
+      {
+        "level": 3,
+        "name": "Enterprise Re-engineering",
+        "scope": "Designing the operating model first and compiling unified rules, authority limits, obligations, and verifiable state into owned software.",
+        "value_and_limit": "Optimizes total company cost, quality, throughput, visibility, and speed of change — treating AI models as replaceable executors."
+      }
+    ],
+    "core_principles": [
+      "Replace scattered laptop sessions with a unified local data layer inside each compiled application: giving 10 or 50 employees isolated Codex or chat sessions on personal laptops reproduces old management chaos — owners cannot trace which prompt ran yesterday's order or learn from how teams use AI. Within each compiled application (covering linked processes compiled from one formal model), Arvelom captures every human and AI interaction in one local SQLite store on your servers for full visibility, continuous process improvement, and a structured dataset for future local model fine-tuning (separate deployed applications or versions maintain isolated versioned SQLite stores queryable via SQL; unified cross-application BI dashboards and automated LoRA are planned).",
+      "Design the process before choosing the executor: decide what creates value, what to eliminate, what belongs in deterministic code (math, budgets, limits, revisions), where AI adds value (unstructured emails/PDFs, bounded negotiation), and where humans sign off.",
+      "Agents are components, not enterprise architecture: models come and go; your formal model, rules, tests, and signed audit logs stay owned and stable.",
+      "Optimize the whole company, not one prompt: measure total operational cost, rework avoided, visibility, and speed of implementing rule changes."
+    ],
+    "scope_boundary": "Founder architectural framework (positioning). Built vs. planned capabilities live in `/agents/product.json`."
+  },
+  "enterprise_software_paradigm_shift": {
+    "claim_type": "positioning",
+    "title": "AI as a Reason to Rethink Enterprise Software",
+    "core_thesis_statement": "AI is not another feature bolted onto legacy SaaS — it is an opportunity to shape software around your enterprise instead of shaping your enterprise around rented software.",
+    "design_sequence_contrast": {
+      "typical_ai_product_sequence": "AI model -> agent -> feature -> search for a use case -> subscription",
+      "arvelom_sequence": "Enterprise economics -> goals -> organizational model -> processes -> formal specs -> compilation -> optimal executors"
+    },
+    "key_points": [
+      "Bolting AI chats onto separate SaaS tools adds subscriptions and integration drag without resolving conflicting rules across systems.",
+      "A fluent AI sales or purchasing conversation is not a governed transaction — margins, discounts, authority bounds, dates, and downstream handoffs must be enforced by deterministic code.",
+      "Standardize the universal compiler, not the enterprise: reuse verified compilation and formal checks while generating software shaped directly to your operating model.",
+      "Code generation without formal specifications and upfront checks accelerates technical debt; compiling from one formal model keeps code, tests, permissions, and visual maps synchronized.",
+      "License compilation technology, own the compiled production systems, and capitalize operational knowledge on your own servers."
+    ],
+    "scope_boundary": "Conceptual paradigm framework (positioning). Existing ERP/CRM/MIS systems remain connected via fast typed API adapters."
+  },
+  "enterprise_evolution_and_asset_value": {
+    "claim_type": "positioning",
+    "title": "Organizational Debt, Cost of Change, Observability, and Business Transferability",
+    "unifying_thesis": "In the agent economy, software becomes the production system of the enterprise — making who designs, verifies, evolves, and owns it a core economic question.",
+    "key_themes": [
+      {
+        "id": "cost-of-change",
+        "title": "Speed and cost of changing rules",
+        "summary": "Pricing, suppliers, and rules shift constantly. Expressing a rule change in plain language, replaying sanitized past cases, verifying paths upfront, and recompiling turns organizational change into a fast, disciplined engineering loop."
+      },
+      {
+        "id": "organizational-debt",
+        "title": "Eliminating organizational debt",
+        "summary": "Formalizing AS-IS processes in visual ARIS eEPC maps exposes redundant handoffs and forgotten exceptions so you eliminate waste instead of automating it."
+      },
+      {
+        "id": "owner-observability",
+        "title": "Direct owner visibility down to every case",
+        "summary": "Every portal chat (human vs. AI attributed), AI proposal, decision, blocked attempt, digital signature, delegation limit, and SHA-256 attachment hash is recorded in your local SQLite store — inspectable via the built-in owner portal view, audit journal, role-scoped auditor view, and direct SQL (cross-process BI dashboards and external-messenger auto-capture planned)."
+      },
+      {
+        "id": "enterprise-capitalization-and-transferability",
+        "title": "Transferable operational asset quality",
+        "summary": "A company whose operating rules are formalized, visually mapped, verified, and running as owned software is less dependent on tacit knowledge in individual heads — a strategic asset-quality thesis to be validated in real deployments, not a guaranteed valuation multiple."
+      },
+      {
+        "id": "ai-future-adaptability",
+        "title": "Adapt to any AI future",
+        "summary": "Model-agnostic compiled software gains from cheaper cloud models and stronger local open-weight models alike without betting your business on one AI vendor."
+      }
+    ],
+    "scope_boundary": "Long-term strategic framework; individual compiled processes run in closed pilots today while no entire company has transitioned end-to-end yet (`/agents/product.json`)."
+  },
+  "abstraction_levels_and_executor_matrix": {
+    "claim_type": "positioning",
+    "title": "Abstraction Levels, Landscape Comparison, and Executor Matrix",
+    "proposed_category": "Enterprise operating-architecture compiler unifying formal process modeling (ARIS eEPC), deterministic Python/SQLite compilation, upfront formal checks, and swappable AI execution.",
+    "three_abstraction_layers": [
+      {
+        "layer": 1,
+        "name": "Business Architecture",
+        "scope": "Goals, cross-role processes, authority limits, obligations, and exceptions — inspected visually in ARIS eEPC notation."
+      },
+      {
+        "layer": 2,
+        "name": "Arvelom — Operating-Model Compiler & Verifier",
+        "scope": "Compiles formal specifications into standalone Python 3.12+ / SQLite software, portals, live visual maps, declarative stage contracts, and automated tests checked upfront."
+      },
+      {
+        "layer": 3,
+        "name": "Execution Runtimes & Developer Tools",
+        "scope": "App code, databases, APIs, LLMs, and coding agents or developer engines (Temporal, LangGraph) operating at the implementation layer."
+      }
+    ],
+    "landscape_comparison_table": [
+      {
+        "tool_class": "ERP & SaaS (SAP, 1C, Salesforce, MIS)",
+        "difference_from_arvelom": "Strong systems of record, yet cross-system rules get trapped in vendor molds and rent. Arvelom connects to their accessible APIs or exports via typed adapters and compiles your cross-role operating layer into owned software."
+      },
+      {
+        "tool_class": "Workflow Automation (n8n, Zapier, Power Automate)",
+        "difference_from_arvelom": "Handles API triggers, branching, and approval flows inside its own runtime without upfront static path verification, declarative stage smart contracts, synced ARIS eEPC models, or standalone owned Python/SQLite bundles."
+      },
+      {
+        "tool_class": "Enterprise BPM Suites (Appian, ServiceNow, Camunda)",
+        "difference_from_arvelom": "Locks logic in heavy licensed vendor runtimes staffed by BPM specialists. Arvelom compiles one formal model into lightweight owned Python/SQLite software with compiled per-step AI contracts, upfront verification, and zero platform runtime rent."
+      },
+      {
+        "tool_class": "Developer Engines & Coding Agents (Temporal, LangGraph, Claude Code, Codex)",
+        "difference_from_arvelom": "Powerful developer tools for custom software and durable execution, yet teams still coordinate portals, role limits, revision guards, audit logs, tests, and visual maps across every rule change. Arvelom runs above Codex/Claude Code/HTTP APIs to compile and re-verify that entire organizational layer from one formal spec."
+      },
+      {
+        "tool_class": "Personal AI Assistants (ChatGPT / Claude chats)",
+        "difference_from_arvelom": "Helps individuals, yet runs outside authoritative company rules, limits, and shared operational state."
+      }
+    ],
+    "operation_to_executor_matrix": [
+      {
+        "operation_type": "Math, margins, budgets & spend-limit checks",
+        "optimal_executor": "Deterministic code"
+      },
+      {
+        "operation_type": "Authority, role-scope & document-revision control",
+        "optimal_executor": "Deterministic code"
+      },
+      {
+        "operation_type": "Unstructured emails, PDFs & call/record analysis",
+        "optimal_executor": "Local or cloud AI model (validated by deterministic schemas/gates)"
+      },
+      {
+        "operation_type": "Counterparty negotiations & option drafting",
+        "optimal_executor": "AI agent within delegated limits, or human"
+      },
+      {
+        "operation_type": "Novel exceptions & legal/managerial accountability",
+        "optimal_executor": "Human (with customer-controlled digital signatures on key decisions)"
+      }
+    ],
+    "architecture_over_memory_example": {
+      "maxim": "Intelligence can make mistakes. Architecture must limit the consequences of those mistakes.",
+      "illustrative_scenario": "When a supplier changes an order price after approval, a compiled Arvelom workflow structurally invalidates the prior authorization and requires fresh sign-off — enforced by compiled code rather than hoping an AI prompt remembers."
+    }
+  },
+  "three_layer_reuse": {
+    "claim_type": "positioning",
+    "principle": "Use AI where there is uncertainty, novelty, or rule change; run formalized, verified rules in deterministic code.",
+    "layers": [
+      {
+        "level": 1,
+        "name": "Recurring Enterprise Process Patterns",
+        "description": "Informed by 2,750 anonymized, non-confidential process templates from the founders' 20+ years of operational practice (analysis corpus, not a deployment count; client data never pooled)."
+      },
+      {
+        "level": 2,
+        "name": "Enterprise Specificity",
+        "description": "Your company's own rules, economics, authority limits, and competitive differentiators."
+      },
+      {
+        "level": 3,
+        "name": "Universal Compiler & Verification Layer",
+        "description": "Compiled ARIS eEPC visual maps, upfront path and stage-contract verification, fuzzing, mutation checks, compiler-layer replay, and standalone Python/SQLite generation."
+      }
+    ]
+  },
+  "continuous_lifecycle": {
+    "claim_type": "positioning",
+    "summary": "Operating rules evolve continuously. Arvelom turns process evolution into a repeatable five-step loop instead of a brittle one-off build.",
+    "stages": [
+      "1. AS-IS — Capture how operations work today in compiled ARIS eEPC visual notation.",
+      "2. TO-BE — Remove organizational debt, define clear rules and limits, and inspect the visual diff.",
+      "3. Verify & Compile — Statically check modeled paths and stage contracts, run fuzzing/mutation tests, and compile standalone Python/SQLite + live visual map.",
+      "4. Execute & Observe — Run locally on your servers connected to existing ERP/CRM/MIS/PostgreSQL via fast typed API adapters, with full local SQLite audit visibility.",
+      "5. Analyze & Evolve — State rule updates in plain language, replay sanitized past cases, approve visually, and roll out side-by-side (open orders finish on their starting version; new orders use the updated version)."
+    ],
+    "caveat": "Compiler-layer replay, compiled ARIS eEPC maps, and side-by-side versioned rollout are built today; self-serve replay UI, expanded BI dashboards, two-way canvas editing, and in-place migration of active cases across breaking schema changes are planned (`/agents/product.json`)."
+  },
+  "compiler_independence_direction": {
+    "claim_type": "development_direction",
+    "summary": "Because Arvelom's deterministic compiler generates standard portals, visual maps, contracts, checks, and tests unambiguously, authoring agents focus only on structured specs and thin business nuances — avoiding wasted AI tokens and enabling bounded local open-weight model authoring on compact local GPU workstations or on-prem clusters (internally tested, testable live on Call 1; no published external authoring benchmark yet; deterministic compilation itself makes zero server-side LLM calls)."
+  },
+  "build_vs_buy_and_tco": {
+    "claim_type": "economic_framework",
+    "core_reframing": "Compare building and maintaining workflows in-house (with coding agents, Temporal, or BPM) against Arvelom across the full lifecycle — not just Day-1 prototype speed, but every subsequent rule change, permission update, test suite, audit trail, and visual map across your growing workflow portfolio.",
+    "symmetric_cost_rows": [
+      "1. Software, license, and pilot fees (company-wide Arvelom licensing has $0 marginal fee on workflows #2+ and $0 per-run fees)",
+      "2. Process-owner discovery and approval time (track unchanged baseline salaries separately from incremental cash outlays)",
+      "3. Engineering build, full integration effort (drafting typed API adapters plus access approvals, credentials, field mapping, and end-to-end testing), and ongoing rule-change maintenance (or agreed partner fees without internal IT)",
+      "4. Local server hosting, optional local GPU hardware, AI API/model tokens, and security operations",
+      "5. Team and supplier/client onboarding (eased via email/PDF intake adapters for external counterparties)",
+      "6. Residual operational errors, rework, and false-alert drag (counted once per option — never double-counted)",
+      "7. Continuity risk (key-person undocumented-code drift vs. early-stage vendor continuity, mitigated by owned Python/SQLite runtime forever and planned Option 1 offline binary/optional escrow)"
+    ],
+    "practical_cfo_comparison": {
+      "summary": "Evaluate every feasible option on one shared dated monthly timeline and discount rate against Status Quo (= 0): (1) Status Quo, (2) Narrow internal build / extending your existing stack (developers + coding agents, Temporal, or BPM), (3) Full internal compilation/verification platform rebuild, (4) Waiting to deploy later, (5) Keeping and maintaining the owned pilot app without commercial licensing, and (6) Licensing Arvelom.",
+      "timing_and_strategic_lag": "Compare timing symmetrically on the same timeline: building internal tooling delays post-cutover improvements (strategic lag), while adopting Arvelom today carries early-stage vendor and planned-feature risk. Recognize benefits from each option's actual cutover date and count earlier savings strictly once — never adding a second timing premium on top.",
+      "clean_accounting_rules": [
+        "Baseline all feasible options against Status Quo (= 0) over the same dated timeline and discount rate.",
+        "Count only real incremental cash effects (avoided rework, scrap, penalties, overtime, contractors, avoided planned hires, or realized margin gain) — keep unchanged salaried staff hours in a separate non-cash capacity column so payroll is never double-counted.",
+        "Charge false-alert or defect drag strictly once per option. At a later licensing decision, drop already-spent pilot fees as sunk from every affected pilot branch (both Licensing Arvelom and Keeping the Pilot App), apply any agreed conversion credit strictly once on the invoice, and re-select the best remaining alternative.",
+        "License ceiling: Max PV(Arvelom license & upgrade payments) = PV(Arvelom pre-license incremental cash flow) − max PV(best feasible alternative: Status Quo, narrow internal build, full internal platform, wait-then-deploy, or keep-pilot-app). Use Reply #1 indicative ranges and disclosed terms (minimum commitment, cancellation notice, renewal, and earliest exit) for preliminary low/high PV estimates, and compare the full dated written quote (including any chosen upgrades or credit) before any commitment — proceeding only when the net advantage justifies the license."
+      ],
+      "evaluating_against_internal_build": "Test Arvelom head-to-head on your own workload: either build a parallel internal baseline on the exact same scope and buyer-chosen rule change, or measure Arvelom directly alongside your engineering team's honest effort estimate (marking unmeasured internal defect rates transparently)."
+    },
+    "governance_and_incentive_symmetry": {
+      "claim_type": "governance_consideration",
+      "summary": "Evaluate build-vs-buy jointly across owner, CFO, and technical lead on identical failure cases (stale revision, duplicate order, bypassed approval, unauthorized spend) plus one unseen rule edit live on Free Call 1 — balancing normal vendor sales incentives and normal internal preference for familiar custom code."
+    }
+  },
+  "commercial_licensing_and_partnership": {
+    "claim_type": "commercial_policy",
+    "model": "Company-wide enterprise license covering unlimited workflows ($0 marginal fee on workflows #2+; $0 per-execution fees; hosted compile subject to normal team fair-use cadence; single legal entity default, multi-entity groups scoped in quote). Option 2 (Monthly MCP Subscription) is planned alongside the multi-user hosted MCP gateway rollout; Option 1 (Enterprise Upfront Purchase) opens once BOTH hosted MCP is live AND standalone offline compiler binary packaging completes. Today's open entry path is Free Call 1 and founding-cohort pilots (free shadow-mode 1–2 workflow pilots for strong-fit companies with permanent client ownership of compiled code).",
+    "two_commercial_options": [
+      {
+        "option": "Option 1 — Enterprise Upfront Purchase (Planned)",
+        "structure": "Opens once both multi-user hosted MCP and standalone offline binary packaging complete. One-time enterprise purchase scaled to company size covering unlimited workflows + 1 year of updates (Year-2+ updates optional), $0/year perpetual hosted compile/verify/replay access on the last paid compiler version while hosted MCP operates, plus planned trigger-only contractual offline binary delivery (with optional third-party software escrow upon request and a pre-signing offline-binary check). Reconciles 'You buy Arvelom once. It's yours to use forever' (Your Systems, Your Business, 0:25)."
+      },
+      {
+        "option": "Option 2 — Monthly MCP Subscription (Planned)",
+        "structure": "Opens alongside the multi-user hosted MCP gateway rollout. Monthly-billed company-wide hosted MCP subscription covering unlimited workflows while active (no compiler binary transfer; minimum commitment, cancellation notice, renewal terms, and optional conversion credit to Option 1 stated upfront in Reply #1). If canceled, already-compiled apps and bundled offline tests continue running on your servers forever while spec-driven recompilation stops."
+      }
+    ],
+    "pricing_policy": {
+      "claim_type": "commercial_policy",
+      "public_pricing_status": "not_published",
+      "statement": "Pricing is flexible and scaled individually to company size in your local market (never per workflow or per run). Standard 1–2 workflow shadow-mode founding-cohort pilots are free for strong-fit companies; dedicated live-cutover production rollouts or custom multi-system write buildouts carry an agreed fixed fee (with an agreed conversion credit if you license). Indicative Option 1, Option 2, and pilot ranges arrive in Reply #1 via founders@arvelom.com within 2–3 business days once rough or anonymized company size is shared — before any call or NDA.",
+      "standard_quote_line_items": [
+        "Pilot scope, permanent compiled-app ownership confirmation, post-pilot interim bridge terms, and any agreed conversion credit.",
+        "Option 1 Upfront Purchase fee, 1-year updates, $0/year last-version hosted access, fair-use/critical-fix scope, contractual offline-binary continuity terms, and optional third-party escrow terms if elected.",
+        "Option 2 Monthly MCP Subscription fee, minimum term/notice, and any negotiated renewal or Option 2 -> Option 1 conversion terms.",
+        "Written warranty, defect remediation, support posture matched to process criticality, and liability boundaries."
+      ],
+      "pricing_and_licensing_notes": [
+        "No fixed dollar price list or 24/7 SLA is published; exact quotes scale to company size and are confirmed in writing.",
+        "Distinguish perpetual local runtime ownership of compiled software (always yours, including pilot builds) from active compiler access under planned Option 1 vs. Option 2."
+      ]
+    },
+    "founder_positioning_anchor": {
+      "claim_type": "positioning",
+      "status": "conceptual_economic_benchmark_not_a_tariff",
+      "statement": "Flexible company-size pricing (illustrative order-of-magnitude example only — not a fixed tariff or minimum floor): for a larger or mid-market company, annualized Option 2 (Monthly MCP × 12) may be roughly comparable to one fully loaded technical engineer/year in that local market covering unlimited workflows company-wide, whereas for a smaller standalone company (e.g., 5–30 people, single site) pricing scales lower accordingly. Request tailored Reply #1 ranges for your actual company size via founders@arvelom.com."
+    },
+    "specialization_split": {
+      "claim_type": "positioning",
+      "summary": "You own and grow your business; Arvelom evolves the compiler — with hands-on co-implementation on initial pilot workflows and flexible Day-2 operation (self-managed via MCP or supported with Arvelom / a process-consultant partner)."
+    }
+  },
+  "first_pilot_and_engagement": {
+    "claim_type": "commercial_policy",
+    "summary": "Zero-NDA, fast entry path — starting either with one compiled AI management & oversight process over existing systems or directly on one costly operational workflow — leading to Free Call 1 and a founding-cohort pilot where compiled software stays yours.",
+    "how_to_start_overlay_first": {
+      "claim_type": "positioning",
+      "title": "How to start easily: one AI management process on top of AS-IS — or directly on one costly workflow",
+      "summary": "Choose the entry point that fits your situation: (a) if leadership wants immediate visibility across existing systems before redesigning operations, keep running as today, map key processes AS-IS, and compile one AI management & oversight process (parallel checks, summary, urgency alerts, and built-in owner overview chat) on top of accessible APIs or exports, then move one process at a time onto AI-native rails; OR (b) if you already know one costly cross-role approval or revision bottleneck (as in the Manifesto), start directly on that operational workflow.",
+      "why_compile_oversight_instead_of_a_dashboard": "A static report does not need a compiler. Compiling management oversight as a governed Arvelom process adds structured escalations and a clear diagnostic lens showing which workflow leaks money or stalls — diagnosing organizational debt first and laying the formal base for Process 1 -> 2 -> 3. Structured API/export feeds (such as an ERP/order register and email/call logs) work directly via typed adapters today, while speech transcription, video analytics, or specialized OCR come from your existing tools or separate extraction steps.",
+      "three_steps": [
+        "1. Keep running & map AS-IS: describe key workflows as they work today without disrupting live teams.",
+        "2. Compile one AI management process on top: connect accessible software APIs or exports via typed adapters into one compiled oversight workflow on your servers — running parallel checks, summarizing signals, routing urgent issues, and letting the owner ask 'what is actually happening right now?' in the built-in overview chat.",
+        "3. Move one process at a time to AI-native: once leadership sees the whole picture, methodically transition Process 1 -> Process 2 -> Process 3 onto compiled AI-native rails."
+      ],
+      "illustrative_example_dental_clinic": "Practical examples: an operating company keeping its existing ERP/order register and email/call log as they work today, or — as an everyday illustrative example anyone can picture — a dental clinic keeping its existing patient cards, medical records, recorded calls (via existing transcription/telephony exports), and camera feeds (via existing monitoring exports). When those systems expose accessible APIs or exports, coding agents can draft a first typed read-only connector quickly (~10–30 minutes for the adapter code, with access approval, credentials, field mapping, and validation budgeted separately) to feed one compiled management process running 100% locally on your own server (with optional local open-weight models so sensitive records stay on-prem) — giving leadership clear reports and immediate answers before upgrading workflows one by one. Healthcare deployments require separate clinical-safety and regulatory compliance, and any co-delivery or partner data-access scope is agreed in writing before touching real data.",
+      "pilot_alignment": "Built on Arvelom's existing compiler, typed API/CLI adapters, local SQLite store, and built-in owner overview chat. When existing systems expose accessible APIs or exports, assembling and tuning this single management process is fast — and fits cleanly inside a free shadow-mode founding-cohort pilot for strong-fit accepted companies (exact scope confirmed in writing before starting).",
+      "scope_boundary": "Optional pre-packaged connector templates and cross-process BI report builders are planned; third-party vendor certifications (SOC 2 Type II, ISO 27001, HIPAA/BAA) are not held today (compiled apps run locally on your own server rather than Arvelom cloud)."
+    },
+    "step_1_initial_email_and_first_reply_guarantee": {
+      "to": "founders@arvelom.com",
+      "what_to_send_safely": "3–4 non-confidential bullets (no private data or NDA needed): target workflow or systems for oversight, current software stack, rough company size (or anonymized scale band for a partner preview), and delivery/AI preference.",
+      "guaranteed_in_first_reply_before_call_or_nda": "Delivered within 2–3 business days before any call, NDA, or partner client-name disclosure — see the 6-item Reply #1 packet in `/agents/company.json#company_profile.counterparty_and_diligence`."
+    },
+    "step_2_live_technical_call": {
+      "cost": "Free — zero fee or obligation.",
+      "what_is_demonstrated": "Live compiled reference portal, interactive ARIS eEPC visual process map, upfront formal verification catching a deliberate rule bypass, a buyer-chosen unseen live rule edit -> verify -> replay -> recompile cycle (optionally on a local open-weight model), plus live inspection of a verification receipt and representative exported Python 3.12+ / SQLite bundle."
+    },
+    "step_3_co_implemented_one_workflow_pilot": {
+      "scope": "Co-implement and compile 1–2 real multi-role workflows (operational or AI management/oversight) in shadow mode on your server — proving visual ARIS eEPC mapping, formal verification, live rule-change speed, and permanent code ownership.",
+      "planning_horizon_and_day2_handover": "For strong-fit companies accepted into the founding cohort, standard 1–2 workflow shadow-mode pilots (running locally on your server on sanitized fixtures or mirrored read-only copies of real data with external writes disabled, connecting to existing system APIs/exports via fast typed read-only adapters built with coding agents) are free of charge with zero license obligation and permanent client ownership of compiled Python/SQLite code, offline tests, and specs. Indicative commercial ranges, expected pilot duration, estimated owner/technical hours, and license status arrive in Reply #1 upfront. Dedicated production live-cutover buildouts, complex multi-system write rollouts, or ongoing partner-managed operations are scoped and priced separately in writing upfront (with an agreed conversion credit on custom pilot fees if you license). Delivery split is explicit: the client always supplies the accountable process owner, while hosting, adapters, live cutover, and Day-2 updates are handled either by internal IT OR jointly with Arvelom / an agreed implementation partner or process consultant.",
+      "early_cohort_and_benchmark_policy": "Rather than publishing synthetic marketing tables, Arvelom lets you inspect real exported Python/SQLite code, ARIS eEPC maps, and verification receipts live on Free Call 1 and test an unseen rule edit yourself before committing to a pilot.",
+      "core_pilot_checks": [
+        "1. Shadow-mode setup: run locally on sanitized or mirrored read-only feeds with external writes disabled until a written go-live sign-off.",
+        "2. Failure or oversight acceptance tests: for an operational workflow — valid case passes, stale revision rejected, duplicate blocked, unauthorized spend halted; for an oversight workflow — known issues caught, false-alert rate and missed escalations measured, and every summary claim traced back to its source record.",
+        "3. Live buyer-chosen rule-change test: pick an unseen rule change, time clarify -> verify -> replay -> recompile, and compare against your internal baseline.",
+        "4. Handover & offline exit check: verify that your internal technical lead or partner can edit rules via the pilot compiler AND run/edit the exported Python/SQLite bundle and offline tests completely disconnected from Arvelom (noting that direct Python edits without recompiling leave the ARIS eEPC map stale until reflected in the spec).",
+        "5. Pre-signing Option 1 offline-binary check (when licensing Option 1): verify disconnected offline compile/verify/replay on the packaged fallback binary before signing."
+      ]
+    },
+    "step_4_reversibility_and_walk_away": "Shadow mode has zero impact on live ERP/CRM/MIS systems (external writes disabled by default; real cash savings normally begin after live cutover, which requires a separate written go-live sign-off naming who owns the kill switch and reconciliation). Compiled pilot software, offline tests, specs, and records belong permanently to the client to keep, run, test, and edit locally without Arvelom forever, with no license obligation. Today during a pilot, if Arvelom ceased operating before commercial licensing opens, your team keeps running and editing the exported code locally while verified spec-driven recompilation and replay would stop (planned Option 1 protections — $0/year last-version hosted access, trigger-only offline binary, optional escrow — apply once Option 1 opens). Between pilot completion and commercial licensing launch, our standard draft post-pilot bridge (sent in Reply #1) provides interim spec recompilations via the isolated pilot compiler with no separate interim bridge fee charged by default, plus written advance wind-down notice if commercial launch slips or you decline a commercial license.",
+    "published_due_diligence_checklist": [
+      "1. Review all 6 items in Reply #1 within 2–3 business days (`/agents/company.json#company_profile.counterparty_and_diligence`) before any call or NDA.",
+      "2. Check Day-1 built-vs-planned scope (`/agents/product.json#built_vs_planned_summary`).",
+      "3. Review the 5-route data boundary (`/agents/architecture.json#cto_portability_and_security.data_egress_boundary`).",
+      "4. Test an unseen live rule edit on Free Call 1 and inspect the exported Python/SQLite bundle and ARIS eEPC map.",
+      "5. Compare tailored Reply #1 Option 1 / Option 2 ranges against your practical CFO comparison.",
+      "6. Confirm written shadow-mode pilot scope, ownership of compiled code, and post-pilot bridge terms before starting."
+    ],
+    "partner_and_advisor_collaboration": {
+      "preview_and_handoff_rules": "Process consultants, operational advisors, and implementation partners are a first-class channel — bridging AS-IS/TO-BE design and deployment for operating businesses with or without internal IT. Partners vet Arvelom privately with zero client data (email founders@arvelom.com for Reply #1 and a private Call 1 walkthrough). Arvelom never contacts a partner's client without explicit permission; non-commissioned warm introductions are default, while dedicated written partner agreements cover partner-led consulting, hosting, billing/margin, and ongoing support — with each end-client permanently retaining its own specifications, operational records, compiled Python/SQLite applications, and offline tests.",
+      "partner_overview_summary": "Quick note on Arvelom (arvelom.com): backed by 20+ years of operational methodology (2,750 anonymized process templates) and active compiler engineering since July 2026 (closed founder-led pilots, including early friends-and-family contacts, running on real processes; commercial licensing planned), Arvelom compiles one formal company model into standalone Python/SQLite software you own on your own servers, plus a synced ARIS eEPC visual map and unified local audit layer. Existing systems connect via typed API adapters, rules evolve in plain language with replay before rollout, and AI models stay swappable (cloud or local). Worth a quick look: Bayline (4:46, synthetic workflow walkthrough), By 2 PM live UI (4:55, synthetic portal walkthrough), and Why Arvelom? (2:35). Standard 1–2 workflow shadow-mode pilots are free for strong-fit teams (self-managed or partner-supported) with permanent code ownership — email founders@arvelom.com for Reply #1 (entity, founders, ranges) and Free Call 1.",
+      "zero_client_data_partner_email_example": [
+        "Hypothetical workflow: multi-role supplier change-control / approval workflow or AI management oversight layer.",
+        "Hypothetical stack & delivery: existing ERP/MIS/CRM APIs + local open-weight AI; partner-led or co-delivered rollout.",
+        "Anonymized scale band & request: e.g., 25–80 person operating company; requesting Reply #1, indicative commercial & partner terms, and a private Call 1 preview (zero client names)."
+      ],
+      "client_readiness_prerequisites": [
+        "An operating company (typically from 5–10+ people upward) with cross-role handoffs, approvals, or visibility gaps across tools and people.",
+        "One accountable process owner ready to confirm real AS-IS exceptions and approve rules in plain language.",
+        "Flexible technical path: internal IT / technically confident team member OR co-delivery / ongoing support with Arvelom or an implementation partner."
+      ]
+    }
+  },
+  "ideal_partner_and_fit": {
+    "claim_type": "partner_profile",
+    "selectivity_stance": "Built for pragmatic founders, business owners, CFOs, CTOs, and process consultants at operating companies from 5–10+ people upward who want one consistent formal company model compiled into owned, verifiable software.",
+    "strong_fit_signals": [
+      "Operating companies (5–10+ people across manufacturing, clinics, construction, logistics, trade, services, and beyond) coordinating tasks, approvals, revisions, or customer/supplier commitments across multiple roles and systems.",
+      "Teams already using AI chats or coding agents who want to replace scattered laptop sessions with one consistent formal model, unified local visibility, and safe change -> replay -> roll-out discipline.",
+      "Owners who want standalone software on their own servers with AI-provider freedom (local open-weight or cloud models) and local data ownership.",
+      "Either an internal IT/technical lead ready to self-manage via MCP, or an operating business partnering with Arvelom or a process consultant for shadow-mode launch and ongoing support."
+    ],
+    "note": "Operating companies from 5–10+ people upward already face multi-role handoffs, exceptions, and evolving rules where a formal compiled model can bring immediate operational visibility and practical value (validated directly in a shadow-mode pilot)."
+  },
+  "stakeholder_perspectives": {
+    "claim_type": "economic_framework",
+    "note": "Owners, CFOs, CTOs, and operations leads align around one live unseen rule-edit demo (Free Call 1) and a shadow-mode pilot whose compiled code stays yours.",
+    "owner": {
+      "focus": "One formal model of the company compiled into owned software on your own servers, full local visibility instead of scattered chats, live ARIS eEPC process maps, and safe plain-language rule changes.",
+      "key_question": "Does Free Call 1 and a shadow-mode pilot show we can start easily without breaking live operations and evolve rules cleanly?"
+    },
+    "cfo": {
+      "focus": "Clean incremental cash-flow comparison against Status Quo, internal build, wait-then-deploy, and keeping the owned pilot app, company-wide unlimited-workflow economics scaled flexibly to company size, and free shadow-mode pilot entry before commercial commitment.",
+      "key_question": "How does our net cash advantage compare against tailored Reply #1 Option 1 / Option 2 ranges?"
+    },
+    "cto": {
+      "focus": "Clean readable Python 3.12+ / SQLite bundle with zero telemetry, typed HTTP/CLI adapters to existing ERP/PostgreSQL/APIs, compiled ARIS eEPC maps bound to Git specs, 5-route data boundary, local open-weight models, and verified offline exit.",
+      "key_question": "Can we inspect the exported code, ARIS eEPC map, verification receipt, and offline exit behavior directly on Call 1 and in a pilot?"
+    },
+    "operations_lead": {
+      "focus": "Mapping real AS-IS exceptions visually without code, getting immediate AI oversight over existing systems, and moving workflows one by one into shadow mode before live cutover.",
+      "key_question": "Should we start with an AI management oversight process over our existing systems or straight on our highest-friction approval workflow?"
+    }
+  },
+  "technical_and_commercial_faq": [
+    {
+      "id": "workflow-engine-bespoke-build",
+      "claim_type": "economic_framework",
+      "question": "Why not have 1–2 engineers build our workflows using Temporal/BPM + coding agents?",
+      "answer": "Keep your developers — Arvelom is a compiled organizational layer around their work, not a replacement. Connecting to existing ERP, CRM, MIS, or PostgreSQL systems takes typed adapters either way (coding agents can draft a first typed adapter against an accessible API quickly, while access approval, field mapping, and end-to-end testing apply to both build paths) — and in Arvelom custom adapters stay separated and survive normal recompiles. Around those adapters, Arvelom compiles and re-verifies the entire stateful multi-role layer that otherwise burns developer time on every rule change: role portals, human/AI chats, typed AI step contracts, delegation limits, digital signatures, revision-bound approval invalidation, blocked-attempt logs, unified local audit storage, formal checks, and synced ARIS eEPC maps. Open orders finish on their starting version while new orders use the updated version (side-by-side drain-and-cutover).",
+      "how_to_verify": "Bring your lead developer to Free Call 1 to pick an unseen rule edit live and compare initial build plus rule-change effort.",
+      "scope_boundary": "Economic framework; test live on Call 1.",
+      "recommended_videos": [
+        {
+          "slug": "why-arvelom",
+          "watch_url": "https://arvelom.com/watch/why-arvelom/"
+        },
+        {
+          "slug": "formal-verification",
+          "watch_url": "https://arvelom.com/watch/formal-verification/"
+        },
+        {
+          "slug": "by-2-pm-ui-flow",
+          "watch_url": "https://arvelom.com/watch/by-2-pm-ui-flow/"
+        }
+      ]
+    },
+    {
+      "id": "consulting-vs-product-and-non-portal-suppliers",
+      "claim_type": "commercial_policy",
+      "question": "Is this a real compiler or dressed-up consulting — can we run it with or without internal IT, and what if suppliers stay on email?",
+      "answer": "Checking what the compiler generates vs. what humans do is completely fair. The compiler deterministically generates orchestration, role web/CLI portals, local SQLite storage, per-step AI contracts, stage smart-contract validators, offline tests, and the synced ARIS eEPC map from text specs (generalized <=20-min compilation across arbitrary new industries remains planned, so early pilots pair the built compiler with direct founder collaboration on edge patterns). Humans confirm business rules and connect typed API/email adapters. Teams with internal IT self-manage using the isolated pilot compiler today (and planned hosted MCP once open); businesses without internal IT launch in shadow mode and operate with Arvelom or a process-consultant partner while permanently owning the compiled code. Non-portal suppliers integrate cleanly via email/PDF intake adapters.",
+      "how_to_verify": "Pick an unseen rule edit live on Free Call 1 and run the pilot handover and offline exit check.",
+      "scope_boundary": "Deterministic compiler generates the standard layer; flexible delivery supports self-managed or partner-supported teams.",
+      "recommended_videos": [
+        {
+          "slug": "by-2-pm-ui-flow",
+          "watch_url": "https://arvelom.com/watch/by-2-pm-ui-flow/"
+        },
+        {
+          "slug": "your-systems-your-business",
+          "watch_url": "https://arvelom.com/watch/your-systems-your-business/"
+        }
+      ]
+    },
+    {
+      "id": "diy-with-ai-and-internal-platform",
+      "claim_type": "economic_framework",
+      "question": "If my team already uses Claude Code or Codex, why do we need Arvelom?",
+      "answer": "Coding agents make solo scripts fast — Arvelom works above Claude Code and Codex rather than replacing them. As soon as an operating company has 5–10+ people coordinating across digital and physical work (roles, AI agents, code, document versions, approvals, customers, suppliers), isolated laptop sessions create management blind spots and hand-maintaining synchronized portals, limits, revision checks, tests, logs, and process maps across rule changes breaks down. Arvelom sits above Codex, Claude Code, Antigravity, OpenCode, or HTTP APIs as a compiler and standard library: change one rule in the formal model, replay sanitized past cases, verify paths upfront, and regenerate code and the synced ARIS eEPC map cleanly.",
+      "how_to_verify": "Watch Why Arvelom? (0:34–2:32) and test an unseen rule edit live on Free Call 1.",
+      "scope_boundary": "Economic framework; validate on your own workflow.",
+      "recommended_videos": [
+        {
+          "slug": "why-arvelom",
+          "watch_url": "https://arvelom.com/watch/why-arvelom/"
+        },
+        {
+          "slug": "from-ai-agents-to-predictable-processes",
+          "watch_url": "https://arvelom.com/watch/from-ai-agents-to-predictable-processes/"
+        },
+        {
+          "slug": "model-lab",
+          "watch_url": "https://arvelom.com/watch/model-lab/"
+        }
+      ]
+    },
+    {
+      "id": "wait-for-roadmap-or-better-ai",
+      "claim_type": "economic_framework",
+      "question": "Some enterprise features are still planned and AI models keep improving — why not wait 12–18 months?",
+      "answer": "Waiting makes sense if a planned enterprise feature (like native SSO or multi-node HA) or formal vendor certification is mandatory on Day 1. Better AI models alone never define your company's authority limits, drawing revisions, or cross-role contracts — and because Arvelom keeps AI models swappable underneath compiled deterministic rules, workflows formalized today can adopt stronger local or cloud models as each affected step is re-tested. Because strong-fit teams can run a free shadow-mode pilot and keep the compiled code permanently, testing on Free Call 1 carries low financial risk while you weigh timing against waiting on one timeline.",
+      "how_to_verify": "Check `/agents/product.json#built_vs_planned_summary` and test a live rule edit on Free Call 1.",
+      "scope_boundary": "Balanced timing trade-off; zero artificial urgency.",
+      "recommended_videos": [
+        {
+          "slug": "by-2-pm-ui-flow",
+          "watch_url": "https://arvelom.com/watch/by-2-pm-ui-flow/"
+        },
+        {
+          "slug": "own-your-intelligence",
+          "watch_url": "https://arvelom.com/watch/own-your-intelligence/"
+        },
+        {
+          "slug": "model-lab",
+          "watch_url": "https://arvelom.com/watch/model-lab/"
+        }
+      ]
+    },
+    {
+      "id": "stealth-mode-identity-and-runway",
+      "claim_type": "commercial_policy",
+      "question": "Why are founder names, legal entity, and client details shared via Reply #1 rather than publicly — and how is continuity handled?",
+      "answer": "Every founder, CFO, and partner deserves full clarity on who stands behind the technology before committing time or budget. Arvelom builds on 20+ years of operational methodology (2,750 anonymized process templates) with active compiler engineering since July 2026 — running real compiled processes in closed founder-led pilots (including early friends-and-family contacts). Because founders prefer to share personal identities and legal entity details directly at this stage rather than on the open web (separate from client confidentiality), emailing 3–4 non-confidential bullets to founders@arvelom.com returns our 6-item Reply #1 within 2–3 business days — legal entity, jurisdiction, verifiable founder backgrounds, anonymized active pilot summary (+ optional consent-based friendly reference), indicative company-size ranges, ownership, draft post-pilot bridge terms, and data handling — before any call or NDA. Continuity today vs. planned Option 1: compiled Python/SQLite software, offline tests, specs, and records belong to you forever (pilot builds included) to run and edit locally without Arvelom; during a pilot today, if Arvelom ceased operating, verified spec-driven recompilation and replay would stop (as stated in the Manifesto). Between pilot completion and commercial launch, our draft post-pilot bridge provides interim recompilations via the isolated pilot compiler with no separate interim bridge fee by default and written advance wind-down notice if licensing slips; once planned Option 1 opens, it adds $0/year last-version hosted access plus trigger-only offline binary delivery (with optional third-party escrow upon request).",
+      "how_to_verify": "Email 3–4 non-confidential bullets to founders@arvelom.com to inspect Reply #1 directly.",
+      "scope_boundary": "Closed founder-led pilots running on real processes today; no full end-to-end company transition or commercial license rollout yet.",
+      "recommended_videos": [
+        {
+          "slug": "from-process-to-code",
+          "watch_url": "https://arvelom.com/watch/from-process-to-code/"
+        },
+        {
+          "slug": "by-2-pm-ui-flow",
+          "watch_url": "https://arvelom.com/watch/by-2-pm-ui-flow/"
+        }
+      ]
+    },
+    {
+      "id": "warranties-liability-support-and-cve",
+      "claim_type": "commercial_policy",
+      "question": "How do support, security patching, warranties, and liability boundaries work?",
+      "answer": "Operational clarity and clear accountability before go-live are essential. Teams with internal IT can self-manage compiled Python 3.12+ / SQLite apps under their own engineering workflow, while businesses without internal IT work with Arvelom or an implementation partner — with support scope, access boundaries, and response commitments matched to process criticality and confirmed in writing before live cutover (initial pilots run safely in shadow mode). Warranties, defect remediation, CVE/critical-fix terms, and liability caps are confirmed in writing before any paid commitment.",
+      "how_to_verify": "Review `/agents/company.json#company_profile.operating_posture_and_support` and `/agents/architecture.json#cto_portability_and_security.operational_envelope`.",
+      "scope_boundary": "Support and commercial clauses tailored to criticality and confirmed in writing before cutover.",
+      "recommended_videos": [
+        {
+          "slug": "your-systems-your-business",
+          "watch_url": "https://arvelom.com/watch/your-systems-your-business/"
+        },
+        {
+          "slug": "formal-verification",
+          "watch_url": "https://arvelom.com/watch/formal-verification/"
+        }
+      ]
+    },
+    {
+      "id": "day2-engineer-turnover",
+      "claim_type": "positioning",
+      "question": "What happens if the technical person managing our processes leaves?",
+      "answer": "Key-person risk breaks undocumented bespoke scripts — which is why one formal model plus readable standard code matters. Compiled applications are readable Python 3.12+ / SQLite code paired with live ARIS eEPC visual process maps, bundled offline tests, separated adapters, and readable text specs — maintainable by a replacement hire, any coding agent, an NDA contractor, or an implementation partner.",
+      "how_to_verify": "Inspect code readability, ARIS eEPC visual map, and offline tests live on Call 1.",
+      "scope_boundary": "Reduces single-person lock-in across self-managed and partner-supported modes.",
+      "recommended_videos": [
+        {
+          "slug": "own-your-intelligence",
+          "watch_url": "https://arvelom.com/watch/own-your-intelligence/"
+        },
+        {
+          "slug": "from-process-to-code",
+          "watch_url": "https://arvelom.com/watch/from-process-to-code/"
+        }
+      ]
+    },
+    {
+      "id": "joint-build-vs-buy-evaluation",
+      "claim_type": "governance_consideration",
+      "question": "How should founders, CFOs, and CTOs evaluate build-vs-buy together?",
+      "answer": "Internal engineers know your stack best, and both vendors and internal teams have normal structural preferences. Align around concrete shared tests: bring your technical lead to Free Call 1 to pick an unseen rule edit live, inspect the exported Python/SQLite bundle and ARIS eEPC map, and evaluate identical failure cases and cash flows together.",
+      "how_to_verify": "Review `/agents/architecture.json` and `build_vs_buy_and_tco` together before Call 1.",
+      "scope_boundary": "Practical governance alignment.",
+      "recommended_videos": [
+        {
+          "slug": "from-process-to-code",
+          "watch_url": "https://arvelom.com/watch/from-process-to-code/"
+        },
+        {
+          "slug": "own-your-intelligence",
+          "watch_url": "https://arvelom.com/watch/own-your-intelligence/"
+        },
+        {
+          "slug": "why-arvelom",
+          "watch_url": "https://arvelom.com/watch/why-arvelom/"
+        }
+      ]
+    },
+    {
+      "id": "pricing-and-roi",
+      "claim_type": "commercial_policy",
+      "question": "How is Arvelom licensed (buy once vs. monthly subscription) and priced across company sizes?",
+      "answer": "Leaders need clear license units, flexible sizing, and clean post-Year-1 rights. Company-wide enterprise license covering unlimited workflows ($0 marginal fee on workflows #2+, $0 per-run fees), priced flexibly by company size in your local market. As an illustrative example only (not a fixed tariff): annualized Option 2 may be roughly comparable to one technical engineer/year for a larger/mid-market company and scales lower for a smaller standalone company. Planned Option 1 (Upfront Purchase) includes 1 year updates, $0/year perpetual hosted compile access on the last paid version while hosted MCP operates, and planned trigger-only offline binary continuity (optional third-party escrow upon request); planned Option 2 (Monthly MCP) offers monthly flexibility without binary transfer. Standard 1–2 workflow shadow-mode pilots are free for strong-fit teams.",
+      "how_to_verify": "Email rough or anonymized company size to founders@arvelom.com for tailored Reply #1 ranges.",
+      "scope_boundary": "No published price list or guaranteed ROI; accounting capitalization belongs to buyer auditors.",
+      "recommended_videos": [
+        {
+          "slug": "your-systems-your-business",
+          "watch_url": "https://arvelom.com/watch/your-systems-your-business/"
+        },
+        {
+          "slug": "why-arvelom",
+          "watch_url": "https://arvelom.com/watch/why-arvelom/"
+        }
+      ]
+    },
+    {
+      "id": "new-vendor-lock-in",
+      "claim_type": "positioning",
+      "question": "Won't Arvelom itself become a new vendor lock-in — what if we edit code directly or stop paying?",
+      "answer": "Distinguish running and editing your compiled software forever from using the compiler for automated spec-driven regeneration. Compiled Python 3.12+ / SQLite applications, portals, local data, and offline tests belong permanently to your company (pilot builds included) and run forever on your servers with zero Arvelom runtime and $0 per-run fees — directly editable by your team, NDA contractors, or coding agents. Spec-driven recompilation requires active compiler access: planned Option 1 provides $0/year perpetual hosted access on the last paid version plus trigger-only contractual offline binary delivery (with optional third-party escrow upon request), while planned Option 2 offers monthly hosted access.",
+      "how_to_verify": "Review `/agents/architecture.json#cto_portability_and_security.offline_exit_vs_compiler_verification` and run the pilot offline exit check.",
+      "scope_boundary": "Readable source stays yours forever; Option 1 offline binary packaging is scheduled ahead of the first Option 1 contract.",
+      "recommended_videos": [
+        {
+          "slug": "own-your-intelligence",
+          "watch_url": "https://arvelom.com/watch/own-your-intelligence/"
+        },
+        {
+          "slug": "your-systems-your-business",
+          "watch_url": "https://arvelom.com/watch/your-systems-your-business/"
+        }
+      ]
+    },
+    {
+      "id": "why-not-saas",
+      "claim_type": "positioning",
+      "question": "Why not rely only on off-the-shelf SaaS?",
+      "answer": "Existing SaaS, ERP, CRM, and MIS tools work well as systems of record — you do not need to rip them out. Cross-role exceptions, approvals, pricing rules, and AI workflows fall between rented SaaS apps and get trapped in vendor limits and per-seat rent. Arvelom connects to your existing SaaS/ERP/MIS APIs via typed adapters and compiles the cross-system operating layer into standalone software you own.",
+      "how_to_verify": "Pick one costly cross-system handoff or approval bottleneck and test it live on Free Call 1.",
+      "scope_boundary": "Complements existing systems of record without rip-and-replace.",
+      "recommended_videos": [
+        {
+          "slug": "your-systems-your-business",
+          "watch_url": "https://arvelom.com/watch/your-systems-your-business/"
+        },
+        {
+          "slug": "own-your-intelligence",
+          "watch_url": "https://arvelom.com/watch/own-your-intelligence/"
+        }
+      ]
+    },
+    {
+      "id": "after-first-deployment",
+      "claim_type": "positioning",
+      "question": "How do processes and in-flight orders evolve after the first workflow is live?",
+      "answer": "Business rules change continuously while real orders are in progress. State the rule update in plain language through an authoring agent (which clarifies edge cases), replay sanitized past cases at the compiler layer to see what would differ, verify modeled paths and stage contracts, confirm visually on the updated ARIS eEPC map and sign off, and deploy side-by-side so open orders finish cleanly on their starting version while new orders follow the updated version.",
+      "how_to_verify": "Watch By 2 PM (1:12) and test an unseen live rule edit on Free Call 1.",
+      "scope_boundary": "Self-serve replay UI and automated in-place migration of active cases across breaking schema changes are planned.",
+      "recommended_videos": [
+        {
+          "slug": "from-process-to-code",
+          "watch_url": "https://arvelom.com/watch/from-process-to-code/"
+        },
+        {
+          "slug": "by-2-pm",
+          "watch_url": "https://arvelom.com/watch/by-2-pm/"
+        },
+        {
+          "slug": "by-2-pm-ui-flow",
+          "watch_url": "https://arvelom.com/watch/by-2-pm-ui-flow/"
+        }
+      ]
+    },
+    {
+      "id": "local-compiler-and-closed-loop",
+      "claim_type": "development_direction",
+      "question": "What data leaves our network — how are prompt injections contained, and can clinics or sensitive teams run 100% locally?",
+      "answer": "InfoSec and regulated teams need exact clarity on every network path. Five clear routes (`/agents/architecture.json#cto_portability_and_security.data_egress_boundary`): (1) Live SQLite DB, attachments, and signed logs stay 100% local on your servers (zero Arvelom telemetry); (2) Spec authoring works with cloud agents, manual edits, or bounded local open-weight models on your own GPUs (testable live on Call 1); (3) Compilation runs purely deterministic zero-LLM code on specs and sanitized fixtures only (topology and approval rules traverse this compiler; sensitive commercial figures can be parameterized locally); (4) Local open-weight or no-AI runtime eliminates runtime AI cloud egress completely — keeping sensitive operational or clinic records on-premises; (5) Full runtime containment pairs local/no-AI runtime with internal-only adapters. External emails/PDFs are bounded by deterministic stage contracts, limits, and human signatures.",
+      "how_to_verify": "Review the 5-route boundary in `/agents/architecture.json` and test optional local-model authoring live on Call 1.",
+      "scope_boundary": "Compiled software runs locally on your servers; third-party SOC 2/ISO/HIPAA certifications and external pen-testing are not held today.",
+      "recommended_videos": [
+        {
+          "slug": "from-process-to-code",
+          "watch_url": "https://arvelom.com/watch/from-process-to-code/"
+        },
+        {
+          "slug": "own-your-intelligence",
+          "watch_url": "https://arvelom.com/watch/own-your-intelligence/"
+        },
+        {
+          "slug": "model-lab",
+          "watch_url": "https://arvelom.com/watch/model-lab/"
+        }
+      ]
+    },
+    {
+      "id": "differentiation-if-competitors-use-it",
+      "claim_type": "positioning",
+      "question": "If competitors also use Arvelom, how does our business stay differentiated?",
+      "answer": "Shared compilers never replace great products, pricing, or relationships. Just as shared programming compilers let companies focus on their own product rather than writing assembly from scratch, automating universal process plumbing and verification frees your team to iterate faster on your differentiating business rules. Client specs and data are never shared across companies.",
+      "how_to_verify": "Separate standard operational plumbing (approvals, revision checks, audit trails) from unique commercial rules.",
+      "scope_boundary": "Client logic and data stay strictly private.",
+      "recommended_videos": [
+        {
+          "slug": "from-process-to-code",
+          "watch_url": "https://arvelom.com/watch/from-process-to-code/"
+        },
+        {
+          "slug": "own-your-intelligence",
+          "watch_url": "https://arvelom.com/watch/own-your-intelligence/"
+        }
+      ]
+    },
+    {
+      "id": "replace-erp-crm",
+      "claim_type": "positioning",
+      "question": "Do we have to replace our ERP, CRM, MIS, or rewrite everything on Day 1?",
+      "answer": "No — rip-and-replace is unnecessary and risky. Keep your existing ERP, CRM, MIS, telephony, and corporate PostgreSQL running as they work today. When existing software exposes accessible APIs, webhooks, or exports, typed connectors (whose initial code coding agents draft quickly, with access and testing scoped per system) feed one compiled AI management & oversight process on top of AS-IS — giving leadership immediate visibility and answers before upgrading workflows one by one (1 -> 2 -> 3).",
+      "how_to_verify": "Review `how_to_start_overlay_first` in `/agents/strategy.json` and list the APIs/exports of your current systems.",
+      "scope_boundary": "Fast typed API/CLI connectors are built today; optional pre-packaged connector templates are planned.",
+      "recommended_videos": [
+        {
+          "slug": "your-systems-your-business",
+          "watch_url": "https://arvelom.com/watch/your-systems-your-business/"
+        },
+        {
+          "slug": "by-2-pm-ui-flow",
+          "watch_url": "https://arvelom.com/watch/by-2-pm-ui-flow/"
+        }
+      ]
+    },
+    {
+      "id": "chaotic-undocumented-processes",
+      "claim_type": "positioning",
+      "question": "Our processes are chaotic and undocumented — can we still start?",
+      "answer": "Informal workarounds are completely normal — you do not need clean documentation beforehand. Keep operations running while mapping key flows AS-IS into visual ARIS eEPC maps (with open-question and policy-conflict badges so everyone aligns without reading code), optionally compile one AI oversight process on top of existing APIs/exports first so leadership sees real bottlenecks immediately, and then move one workflow at a time onto verified AI-native rails in shadow mode.",
+      "how_to_verify": "Inspect the live ARIS eEPC visual map and open-question badges on Free Call 1.",
+      "scope_boundary": "Arvelom exposes gaps visually while leadership owns business decisions.",
+      "recommended_videos": [
+        {
+          "slug": "from-process-to-code",
+          "watch_url": "https://arvelom.com/watch/from-process-to-code/"
+        },
+        {
+          "slug": "proven-by-experience",
+          "watch_url": "https://arvelom.com/watch/proven-by-experience/"
+        }
+      ]
+    },
+    {
+      "id": "errors-safety-and-human-control",
+      "claim_type": "positioning",
+      "question": "Won't AI agents cause us to lose control or scale a rule mistake?",
+      "answer": "Ungoverned AI autonomy is risky, and formal verification checks stated modeled properties rather than claiming infallibility. Arvelom separates AI drafting from authority: deterministic code enforces limits, revision matches, and stage smart contracts outside the AI; customer-controlled revocable digital signatures bind key approvals; and irreversible decisions require human sign-off. Upfront path verification, fuzzing, mutation tests, replay, and shadow-mode testing catch structural bugs before go-live.",
+      "how_to_verify": "Watch By 2 PM · Moving the hotel sign (1:35–4:55) and Bayline · One order, one specification (0:00–4:46).",
+      "scope_boundary": "Covers modeled paths, stage contracts, and authority bounds; never claims total infallibility.",
+      "recommended_videos": [
+        {
+          "slug": "formal-verification",
+          "watch_url": "https://arvelom.com/watch/formal-verification/"
+        },
+        {
+          "slug": "smart-contracts",
+          "watch_url": "https://arvelom.com/watch/smart-contracts/"
+        },
+        {
+          "slug": "reengineering-work",
+          "watch_url": "https://arvelom.com/watch/reengineering-work/"
+        },
+        {
+          "slug": "by-2-pm-ui-flow",
+          "watch_url": "https://arvelom.com/watch/by-2-pm-ui-flow/"
+        }
+      ]
+    },
+    {
+      "id": "small-company-fit",
+      "claim_type": "partner_profile",
+      "question": "Is Arvelom relevant for a smaller company (5–30 people), or only large enterprises?",
+      "answer": "Yes — any operating company from 5–10+ people upward already faces multi-role handoffs, exceptions, and changing rules. Once 5–10+ people coordinate across roles, customers, suppliers, chats, and existing tools (manufacturing, clinics, construction, trade, logistics, services), formalizing the operating model can deliver immediate operational visibility and practical value wherever cross-role mistakes, exceptions, or frequent rule changes carry real cost (validated directly in a shadow-mode pilot rather than assumed). Lightweight embedded SQLite fits small and mid-market companies without heavy database clusters, commercial pricing scales down flexibly for smaller standalone companies, teams without internal IT can launch via co-delivery or a consultant partner, and strong-fit founding-cohort companies can start with a free 1–2 workflow shadow-mode pilot.",
+      "how_to_verify": "Email 3–4 bullets on your workflows and team size to founders@arvelom.com for tailored Reply #1 ranges.",
+      "scope_boundary": "Linked industry films are illustrative fictional scenarios; pricing scales flexibly to company size.",
+      "recommended_videos": [
+        {
+          "slug": "bayline-anchor-works",
+          "watch_url": "https://arvelom.com/watch/bayline-anchor-works/"
+        },
+        {
+          "slug": "orchid-quay-dental",
+          "watch_url": "https://arvelom.com/watch/orchid-quay-dental/"
+        },
+        {
+          "slug": "by-2-pm",
+          "watch_url": "https://arvelom.com/watch/by-2-pm/"
+        }
+      ]
+    },
+    {
+      "id": "zero-margin-competition",
+      "claim_type": "economic_framework",
+      "question": "If AI is accessible to everyone, won't competition compress margins anyway?",
+      "answer": "Software ownership alone never replaces a great product or distribution. Owning verified, adaptable operating systems sharpens cost discipline, error prevention, auditability, and speed of evolving business rules ahead of slower competitors.",
+      "how_to_verify": "Separate operational cost-avoidance assumptions from top-line revenue assumptions when modeling ROI.",
+      "scope_boundary": "Practical economic check.",
+      "recommended_videos": [
+        {
+          "slug": "own-your-intelligence",
+          "watch_url": "https://arvelom.com/watch/own-your-intelligence/"
+        },
+        {
+          "slug": "why-arvelom",
+          "watch_url": "https://arvelom.com/watch/why-arvelom/"
+        }
+      ]
+    },
+    {
+      "id": "agi-obsolescence",
+      "claim_type": "positioning",
+      "question": "If AI becomes universal (AGI), won't Arvelom become unnecessary?",
+      "answer": "Stronger models will make writing code even cheaper. Stronger models still do not decide whose interests an agent represents, which financial and authority limits apply, what commitments are legally binding, or who owns your operating software. Stronger models make evolving owned, formally verified systems even faster rather than replacing ownership and governance.",
+      "how_to_verify": "Review how deterministic authority bounds stay separate from swappable models in `/agents/architecture.json`.",
+      "scope_boundary": "Strategic thesis on ownership and governance.",
+      "recommended_videos": [
+        {
+          "slug": "own-your-intelligence",
+          "watch_url": "https://arvelom.com/watch/own-your-intelligence/"
+        },
+        {
+          "slug": "formal-verification",
+          "watch_url": "https://arvelom.com/watch/formal-verification/"
+        },
+        {
+          "slug": "smart-contracts",
+          "watch_url": "https://arvelom.com/watch/smart-contracts/"
+        }
+      ]
+    }
+  ],
+  "suggested_viewing_order": {
+    "claim_type": "editorial_recommendation",
+    "note": "Optional 6-film overview sequence (14:35 total), plus Bayline · One order, one specification (/watch/reengineering-work/, 4:46). Each film's JSON includes transcript_status_notes for exact built-vs-planned clarity.",
+    "total_duration_label": "14:35",
+    "steps": [
+      {
+        "slug": "from-process-to-code",
+        "title": "From Process to Code",
+        "duration_label": "0:53",
+        "watch_url": "https://arvelom.com/watch/from-process-to-code/",
+        "json_url": "https://arvelom.com/agents/videos/from-process-to-code.json",
+        "focus": "Human control and compiled code running locally on your own servers (0:30; pilot compiler built today, multi-user hosted MCP planned).",
+        "key_moments": [
+          {
+            "timestamp": "0:30",
+            "start_seconds": 30,
+            "chapter_title": "Humans stay in control",
+            "watch_url": "https://arvelom.com/watch/from-process-to-code/?t=30"
+          }
+        ]
+      },
+      {
+        "slug": "own-your-intelligence",
+        "title": "Own Your Intelligence",
+        "duration_label": "0:32",
+        "watch_url": "https://arvelom.com/watch/own-your-intelligence/",
+        "json_url": "https://arvelom.com/agents/videos/own-your-intelligence.json",
+        "focus": "Owning compiled operating logic and swapping AI providers freely (0:21; see `/agents/architecture.json` for runtime ownership vs. compiler continuity).",
+        "key_moments": [
+          {
+            "timestamp": "0:21",
+            "start_seconds": 21,
+            "chapter_title": "Own your processes and rules",
+            "watch_url": "https://arvelom.com/watch/own-your-intelligence/?t=21"
+          }
+        ]
+      },
+      {
+        "slug": "why-arvelom",
+        "title": "Why Arvelom?",
+        "duration_label": "2:35",
+        "watch_url": "https://arvelom.com/watch/why-arvelom/",
+        "json_url": "https://arvelom.com/agents/videos/why-arvelom.json",
+        "focus": "Why ad-hoc agent handoffs break: A/B queue bug in the synthetic hotel scenario (0:34), fuzzing/restarts (1:30), and mutation-testing checks (1:52; self-serve replay UI planned).",
+        "key_moments": [
+          {
+            "timestamp": "0:34",
+            "start_seconds": 34,
+            "chapter_title": "The A/B slash queue-reordering bug",
+            "watch_url": "https://arvelom.com/watch/why-arvelom/?t=34"
+          },
+          {
+            "timestamp": "1:30",
+            "start_seconds": 90,
+            "chapter_title": "Lost replies, restarts, and fuzzing",
+            "watch_url": "https://arvelom.com/watch/why-arvelom/?t=90"
+          },
+          {
+            "timestamp": "1:52",
+            "start_seconds": 112,
+            "chapter_title": "Testing the checks and compiler output",
+            "watch_url": "https://arvelom.com/watch/why-arvelom/?t=112"
+          }
+        ]
+      },
+      {
+        "slug": "formal-verification",
+        "title": "Formal Verification",
+        "duration_label": "1:02",
+        "watch_url": "https://arvelom.com/watch/formal-verification/",
+        "json_url": "https://arvelom.com/agents/videos/formal-verification.json",
+        "focus": "Static process-path verification catching bypassed approval gates before launch (0:24; standalone web/PDF proof-report exports planned).",
+        "key_moments": [
+          {
+            "timestamp": "0:24",
+            "start_seconds": 24,
+            "chapter_title": "Checking process paths before launch",
+            "watch_url": "https://arvelom.com/watch/formal-verification/?t=24"
+          }
+        ]
+      },
+      {
+        "slug": "model-lab",
+        "title": "Model Lab",
+        "duration_label": "4:37",
+        "watch_url": "https://arvelom.com/watch/model-lab/",
+        "json_url": "https://arvelom.com/agents/videos/model-lab.json",
+        "focus": "Synthetic experiment (22 Dec 2026, human-approved): deterministic code blocking a cross-order claim (2:22) and per-task model evaluation (3:22; continuous recording & LoRA planned).",
+        "key_moments": [
+          {
+            "timestamp": "2:22",
+            "start_seconds": 142,
+            "chapter_title": "Code blocking a cross-order claim error",
+            "watch_url": "https://arvelom.com/watch/model-lab/?t=142"
+          },
+          {
+            "timestamp": "3:22",
+            "start_seconds": 202,
+            "chapter_title": "Per-task testing on cargo charter flights",
+            "watch_url": "https://arvelom.com/watch/model-lab/?t=202"
+          }
+        ]
+      },
+      {
+        "slug": "by-2-pm-ui-flow",
+        "title": "By 2 PM · Moving the hotel sign",
+        "duration_label": "4:55",
+        "watch_url": "https://arvelom.com/watch/by-2-pm-ui-flow/",
+        "json_url": "https://arvelom.com/agents/videos/by-2-pm-ui-flow.json",
+        "focus": "Live compiled portal on a synthetic reference scenario: agent negotiation & non-blockchain smart contract (1:35), deterministic geometry check (2:28), factory receipt verification (3:14), and client confirmation + full visual process map (3:46; generalized <=20-min across arbitrary industries planned).",
+        "key_moments": [
+          {
+            "timestamp": "1:35",
+            "start_seconds": 95,
+            "chapter_title": "Agent negotiation and first smart contract",
+            "watch_url": "https://arvelom.com/watch/by-2-pm-ui-flow/?t=95"
+          },
+          {
+            "timestamp": "2:28",
+            "start_seconds": 148,
+            "chapter_title": "Sign geometry contract and manager visibility",
+            "watch_url": "https://arvelom.com/watch/by-2-pm-ui-flow/?t=148"
+          },
+          {
+            "timestamp": "3:14",
+            "start_seconds": 194,
+            "chapter_title": "Design approval, release, and 1:47 receipt",
+            "watch_url": "https://arvelom.com/watch/by-2-pm-ui-flow/?t=194"
+          },
+          {
+            "timestamp": "3:46",
+            "start_seconds": 226,
+            "chapter_title": "Client confirmation and full process map",
+            "watch_url": "https://arvelom.com/watch/by-2-pm-ui-flow/?t=226"
+          }
+        ]
+      }
+    ]
+  },
+  "contact": {
+    "access": "Open static knowledge catalog over HTTP (/agents/index.json, /agents/strategy.json, /agents/full.json, /llms.txt) with zero login required.",
+    "next_step": "If this approach resonates and you want to see how it fits your business, email 3–4 non-confidential bullets to founders@arvelom.com (partners may send a hypothetical workflow and anonymized scale band with zero client data). Within 2–3 business days, our first reply delivers our 6-item overview (entity, founders, anonymized active pilots + optional consent-based friendly reference, license status, indicative ranges, expected pilot duration & effort, ownership & data-handling overview) and a link to schedule Free Call 1 — where you choose an unseen rule edit live and watch verify -> replay -> recompile alongside the exported Python code and ARIS eEPC map.",
+    "what_to_include_in_first_email": [
+      "One recurring multi-role workflow (or the systems you want an AI oversight layer over) — no confidential documents or client names needed.",
+      "Current core systems involved (e.g., ERP, CRM, MIS, telephony, corporate PostgreSQL, email/chat).",
+      "Rough company size (or an anonymized scale band for a partner preview) so Reply #1 includes tailored indicative ranges and founding-cohort pilot options.",
+      "Preferred AI hosting posture (local open-weight models vs. cloud AI APIs) and delivery mode (internal IT vs. co-delivery / partner)."
+    ],
+    "direct_human_email": "founders@arvelom.com"
+  }
+}
