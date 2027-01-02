@@ -59,16 +59,17 @@
 
   <!-- Adopt a change. -->
   <g filter="url(#glow)">
-    <path class="wire" d="M624 189V228 M624 339V379 M624 469V481Q624 496 609 496H279Q264 496 264 511V517 M421 580H462 M784 580H825 M918 631V658H408Q390 658 390 676V691"/>
-    <path fill="#ffcf75" d="M616 221L624 238 632 221Z M616 372L624 389 632 372Z M256 510L264 527 272 510Z M455 572L472 580 455 588Z M818 572L835 580 818 588Z M382 684L390 701 398 684Z"/>
-    <path class="signal" d="M1043 643V691 M390 825V867 M356 1009V1060"/>
-    <path fill="#71ffb4" d="M1035 649L1043 632 1051 649Z M1035 684L1043 701 1051 684Z M382 860L390 877 398 860Z M348 1053L356 1070 364 1053Z"/>
+    <path class="wire" d="M624 189V228 M624 339V379 M624 469V481Q624 496 609 496H279Q264 496 264 511V517 M421 580H462 M784 580H825"/>
+    <path fill="#ffcf75" d="M616 221L624 238 632 221Z M616 372L624 389 632 372Z M256 510L264 527 272 510Z M455 572L472 580 455 588Z M818 572L835 580 818 588Z"/>
+    <path class="signal" d="M1043 643V691 M918 643V658H408Q390 658 390 676V691 M390 825V867 M356 1009V1060"/>
+    <path fill="#71ffb4" d="M910 649L918 632 926 649Z M382 684L390 701 398 684Z M1035 649L1043 632 1051 649Z M1035 684L1043 701 1051 684Z M382 860L390 877 398 860Z M348 1053L356 1070 364 1053Z"/>
     <path class="signal" stroke-dasharray="7 8" d="M900 1011V1059 M96 1110H66Q43 1110 43 1087V135Q43 111 66 111H85"/>
     <path fill="#71ffb4" d="M892 1053L900 1070 908 1053Z M78 103L95 111 78 119Z"/>
   </g>
   <g fill="url(#light)">
     <circle cx="624" cy="207" r="24"/><circle cx="445" cy="496" r="24"/>
-    <circle cx="804" cy="580" r="23"/><circle cx="663" cy="658" r="23"/>
+    <circle cx="804" cy="580" r="23"/>
+    <circle cx="663" cy="658" r="21" fill="url(#edge)"/>
   </g>
 
   <!-- One source for the organization. -->
@@ -138,7 +139,9 @@
   <path d="M96 897C96 924 1152 924 1152 897" stroke="#69c193" fill="none" stroke-width="2"/>
   <text class="note" x="624" y="905">Local case history</text>
   <text class="title" x="624" y="954">Agent sessions · Conversations · Decisions</text>
-  <text class="note" x="624" y="991">Person ↔ Person　 ·　 Person ↔ Agent　 ·　 Agent ↔ Agent</text>
+  <text class="note" x="322" y="991">Person ↔ Person</text>
+  <text class="note" x="624" y="991">Person ↔ Agent</text>
+  <text class="note" x="926" y="991">Agent ↔ Agent</text>
   <rect class="node" x="96" y="1071" width="521" height="80" rx="18"/>
   <text class="title" x="356" y="1121">Revise processes &amp; prompts</text>
   <rect x="657" y="1071" width="495" height="80" rx="18" fill="#071b15" stroke="#7dc49d" stroke-width="2.3" stroke-dasharray="8 7"/>

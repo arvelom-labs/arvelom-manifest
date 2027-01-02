@@ -1,6 +1,8 @@
 # The Arvelom Manifesto
 
-*Short edition · January 2027 · [Full manifesto](docs/manifesto.md) · [Exercise for you and your AI agent](docs/manifesto.md#a-test-for-the-next-buyer)*
+*Short edition · January 2027 · Core concept by Arvelom’s founder*
+
+[Full manifesto](docs/manifesto.md) · [Exercise for you and your AI agent](docs/manifesto.md#a-test-for-the-next-buyer)
 
 Give one person a dozen AI agents and watch the person. There is a thirteenth job.
 
@@ -10,7 +12,7 @@ Now give a hundred people a dozen agents each. Where does that job go?
 
 ## A prompt can become company policy
 
-A sales agent promises a customer delivery on Friday. A supplier offers a discount for shipping the parts later. The company's purchasing agent accepts.
+A sales agent promises a customer delivery on Friday. A supplier offers a discount for shipping the parts later. The company’s purchasing agent accepts.
 
 The parts arrive the following Monday.
 
@@ -24,25 +26,23 @@ A shared platform can hold any purchase that threatens a promised date. Ten year
 
 Suppose you can export every order you ever placed. **Can you take the rule that stops the next one?**
 
-A private prompt and a platform you cannot leave have something in common. The company depends on someone else's continued presence to exercise its own judgment.
+A private prompt and a platform you cannot leave have something in common. The company depends on someone else’s continued presence to exercise its own judgment.
 
 ## Compile the way the company works
 
-**The company should own the rule.** We describe how the company works in one formal model. It links goals, processes and data to the people and AI agents allowed to act. Arvelom checks for missing approvals and compiles the model into code, agent prompts and tests. Change the AI and the rule still holds. Change the rule and you can replay past orders to see what would have happened.
+**The company should own the rule.** We describe the company in one formal model linking its goals, processes and data to the people and AI agents allowed to act. Arvelom checks whether a required approval can be skipped on any specified route, then compiles the model into code, agent prompts and tests. Switch AI models and the approval rule stays in force. Change the rule and you can replay past orders to see which ones it would stop.
 
 ![A formal model compiles into code, agent prompts and tests. People review past cases before rollout. The process keeps its rules when AI models change. Its local history informs the next revision.](assets/operating-model.svg)
 
-*Core concept by Arvelom’s founder*
-
 ## What the next buyer inherits
 
-Here is how we divide the thirteenth job. An AI agent reads the offer. A buyer checks the date against the quote. Code holds the order if the change puts Friday at risk. People decide whether to renegotiate.
+Here is how we would divide the thirteenth job. Sales records the promised date on the order. An agent reads the supplier’s quote. Suppose it misses “delivery Monday” in a footnote. The buyer spots the footnote and enters Monday as the supplier’s date. The code holds the order. People decide whether to renegotiate.
 
-The people who made the promise supply a test of their own. A discount that preserves Friday should pass if all other conditions hold. The same discount that puts Friday at risk must wait for approval.
-
-It should be easier for a company to change its AI supplier than to break its word to a customer.
+The buyer could correct the agent in her private chat. Or the team could revise the prompt, put the delivery clause in front of every buyer and keep that quote as a test for the next model.
 
 **Intelligence becomes capital when the next buyer inherits the rule, the reason behind it, a test she can run and the power to challenge it.**
+
+It should be easier for a company to change its AI supplier than to break its word to a customer.
 
 ## What you can take with you
 
@@ -50,7 +50,7 @@ Individual processes handle real work in closed pilots led by our founders. No c
 
 Under our default pilot terms, companies permanently keep their specifications, records, code and offline tests for their own business. Their engineers can run, test and edit the application without us.
 
-We retain the compiler. Verifying a revised specification and regenerating the application still require access to it. Without us, the company takes on the work of keeping code and tests in agreement.
+We retain the compiler. The company needs it for formal verification, replay and regeneration. Without us, its engineers take on the work of keeping code and tests in agreement.
 
 **We should have to earn the next change. The last one should be yours to keep.**
 
