@@ -2,7 +2,7 @@
 
 *Full edition · By the Arvelom founders · January 2027*
 
-[The Monday test](#the-monday-test) · [Three ways to test independence](#three-ways-to-test-independence) · [A test for the next buyer](#a-test-for-the-next-buyer)
+[The operating model](#compile-the-way-the-company-works) · [The Monday test](#the-monday-test) · [Three ways to test independence](#three-ways-to-test-independence) · [A test for the next buyer](#a-test-for-the-next-buyer)
 
 ## Can the buyer do it again?
 
@@ -40,7 +40,27 @@ A rule buried in a departing employee's chat and a rule locked inside a vendor's
 
 That is why we care about ownership. As software takes on more of the work of production, the power to change the terms on which it runs becomes economic power.
 
-We build Arvelom, a compiler that turns a formal description of a business process into a standalone application. The company can take that application with it. We retain the compiler. Our own test of independence comes on the day the workshop wants to change a rule without us.
+## Compile the way the company works
+
+*Core concept by Arvelom’s founder*
+
+**A company should be able to change its rules without replacing its AI, and replace its AI without rewriting its rules.**
+
+We start with one formal, hierarchical model of the organization. It connects goals to processes, names the data each decision requires and defines what people and AI agents may do at each step.
+
+Arvelom formally verifies the specified paths against declared limits of authority. From the same model, the compiler deterministically generates process code, agent prompts and automated tests.
+
+![A formal model compiles into code, agent prompts and tests. People review past cases before rollout. The process keeps its rules when AI models change. Its local history informs the next revision.](../assets/operating-model.svg)
+
+**Change the AI.** Once a team has tested several models for a task, code can switch among them through a command-line interface or an API. One model may spot a condition in a quote that another missed. Neither gets to move Friday.
+
+**Learn from the work.** Within each process, people, agents and code exchange information over a shared data bus. The application keeps a local history for each order. It records agent sessions, decisions and conversations inside the process, whether between two people, a person and an agent, or two agents.
+
+If the agent overlooked a delivery condition, the team can revise its prompt. If the agent caught it but the buyer never saw it, the team can change the process. We plan to support fine-tuning local models on examples the team approves.
+
+**Change the rule.** Would the new policy have stopped last Friday’s order? The team can backtest a revision in the compiler against sanitized past cases, examine which decisions would change and decide whether to adopt it.
+
+The company runs the resulting application on its own servers. We retain the compiler. Our own test of independence comes on the day the workshop wants to change a rule without us.
 
 ## What a company ought to keep
 

@@ -26,27 +26,23 @@ Suppose you can export every order you ever placed. **Can you take the rule that
 
 A private prompt and a platform you cannot leave have something in common. The company depends on someone else's continued presence to exercise its own judgment.
 
-## Intelligence should become capital
+## Compile the way the company works
 
-At Arvelom we believe a company should own what it learns. That knowledge should outlive the person, the AI model and the vendor.
+**The company should own the rule.** We describe how the company works in one formal model. It links goals, processes and data to the people and AI agents allowed to act. Arvelom checks for missing approvals and compiles the model into code, agent prompts and tests. Change the AI and the rule still holds. Change the rule and you can replay past orders to see what would have happened.
 
-A bad rule can outlive them all, too.
+![A formal model compiles into code, agent prompts and tests. People review past cases before rollout. The process keeps its rules when AI models change. Its local history informs the next revision.](assets/operating-model.svg)
 
-A director requires a fresh signature on every supplier price increase to protect a narrow margin. Years later, the head of purchasing shows that the delays are eating that margin away.
+*Core concept by Arvelom’s founder*
+
+## What the next buyer inherits
+
+Here is how we divide the thirteenth job. An AI agent reads the offer. A buyer checks the date against the quote. Code holds the order if the change puts Friday at risk. People decide whether to renegotiate.
+
+The people who made the promise supply a test of their own. A discount that preserves Friday should pass if all other conditions hold. The same discount that puts Friday at risk must wait for approval.
+
+It should be easier for a company to change its AI supplier than to break its word to a customer.
 
 **Intelligence becomes capital when the next buyer inherits the rule, the reason behind it, a test she can run and the power to challenge it.**
-
-## Why Arvelom is a compiler
-
-A delivery check can be perfect. A revised order can still take a route that skips it.
-
-A process owner and an engineer describe the work together. Our compiler checks the routes they specify for missing approvals and generates tests, a process map and code the company can run on its own servers.
-
-Code, tests and map can all agree on the same mistake. The people who made the promise supply their own test. A discount that preserves Friday can pass if all other conditions hold. A change that puts Friday at risk must wait for approval.
-
-That is how we divide the thirteenth job. An AI agent reads the offer. A buyer checks the date against the quote. Code enforces the limit on the confirmed facts. People decide whether to renegotiate.
-
-**It should be easier for a company to change its AI supplier than to break its word to a customer.**
 
 ## What you can take with you
 
@@ -54,7 +50,7 @@ Individual processes handle real work in closed pilots led by our founders. No c
 
 Under our default pilot terms, companies permanently keep their specifications, records, code and offline tests for their own business. Their engineers can run, test and edit the application without us.
 
-We retain the compiler. Verifying a revised specification and regenerating the application still require access to it. Without us, the company takes on the work of keeping code, tests and map in agreement.
+We retain the compiler. Verifying a revised specification and regenerating the application still require access to it. Without us, the company takes on the work of keeping code and tests in agreement.
 
 **We should have to earn the next change. The last one should be yours to keep.**
 

@@ -1,0 +1,155 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 1192" width="1200" height="1192" role="img" aria-labelledby="title desc">
+  <title id="title">The Arvelom operating model</title>
+  <desc id="desc">The formal hierarchy links goals, processes, data, people and AI agents. The compiler verifies declared rules and generates process code, prompts and tests. The team replays past cases and approves changes. A live process can switch tested AI models. Its participants share data and keep a local case history. Teams use this record to revise processes and prompts. Local model fine-tuning is planned.</desc>
+  <defs>
+    <radialGradient id="field" cx=".51" cy=".4" r=".79">
+      <stop stop-color="#0b3024"/><stop offset=".55" stop-color="#051b14"/><stop offset="1" stop-color="#020d09"/>
+    </radialGradient>
+    <linearGradient id="glass" x1=".15" y1="0" x2=".75" y2="1">
+      <stop stop-color="#164331"/><stop offset=".47" stop-color="#0d2a21"/><stop offset="1" stop-color="#071b15"/>
+    </linearGradient>
+    <linearGradient id="warm" x1=".08" y1="0" x2=".85" y2="1">
+      <stop stop-color="#433d25"/><stop offset=".5" stop-color="#282b1d"/><stop offset="1" stop-color="#111e17"/>
+    </linearGradient>
+    <linearGradient id="mint" x1="0" y1="0" x2="1" y2=".85">
+      <stop stop-color="#c2ffde"/><stop offset=".43" stop-color="#61dca1"/><stop offset=".78" stop-color="#4db383"/><stop offset="1" stop-color="#96ffca"/>
+    </linearGradient>
+    <radialGradient id="light"><stop stop-color="#fffae6"/><stop offset=".09" stop-color="#ffdd91"/><stop offset=".3" stop-color="#ffb541" stop-opacity=".35"/><stop offset="1" stop-color="#ffbe55" stop-opacity="0"/></radialGradient>
+    <radialGradient id="edge">
+      <stop stop-color="#baffdf" stop-opacity=".9"/>
+      <stop offset=".15" stop-color="#71ffb4" stop-opacity=".53"/>
+      <stop offset=".45" stop-color="#39e99a" stop-opacity=".2"/>
+      <stop offset="1" stop-color="#29de84" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="shine">
+      <stop stop-color="#ffffea" stop-opacity=".86"/>
+      <stop offset=".19" stop-color="#ffd584" stop-opacity=".53"/>
+      <stop offset="1" stop-color="#ffb540" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="film" x1=".25" y1="0" x2=".65" y2="1">
+      <stop stop-color="#bdffde" stop-opacity=".085"/>
+      <stop offset=".47" stop-color="#9dfcc6" stop-opacity=".022"/>
+      <stop offset=".48" stop-color="#71ffb4" stop-opacity="0"/>
+      <stop offset="1" stop-color="#71ffb4" stop-opacity=".014"/>
+    </linearGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M40 0H0V40" stroke="#71ffb4" stroke-opacity=".055" fill="none"/>
+      <circle r="1.6" fill="#71ffb4" fill-opacity=".18"/>
+    </pattern>
+    <filter id="glow" x="-50%" y="-60%" width="200%" height="230%" color-interpolation-filters="sRGB">
+      <feGaussianBlur stdDeviation="6" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <filter id="rim" x="-30%" y="-40%" width="160%" height="200%">
+      <feGaussianBlur stdDeviation="6"/>
+    </filter>
+    <style>
+      text{font-family:"Helvetica Neue",Helvetica,Arial,sans-serif;text-anchor:middle;fill:#ebfff5}
+      .title{font-weight:600;font-size:30px;letter-spacing:-.5px}
+      .note{font-weight:400;font-size:25px;fill:#bbdcca}
+      .part{font-size:27px;font-weight:500;fill:#c5f8dd}
+      .gold{fill:#ffcf75}
+      .node{fill:url(#glass);stroke:url(#mint);stroke-width:2.2}
+      .wire{fill:none;stroke:#ffcf75;stroke-width:3;stroke-linejoin:round}
+      .signal{fill:none;stroke:#71ffb4;stroke-width:2.5}
+      .icon{fill:none;stroke:#97f9c6;stroke-width:2.8;stroke-linecap:round;stroke-linejoin:round}
+    </style>
+  </defs>
+  <rect width="1200" height="1192" rx="26" fill="url(#field)"/>
+  <rect width="1200" height="1192" rx="26" fill="url(#grid)"/>
+
+  <!-- Adopt a change. -->
+  <g filter="url(#glow)">
+    <path class="wire" d="M624 189V228 M624 339V379 M624 469V481Q624 496 609 496H279Q264 496 264 511V517 M421 580H462 M784 580H825 M918 631V658H408Q390 658 390 676V691"/>
+    <path fill="#ffcf75" d="M616 221L624 238 632 221Z M616 372L624 389 632 372Z M256 510L264 527 272 510Z M455 572L472 580 455 588Z M818 572L835 580 818 588Z M382 684L390 701 398 684Z"/>
+    <path class="signal" d="M1043 643V691 M390 825V867 M356 1009V1060"/>
+    <path fill="#71ffb4" d="M1035 649L1043 632 1051 649Z M1035 684L1043 701 1051 684Z M382 860L390 877 398 860Z M348 1053L356 1070 364 1053Z"/>
+    <path class="signal" stroke-dasharray="7 8" d="M900 1011V1059 M96 1110H66Q43 1110 43 1087V135Q43 111 66 111H85"/>
+    <path fill="#71ffb4" d="M892 1053L900 1070 908 1053Z M78 103L95 111 78 119Z"/>
+  </g>
+  <g fill="url(#light)">
+    <circle cx="624" cy="207" r="24"/><circle cx="445" cy="496" r="24"/>
+    <circle cx="804" cy="580" r="23"/><circle cx="663" cy="658" r="23"/>
+  </g>
+
+  <!-- One source for the organization. -->
+  <path class="node" d="M96 35H1119L1152 68V189H96Z"/>
+  <path d="M1119 36V68H1151" fill="#2b674d" stroke="#a6fccc" stroke-width="2"/>
+  <path fill="url(#film)" d="M96 35H1119L1152 68V189H96Z"/>
+  <text class="title" style="font-size:36px" x="624" y="87">Formal model of the organization</text>
+  <path class="signal" opacity=".8" d="M624 101V131 M191 131V125Q191 116 201 116H1047Q1057 116 1057 125V131 M407 116V131M841 116V131"/>
+  <g fill="#a6fccc">
+    <circle cx="191" cy="131" r="4"/><circle cx="407" cy="131" r="4"/><circle cx="624" cy="131" r="4"/>
+    <circle cx="841" cy="131" r="4"/><circle cx="1057" cy="131" r="4"/>
+  </g>
+  <g>
+    <text class="part" x="191" y="166">Goals</text>
+    <text class="part" x="407" y="166">Processes</text>
+    <text class="part" x="624" y="166">Data</text>
+    <text class="part" x="841" y="166">People</text>
+    <text class="part" x="1057" y="166">AI agents</text>
+  </g>
+
+  <!-- Compiler and its outputs. -->
+  <g fill="none" filter="url(#rim)" opacity=".38" stroke-width="4" stroke="#ffcf75">
+    <rect x="223" y="239" width="802" height="100" rx="18"/>
+    <rect x="473" y="529" width="310" height="102" rx="51"/>
+  </g>
+  <rect x="223" y="239" width="802" height="100" rx="18" fill="url(#warm)" stroke="#ffcf75" stroke-width="2.3"/>
+  <g transform="translate(461 274)" fill="none" stroke="#ffcf75" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M-15 -10L-27 0 -15 10M15 -10L27 0 15 10M-8 0L-3 6 9 -7"/>
+  </g>
+  <text class="title" x="658" y="285" style="font-size:34px">Arvelom compiler</text>
+  <text class="note gold" x="624" y="320">Formal verification · Deterministic compilation</text>
+  <path class="node" d="M96 390H1127L1152 415V469H96Z"/>
+  <path d="M1127 391V415H1151" fill="#2b674d" stroke="#a6fccc" stroke-width="2"/>
+  <path d="M445 406V453 M803 406V453" stroke="#588e72" stroke-width="2"/>
+  <text x="266" y="440" class="title">Process code</text>
+  <text x="624" y="440" class="title">Agent prompts</text>
+  <text x="973" y="440" class="title">Automated tests</text>
+
+  <!-- Replay, review and run. -->
+  <rect class="node" x="96" y="529" width="325" height="102" rx="18"/>
+  <text class="title" x="259" y="573">Backtest</text>
+  <text class="note" x="259" y="608">Replay past cases</text>
+  <rect x="473" y="529" width="310" height="102" rx="51" fill="url(#warm)" stroke="#ffcf75" stroke-width="2.2"/>
+  <g transform="translate(628 559)" fill="none" stroke="#ffcf75" stroke-width="2.8" stroke-linecap="round">
+    <circle cx="-4" cy="-8" r="8"/><path d="M-19 14Q-19 3 -4 3Q4 3 7 7M10 10L15 15 25 3"/>
+  </g>
+  <text x="628" y="609" class="title">Human approval</text>
+  <path class="node" d="M836 580L866 529H1122L1152 580 1122 631H866Z"/>
+  <path class="icon" d="M965 560H979L985 550 992 571 1000 542 1007 560H1023"/>
+  <text class="title" x="994" y="609">Live process</text>
+
+  <!-- Independent choices of policy and model. -->
+  <rect class="node" x="96" y="702" width="588" height="123" rx="18"/>
+  <g class="icon">
+    <path d="M134 746H208M134 755H208M572 746H646M572 755H646" opacity=".7"/>
+    <circle cx="208" cy="746" r="3"/><circle cx="572" cy="755" r="3"/>
+  </g>
+  <text x="390" y="760" class="title">Shared data bus</text>
+  <text x="390" y="800" class="note">People, agents and code in one process</text>
+  <rect x="726" y="702" width="426" height="123" rx="18" fill="url(#glass)" stroke="#78dba3" stroke-width="2"/>
+  <text class="title" x="939" y="746">Switch AI models</text>
+  <text class="note" x="939" y="781">Tested for the task</text>
+  <text class="note" x="939" y="811">CLI or API</text>
+
+  <!-- The history belongs to the company. -->
+  <path class="node" d="M96 897C96 870 1152 870 1152 897V991C1152 1018 96 1018 96 991Z"/>
+  <path d="M96 897C96 924 1152 924 1152 897" stroke="#69c193" fill="none" stroke-width="2"/>
+  <text class="note" x="624" y="905">Local case history</text>
+  <text class="title" x="624" y="954">Agent sessions · Conversations · Decisions</text>
+  <text class="note" x="624" y="991">Person ↔ Person　 ·　 Person ↔ Agent　 ·　 Agent ↔ Agent</text>
+  <rect class="node" x="96" y="1071" width="521" height="80" rx="18"/>
+  <text class="title" x="356" y="1121">Revise processes &amp; prompts</text>
+  <rect x="657" y="1071" width="495" height="80" rx="18" fill="#071b15" stroke="#7dc49d" stroke-width="2.3" stroke-dasharray="8 7"/>
+  <text class="note" x="904" y="1120">Local model fine-tuning · Planned</text>
+  <g fill="url(#edge)">
+    <ellipse cx="252" cy="189" rx="115" ry="10"/><ellipse cx="967" cy="469" rx="112" ry="10"/>
+    <ellipse cx="181" cy="631" rx="92" ry="10"/><ellipse cx="1051" cy="631" rx="77" ry="9"/>
+    <ellipse cx="495" cy="825" rx="119" ry="10"/><ellipse cx="855" cy="702" rx="112" ry="10"/>
+    <ellipse cx="273" cy="1151" rx="122" ry="10"/>
+  </g>
+  <g fill="url(#shine)">
+    <ellipse cx="773" cy="339" rx="130" ry="11"/><ellipse cx="621" cy="631" rx="97" ry="10"/>
+  </g>
+</svg>
