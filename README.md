@@ -30,9 +30,9 @@ A private prompt and a platform you cannot leave have something in common. The c
 
 ## Compile the way the company works
 
-**The company should own the rule.** One formal model links its goals, processes and data to the people and AI agents allowed to act. Arvelom’s compiler checks the specified routes for missing approvals and turns that model into code, agent prompts and tests. Switch AI models and the approval rule stays in force. Change the rule and the compiler can replay sanitized past orders to show which ones it would stop.
+**The company should keep what it learns, even when it changes its AI.** The process owner states a rule in plain language. An agent asks about exceptions and drafts the change to the company’s formal model. Arvelom checks the specified routes for missing approvals and compiles the model into code, agent prompts and tests. The owner can replay sanitized past orders before approving the change.
 
-![A formal model compiles into code, agent prompts and tests. People review past cases before rollout. The process keeps its rules when AI models change. Its local history informs the next revision.](assets/operating-model.svg)
+![A process owner states a rule and an AI agent asks about exceptions. A formal model compiles into code, prompts and tests. People review past cases and approve changes. The history of decisions helps the owner revise the process even after the AI changes.](assets/operating-model.svg)
 
 ## What the next buyer inherits
 
@@ -48,9 +48,11 @@ It should be easier for a company to change its AI supplier than to break its wo
 
 Individual processes handle real work in closed pilots led by our founders. No company yet runs this way end to end. Commercial licensing has yet to open.
 
-Under our default pilot terms, companies permanently keep their specifications, records, code and offline tests for their own business. Their engineers can run, test and edit the application without us.
+The company names the person responsible for the process. It can run the software with its own team, with Arvelom or with a technical partner.
 
-We retain the compiler. The company needs it for formal verification, replay and regeneration. Without us, its engineers take on the work of keeping code and tests in agreement.
+In all three cases, our default pilot terms let the company keep its specifications, records, code and offline tests permanently for its own business. A developer of its choice can run, test and edit the application without us.
+
+We retain the compiler. Formal verification, replay and regeneration still require it. Anyone maintaining the application without us takes responsibility for keeping the code and tests in agreement.
 
 **We should have to earn the next change. The last one should be yours to keep.**
 

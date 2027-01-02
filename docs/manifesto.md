@@ -50,7 +50,7 @@ We describe the organization in one formal, hierarchical model. Follow a goal do
 
 Can a revised order bypass approval? Arvelom formally verifies the routes in the model against declared limits of authority. From that same model the compiler deterministically generates process code, agent prompts and automated tests. Those tests check the resulting software.
 
-![A formal model compiles into code, agent prompts and tests. People review past cases before rollout. The process keeps its rules when AI models change. Its local history informs the next revision.](../assets/operating-model.svg)
+![A process owner states a rule and an AI agent asks about exceptions. A formal model compiles into code, prompts and tests. People review past cases and approve changes. The history of decisions helps the owner revise the process even after the AI changes.](../assets/operating-model.svg)
 
 **Keep the promise visible.** Sales records Friday on the order. Within that process, a shared data bus lets people, agents and code work from the same facts. Each application keeps a local history of the work done inside it. That includes agent sessions, decisions and conversations between people, between people and agents, and among agents.
 
@@ -60,11 +60,11 @@ Can a revised order bypass approval? Arvelom formally verifies the routes in the
 
 **Change the rule.** Which orders would the new rule have stopped? The team can backtest the revision in the compiler against sanitized past cases, inspect the differences and decide whether to adopt it.
 
-The company runs the resulting application on its own servers. We retain the compiler. Our own test of independence comes on the day the workshop wants to change a rule without us.
+The company chooses who hosts and maintains the application. We retain the compiler. Our own test of independence comes on the day the workshop wants to change a rule without us.
 
 ## What a company ought to keep
 
-The buyer and director agree that the workshop needs an exact-price rule to protect the margin on fixed-price jobs. They write down the reason, preserve a sanitized version of the disputed order and give an engineer two examples.
+The buyer and director agree that the workshop needs an exact-price rule to protect the margin on fixed-price jobs. They record their reasoning, preserve a sanitized version of the disputed order and set out two tests.
 
 - Raise the price after approval. The order must stop.
 - Leave the approved price alone and satisfy the other conditions. The order must go through.
@@ -85,13 +85,17 @@ Replacing every person on the organization chart with an agent would have preser
 
 ## The Monday test
 
-On Friday the director agrees to delegate authority up to a ceiling on the total spend for each order. The engineer asks when it takes effect.
+On Friday the director tells an AI agent what she wants to change.
 
-*Monday.*
+*Starting Monday, buyers can accept a price increase if the order total stays within their spending limit.*
 
-*On orders we open on Monday, or on every order on my desk on Monday?*
+The agent asks one question.
 
-The director chooses new orders only. Before the engineer edits anything, the director writes two more predictions. The same price increase arrives on two otherwise identical orders. All other conditions are satisfied.
+*What about the orders already on your desk on Monday morning?*
+
+*Those stay under the old rule. The new limit applies only to orders opened from Monday onward.*
+
+The director writes down what should happen to two otherwise identical orders. The same price increase arrives on Monday. All other conditions are satisfied.
 
 | Order | Revised quote received on Monday | Expected result |
 | --- | --- | --- |
@@ -130,7 +134,7 @@ An experienced team might give every order a single route to release. If that so
 
 Then the director changes the rule. How many things must stay in agreement? The buyer needs to see what she can approve. The director wants to inspect every route to production. The engineer needs to know whether an exception can bypass the new rule.
 
-A process owner and an engineer describe the work in a text specification they can review in Git. It names the steps, roles, reporting relationships, evidence, authority and exceptions. The same revision determines what we check and what we generate.
+The process owner can describe a change in plain language to an AI agent, with help from an engineer or consultant if needed. The agent asks about ambiguous cases and drafts a formal specification for the owner to review. It names the steps, roles, reporting relationships, evidence, authority and exceptions. The same revision determines what we check and what we generate.
 
 | Question | Where to look | What can still go wrong |
 | --- | --- | --- |
@@ -140,7 +144,7 @@ A process owner and an engineer describe the work in a text specification they c
 
 The compiler deterministically generates coordination code, interfaces for each role, instructions and limits for AI steps, tests and the process map. Engineers still write specialized calculations and integrations. They have to test those against the systems they connect to.
 
-A self-hosted workflow engine with source code the company can maintain may give its engineers more control over the next change than Arvelom does. That is a serious reason to choose it.
+A self-hosted workflow engine with source code the company can maintain may give it more control over the next change than Arvelom does. That is a serious reason to choose it.
 
 Our wager is narrower. We think there are businesses where checking routes before deployment and regenerating the application, tests and map together will save enough work over a succession of changes to justify depending on our compiler. The company gets to test that wager.
 
@@ -154,7 +158,7 @@ Ask the supplier which revision of each quote the workshop accepted, if any. Ask
 
 We want independent enterprises to be able to exchange verifiable commitments while keeping their own operating rules private. The supplier needs to know the accepted price. It need never learn the buyer’s spending ceiling. The workshop should be free to change that ceiling without forcing the supplier to change its software.
 
-Today the supplier can keep using email. The workshop’s engineers connect the systems and check the agreed revision. Now replace the buyer’s software and compare the records again. If that change unsettles an agreement the supplier relied on, the two companies have yet to achieve the independence we want.
+Today the supplier can keep using email. The workshop chooses a technical team to connect the systems and check the agreed revision. Now replace the buyer’s software and compare the records again. If that change unsettles an agreement the supplier relied on, the two companies have yet to achieve the independence we want.
 
 ### Replace the AI model
 
@@ -166,9 +170,9 @@ An AI model proposes a price. In this example the buyer checks it against the so
 
 Under our default pilot terms, confirmed in writing in advance, the company permanently keeps its specifications, records, compiled applications and offline tests for its own business. It can finish Monday’s orders without a proprietary Arvelom runtime or a per-execution fee from us.
 
-Now ask the engineer to change the limit on Tuesday.
+On Tuesday the director wants to change the limit again.
 
-The company’s engineer can edit the exported code and run the bundled tests. The team should also preserve the director’s own cases alongside them. The team still needs our compiler to formally verify a revision, replay past cases against it and generate a new application. If we ceased operating during a pilot, the workshop would lose that way of making changes.
+An engineer of the company’s choice can edit the exported code and run the bundled tests. The team should also preserve the director’s own cases alongside them. The team still needs our compiler to formally verify a revision, replay past cases against it and generate a new application. If we ceased operating during a pilot, the workshop would lose that way of making changes.
 
 Direct edits to generated code can leave the map out of date. Recompilation can overwrite those edits unless they go back into the specification. Separate business logic and integration adapters survive normal recompilation. Changes to their interfaces require updates and tests for the affected versions.
 
@@ -186,11 +190,11 @@ If the existing team can change and reverse the policy with equal confidence at 
 
 Individual compiled processes handle real work in select companies through closed, founder-led pilots. No company yet runs this way end to end. Commercial licensing has yet to open.
 
-The company appoints the person accountable for the process. Its own engineers can run the pilot, or it can work with Arvelom or an agreed technical partner.
+The company appoints the person accountable for the process. Its own team can handle deployment, hosting and integrations, or it can work with Arvelom or an agreed technical partner. Whoever handles the technical work, the process owner decides which rules to adopt.
 
 The application uses readable Python and a local SQLite store on a single server for departmental work. We have yet to publish high-concurrency benchmarks.
 
-Arvelom runs the compiler in an isolated environment. The specification, including approval logic, and synthetic or sanitized cases go through it. We confirm access and deletion terms upfront. Live records are stored on company servers. A cloud AI provider receives the inputs assigned to its steps.
+Arvelom runs the compiler in an isolated environment. The specification, including approval logic, and synthetic or sanitized cases go through it. We confirm access and deletion terms upfront. The company keeps its live records on servers under its control. A cloud AI provider receives the inputs assigned to its steps.
 
 ## A test for the next buyer
 
